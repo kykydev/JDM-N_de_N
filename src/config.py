@@ -306,3 +306,64 @@ SIGNATURES_RETENUES = {"h": 20, "pond": "jdm", "terme": "T2", "trt": "tous",
 FICHIER_PREDICTIONS_SIGNATURES = DOSSIER_RESULTATS / "predictions_finales_jdm.json"
 FICHIER_MATRICE_SIGNATURES = DOSSIER_RESULTATS / "matrice_confusion_finale_jdm.csv"
 FICHIER_RAPPORT_SIGNATURES = DOSSIER_RAPPORTS / "rapport_final_signatures.md"
+
+# ---------------------------------------------------------------------------
+# Blocs de la signature (src/experiences.py)
+# ---------------------------------------------------------------------------
+#
+# Une signature est partitionnée en blocs activables séparément. H regroupe les
+# hyperonymes et, quand il est présent, le symbole du terme lui-même ; DEF n'existe que
+# du côté B : deux symboles DEF:Det|NoDet et DEF:Def|NoDef, de poids 1, tirés du corpus.
+BLOCS = ("H", "TRT", "SST", "DEF")
+PREFIXE_DEF = "DEF:"
+
+# Configurations des Expériences 1 et 2 de l'article, dans l'ordre du Tableau 2 puis 4.
+BLOCS_ARTICLE = ("H", "H+SST", "H+TRT", "H+TRT+SST", "H+TRT+SST+DEF")
+
+# Blocs de la configuration finale. DEF a été adopté en validation croisée : +0,047 ±
+# 0,013 de F1 sur H+TRT+SST, différence appariée sur les 15 plis (Expérience 2).
+# Utilisés par predire.py, variantes_signatures.arbres_retenus et experiences.py.
+BLOCS_RETENUS = "H+TRT+SST+DEF"
+
+# Blocs de l'Expérience 3 (élagage), ceux du Tableau 5 de l'article, sans DEF.
+# evaluation_signatures.py compare lui aussi ses deux jeux de signatures sans DEF.
+BLOCS_ELAGAGE = "H+TRT+SST"
+
+# Valeurs publiées (F1 macro, en fraction), Tableaux 2, 4 et 5.
+F1_ARTICLE_BLOCS = {"H": 0.653, "H+SST": 0.691, "H+TRT": 0.767, "H+TRT+SST": 0.772,
+                    "H+TRT+SST+DEF": 0.795}
+ARTICLE_ELAGAGE = {"Trim": {"f1": 0.770, "regles": 49, "temps": 25.42},
+                   "No Trim": {"f1": 0.798, "regles": 1384, "temps": 92.78}}
+
+# Le socle de l'article : union des symboles, fusion du meilleur couple tant que ses
+# deux côtés dépassent le seuil, classification exhaustive sur les règles finales (Trim)
+# ou sur toutes les règles ayant existé (No Trim).
+SEUIL_SOCLE = 0.5
+
+# Intervalle de confiance du F1 de test : bootstrap stratifié par type.
+BOOTSTRAP_TIRAGES = 2000
+BOOTSTRAP_NIVEAU = 0.95
+
+FICHIER_EXPERIENCES = DOSSIER_RESULTATS / "experiences.json"
+FICHIER_MATRICE_CONFIGURATION_FINALE = (DOSSIER_RESULTATS
+                                        / "matrice_confusion_configuration_finale.csv")
+
+# ---------------------------------------------------------------------------
+# Lemmatisation par r_lemma (src/lemmes.py)
+# ---------------------------------------------------------------------------
+#
+# On ne lemmatise que le nombre : un nom au pluriel (r_pos) reçoit pour lemme la cible
+# r_lemma la mieux pondérée qui est un nom et pas un infinitif (src/lemmes.py). Les
+# lemmes absents de la collecte sont collectés à part : termes_jdm.jsonl n'est jamais
+# modifié.
+FICHIER_LEMMES = DOSSIER_COLLECTE / "lemmes.jsonl"
+FICHIER_POS = DOSSIER_COLLECTE / "pos.jsonl"
+FICHIER_COLLECTE_LEMMES = DOSSIER_COLLECTE / "lemmes_jdm.jsonl"
+
+# Comment la signature d'un terme utilise celle de son lemme.
+#   aucune     : le lemme est ignoré (comportement d'origine) ;
+#   remplacer  : la signature du lemme remplace celle du terme ;
+#   plus_riche : celle des deux qui a le plus d'hyperonymes ;
+#   union      : hyperonymes, TRT et SST des deux, au poids maximal.
+MODES_LEMME = ("aucune", "remplacer", "plus_riche", "union")
+LEMMATISATION = "aucune"

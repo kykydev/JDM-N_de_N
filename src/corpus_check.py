@@ -31,7 +31,7 @@ PREPOSITION_RE = re.compile(
 )
 # Déterminant indéfini après « de »/« d' » : « d'un mariage », « d'une reine ».
 INDEFINI_RE = re.compile(r"^(?P<det>une?)\s+(?=\S)", re.IGNORECASE)
-# Autres déterminants non prévus par les règles du papier : signalés, pas traités.
+# Possessifs et démonstratifs, absents des règles du papier : traités en Det+Def, signalés.
 AUTRE_DETERMINANT_RE = re.compile(
     r"^(ce|cet|cette|ces|mon|ma|mes|ton|ta|tes|son|sa|ses|notre|nos|votre|vos|leur|leurs)\s",
     re.IGNORECASE,
@@ -133,11 +133,16 @@ def definitude(preposition, b_brut):
             # d'un / d'une : déterminant présent mais indéfini.
             det, defini = "Det", False
             b = b_brut[indefini.end():]
+        elif AUTRE_DETERMINANT_RE.match(b_brut):
+            # Possessif ou démonstratif (« de sa mère », « de ce village ») : un
+            # déterminant défini, absent des règles du papier. Il est retiré de B, comme
+            # « un » dans « d'un mariage », et signalé.
+            det, defini = "Det", True
+            b = b_brut[AUTRE_DETERMINANT_RE.match(b_brut).end():]
+            remarque = f"déterminant hors règles du papier : « {b_brut.split()[0]} »"
         else:
             det, defini = "NoDet", False
             b = b_brut
-            if AUTRE_DETERMINANT_RE.match(b_brut):
-                remarque = f"déterminant non couvert par les règles : « {b_brut.split()[0]} »"
     b = b.strip()
     # Entité nommée : Def forcé même en NoDet.
     if b[:1].isupper():

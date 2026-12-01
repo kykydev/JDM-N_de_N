@@ -1,0 +1,1867 @@
+{"terme": "AVC", "lemme": null, "cibles": [{"nom": "AVC", "poids": 38.0}]}
+{"terme": "Afrique du Sud", "lemme": null, "cibles": [{"nom": "Afrique du Sud", "poids": 52.0}]}
+{"terme": "Agen", "lemme": null, "cibles": [{"nom": "Agen", "poids": 69.0}]}
+{"terme": "Alexandrie", "lemme": null, "cibles": [{"nom": "Alexandrie", "poids": 59.0}]}
+{"terme": "Alpes", "lemme": null, "cibles": [{"nom": "Alpes", "poids": 53.0}]}
+{"terme": "Amsterdam", "lemme": null, "cibles": [{"nom": "Amsterdam", "poids": 59.0}]}
+{"terme": "Anatolie", "lemme": null, "cibles": [{"nom": "Anatolie", "poids": 30.0}]}
+{"terme": "Annecy", "lemme": null, "cibles": [{"nom": "Annecy", "poids": 68.0}]}
+{"terme": "Antilles", "lemme": null, "cibles": [{"nom": "Antilles", "poids": 70.0}]}
+{"terme": "Arabie", "lemme": null, "cibles": [{"nom": "Arabie", "poids": 55.0}]}
+{"terme": "Arctique", "lemme": null, "cibles": [{"nom": "Arctique", "poids": 32.0}]}
+{"terme": "Argentine", "lemme": null, "cibles": [{"nom": "Argentine", "poids": 63.0}]}
+{"terme": "Assam", "lemme": null, "cibles": [{"nom": "Assam", "poids": 26.0}]}
+{"terme": "Australie", "lemme": null, "cibles": [{"nom": "Australie", "poids": 59.0}]}
+{"terme": "Auvergne", "lemme": null, "cibles": [{"nom": "Auvergne", "poids": 62.0}]}
+{"terme": "Avignon", "lemme": null, "cibles": [{"nom": "Avignon", "poids": 59.0}]}
+{"terme": "Bagan", "lemme": null, "cibles": []}
+{"terme": "Bali", "lemme": null, "cibles": [{"nom": "Bali", "poids": 34.0}]}
+{"terme": "Baltique", "lemme": null, "cibles": []}
+{"terme": "Bangkok", "lemme": null, "cibles": [{"nom": "Bangkok", "poids": 61.0}]}
+{"terme": "Bath", "lemme": null, "cibles": []}
+{"terme": "Belges", "lemme": "Belge", "cibles": [{"nom": "Belge", "poids": 43.0}]}
+{"terme": "Belgique", "lemme": null, "cibles": [{"nom": "Belgique", "poids": 54.0}]}
+{"terme": "Bengale", "lemme": "Bengal", "cibles": [{"nom": "Bengale", "poids": 55.0}, {"nom": "Bengal", "poids": 27.0}]}
+{"terme": "Biarritz", "lemme": null, "cibles": [{"nom": "Biarritz", "poids": 57.0}]}
+{"terme": "Bohême", "lemme": null, "cibles": [{"nom": "Bohême", "poids": 39.0}]}
+{"terme": "Bordeaux", "lemme": null, "cibles": [{"nom": "Bordeaux", "poids": 61.0}]}
+{"terme": "Bornéo", "lemme": null, "cibles": [{"nom": "Bornéo", "poids": 30.0}]}
+{"terme": "Bourgogne", "lemme": null, "cibles": [{"nom": "Bourgogne", "poids": 64.0}]}
+{"terme": "Bresse", "lemme": null, "cibles": [{"nom": "Bresse", "poids": 30.0}]}
+{"terme": "Bretagne", "lemme": null, "cibles": [{"nom": "Bretagne", "poids": 69.0}]}
+{"terme": "Brocéliande", "lemme": null, "cibles": []}
+{"terme": "Cachemire", "lemme": null, "cibles": [{"nom": "Cachemire", "poids": 28.0}]}
+{"terme": "Caire", "lemme": null, "cibles": []}
+{"terme": "Calais", "lemme": null, "cibles": [{"nom": "Calais", "poids": 55.0}]}
+{"terme": "Californie", "lemme": null, "cibles": [{"nom": "Californie", "poids": 59.0}]}
+{"terme": "Camargue", "lemme": null, "cibles": [{"nom": "Camargue", "poids": 43.0}]}
+{"terme": "Cambridge", "lemme": null, "cibles": [{"nom": "Cambridge", "poids": 30.0}]}
+{"terme": "Carrare", "lemme": null, "cibles": []}
+{"terme": "Caspienne", "lemme": null, "cibles": []}
+{"terme": "Cavaillon", "lemme": null, "cibles": [{"nom": "Cavaillon", "poids": 54.0}]}
+{"terme": "Ceylan", "lemme": null, "cibles": [{"nom": "Ceylan", "poids": 62.0}]}
+{"terme": "Chambord", "lemme": null, "cibles": [{"nom": "Chambord", "poids": 57.0}]}
+{"terme": "Chartres", "lemme": null, "cibles": [{"nom": "Chartres", "poids": 64.0}]}
+{"terme": "Chili", "lemme": null, "cibles": [{"nom": "Chili", "poids": 59.0}]}
+{"terme": "Chine", "lemme": null, "cibles": [{"nom": "Chine", "poids": 61.0}]}
+{"terme": "Colombie", "lemme": null, "cibles": [{"nom": "Colombie", "poids": 66.0}]}
+{"terme": "Cordouan", "lemme": null, "cibles": []}
+{"terme": "Corinthe", "lemme": null, "cibles": []}
+{"terme": "Cuba", "lemme": null, "cibles": [{"nom": "Cuba", "poids": 54.0}]}
+{"terme": "Côte d'Ivoire", "lemme": null, "cibles": [{"nom": "Côte d'Ivoire", "poids": 61.0}]}
+{"terme": "Dijon", "lemme": null, "cibles": [{"nom": "Dijon", "poids": 58.0}]}
+{"terme": "Espagne", "lemme": null, "cibles": [{"nom": "Espagne", "poids": 64.0}]}
+{"terme": "France", "lemme": null, "cibles": [{"nom": "France", "poids": 62.0}]}
+{"terme": "Français", "lemme": null, "cibles": [{"nom": "Français", "poids": 36.0}]}
+{"terme": "Genève", "lemme": null, "cibles": [{"nom": "Genève", "poids": 26.0}]}
+{"terme": "Gizeh", "lemme": null, "cibles": [{"nom": "Gizeh", "poids": 27.0}]}
+{"terme": "Golfe", "lemme": null, "cibles": [{"nom": "Golfe", "poids": 35.0}]}
+{"terme": "Grèce", "lemme": null, "cibles": [{"nom": "Grèce", "poids": 55.0}]}
+{"terme": "Guyane", "lemme": null, "cibles": [{"nom": "Guyane", "poids": 61.0}]}
+{"terme": "Hanoï", "lemme": null, "cibles": [{"nom": "Hanoï", "poids": 26.0}]}
+{"terme": "Havane", "lemme": null, "cibles": []}
+{"terme": "Hawaï", "lemme": null, "cibles": [{"nom": "Hawaï", "poids": 31.0}]}
+{"terme": "Hollande", "lemme": null, "cibles": [{"nom": "Hollande", "poids": 27.0}]}
+{"terme": "Honduras", "lemme": null, "cibles": [{"nom": "Honduras", "poids": 61.0}]}
+{"terme": "IRM", "lemme": null, "cibles": [{"nom": "IRM", "poids": 44.0}]}
+{"terme": "Iguazu", "lemme": null, "cibles": []}
+{"terme": "Inde", "lemme": null, "cibles": [{"nom": "Inde", "poids": 58.0}]}
+{"terme": "Iran", "lemme": null, "cibles": [{"nom": "Iran", "poids": 62.0}]}
+{"terme": "Islande", "lemme": null, "cibles": [{"nom": "Islande", "poids": 55.0}]}
+{"terme": "Ispahan", "lemme": null, "cibles": []}
+{"terme": "Istanbul", "lemme": null, "cibles": [{"nom": "Istanbul", "poids": 30.0}]}
+{"terme": "Italie", "lemme": null, "cibles": [{"nom": "Italie", "poids": 53.0}]}
+{"terme": "Jalisco", "lemme": null, "cibles": [{"nom": "Jalisco", "poids": 43.0}]}
+{"terme": "Japon", "lemme": null, "cibles": [{"nom": "Japon", "poids": 57.0}]}
+{"terme": "Kenya", "lemme": null, "cibles": [{"nom": "Kenya", "poids": 60.0}]}
+{"terme": "Klondike", "lemme": null, "cibles": [{"nom": "Klondike", "poids": 29.0}]}
+{"terme": "Kobe", "lemme": null, "cibles": [{"nom": "Kobe", "poids": 65.0}]}
+{"terme": "Kyoto", "lemme": null, "cibles": [{"nom": "Kyoto", "poids": 30.0}]}
+{"terme": "Laponie", "lemme": null, "cibles": [{"nom": "Laponie", "poids": 30.0}]}
+{"terme": "Lascaux", "lemme": null, "cibles": [{"nom": "Lascaux", "poids": 63.0}]}
+{"terme": "Limoges", "lemme": null, "cibles": [{"nom": "Limoges", "poids": 52.0}]}
+{"terme": "Lisbonne", "lemme": null, "cibles": [{"nom": "Lisbonne", "poids": 67.0}]}
+{"terme": "Londres", "lemme": null, "cibles": [{"nom": "Londres", "poids": 56.0}]}
+{"terme": "Lorraine", "lemme": null, "cibles": [{"nom": "Lorraine", "poids": 61.0}]}
+{"terme": "Louisiane", "lemme": null, "cibles": [{"nom": "Louisiane", "poids": 59.0}]}
+{"terme": "Lyon", "lemme": null, "cibles": [{"nom": "Lyon", "poids": 63.0}]}
+{"terme": "Madagascar", "lemme": null, "cibles": [{"nom": "Madagascar", "poids": 66.0}]}
+{"terme": "Madras", "lemme": null, "cibles": []}
+{"terme": "Marennes", "lemme": null, "cibles": [{"nom": "Marennes", "poids": 60.0}]}
+{"terme": "Maroc", "lemme": null, "cibles": [{"nom": "Maroc", "poids": 59.0}]}
+{"terme": "Marrakech", "lemme": null, "cibles": [{"nom": "Marrakech", "poids": 31.0}]}
+{"terme": "Marseille", "lemme": null, "cibles": [{"nom": "Marseille", "poids": 53.0}]}
+{"terme": "Martinique", "lemme": null, "cibles": [{"nom": "Martinique", "poids": 54.0}]}
+{"terme": "Mexique", "lemme": null, "cibles": [{"nom": "Mexique", "poids": 54.0}]}
+{"terme": "Midwest", "lemme": null, "cibles": [{"nom": "Midwest", "poids": 30.0}]}
+{"terme": "Monaco", "lemme": null, "cibles": [{"nom": "Monaco", "poids": 57.0}]}
+{"terme": "Mongolie", "lemme": null, "cibles": [{"nom": "Mongolie", "poids": 59.0}]}
+{"terme": "Mont-Blanc", "lemme": null, "cibles": [{"nom": "Mont-Blanc", "poids": 29.0}]}
+{"terme": "Mont-Saint-Michel", "lemme": null, "cibles": [{"nom": "Mont-Saint-Michel", "poids": 29.0}]}
+{"terme": "Montmartre", "lemme": null, "cibles": []}
+{"terme": "Montélimar", "lemme": null, "cibles": []}
+{"terme": "Moscou", "lemme": null, "cibles": [{"nom": "Moscou", "poids": 60.0}]}
+{"terme": "Mumbai", "lemme": null, "cibles": []}
+{"terme": "Murano", "lemme": null, "cibles": []}
+{"terme": "Nairobi", "lemme": null, "cibles": [{"nom": "Nairobi", "poids": 63.0}]}
+{"terme": "Naples", "lemme": null, "cibles": [{"nom": "Naples", "poids": 26.0}]}
+{"terme": "Nevada", "lemme": null, "cibles": [{"nom": "Nevada", "poids": 62.0}]}
+{"terme": "New York", "lemme": null, "cibles": [{"nom": "New York", "poids": 56.0}]}
+{"terme": "Nil", "lemme": null, "cibles": [{"nom": "Nil", "poids": 57.0}]}
+{"terme": "Norvège", "lemme": null, "cibles": [{"nom": "Norvège", "poids": 62.0}]}
+{"terme": "Nouvelle-Zélande", "lemme": null, "cibles": [{"nom": "Nouvelle-Zélande", "poids": 61.0}]}
+{"terme": "Noël", "lemme": null, "cibles": [{"nom": "Noël", "poids": 27.0}]}
+{"terme": "Orly", "lemme": null, "cibles": [{"nom": "Orly", "poids": 56.0}]}
+{"terme": "Paris", "lemme": null, "cibles": [{"nom": "Paris", "poids": 66.0}]}
+{"terme": "Parme", "lemme": null, "cibles": [{"nom": "Parme", "poids": 36.0}]}
+{"terme": "Pays-Bas", "lemme": null, "cibles": [{"nom": "Pays-Bas", "poids": 61.0}]}
+{"terme": "Perse", "lemme": null, "cibles": [{"nom": "Perse", "poids": 31.0}]}
+{"terme": "Plougastel", "lemme": null, "cibles": []}
+{"terme": "Pologne", "lemme": null, "cibles": [{"nom": "Pologne", "poids": 70.0}]}
+{"terme": "Provence", "lemme": null, "cibles": [{"nom": "Provence", "poids": 52.0}]}
+{"terme": "Pérou", "lemme": null, "cibles": [{"nom": "Pérou", "poids": 60.0}]}
+{"terme": "Rio", "lemme": null, "cibles": [{"nom": "Rio", "poids": 59.0}]}
+{"terme": "Rome", "lemme": null, "cibles": [{"nom": "Rome", "poids": 61.0}]}
+{"terme": "Rotterdam", "lemme": null, "cibles": [{"nom": "Rotterdam", "poids": 29.0}]}
+{"terme": "Rungis", "lemme": null, "cibles": [{"nom": "Rungis", "poids": 70.0}]}
+{"terme": "Russie", "lemme": null, "cibles": [{"nom": "Russie", "poids": 59.0}]}
+{"terme": "Rwanda", "lemme": null, "cibles": [{"nom": "Rwanda", "poids": 55.0}]}
+{"terme": "République", "lemme": null, "cibles": [{"nom": "République", "poids": 26.0}]}
+{"terme": "Sahara", "lemme": null, "cibles": [{"nom": "Sahara", "poids": 34.0}]}
+{"terme": "Saint-Pétersbourg", "lemme": null, "cibles": [{"nom": "Saint-Pétersbourg", "poids": 26.0}]}
+{"terme": "Shanghai", "lemme": null, "cibles": [{"nom": "Shanghai", "poids": 35.0}]}
+{"terme": "Sibérie", "lemme": null, "cibles": [{"nom": "Sibérie", "poids": 63.0}]}
+{"terme": "Smyrne", "lemme": null, "cibles": [{"nom": "Smyrne", "poids": 29.0}]}
+{"terme": "Suez", "lemme": null, "cibles": [{"nom": "Suez", "poids": 58.0}]}
+{"terme": "Suisse", "lemme": null, "cibles": [{"nom": "Suisse", "poids": 60.0}]}
+{"terme": "Sydney", "lemme": null, "cibles": [{"nom": "Sydney", "poids": 57.0}]}
+{"terme": "Séville", "lemme": null, "cibles": [{"nom": "Séville", "poids": 61.0}]}
+{"terme": "Terre-Neuve", "lemme": null, "cibles": [{"nom": "Terre-Neuve", "poids": 28.0}]}
+{"terme": "Thiers", "lemme": null, "cibles": [{"nom": "Thiers", "poids": 66.0}]}
+{"terme": "Toscane", "lemme": null, "cibles": [{"nom": "Toscane", "poids": 29.0}]}
+{"terme": "Tunisie", "lemme": null, "cibles": [{"nom": "Tunisie", "poids": 59.0}]}
+{"terme": "Turquie", "lemme": null, "cibles": [{"nom": "Turquie", "poids": 57.0}]}
+{"terme": "Vallauris", "lemme": null, "cibles": [{"nom": "Vallauris", "poids": 67.0}]}
+{"terme": "Venise", "lemme": null, "cibles": [{"nom": "Venise", "poids": 54.0}]}
+{"terme": "Verdon", "lemme": null, "cibles": [{"nom": "Verdon", "poids": 52.0}]}
+{"terme": "Versailles", "lemme": null, "cibles": [{"nom": "Versailles", "poids": 65.0}]}
+{"terme": "Villandry", "lemme": null, "cibles": [{"nom": "Villandry", "poids": 66.0}]}
+{"terme": "Vincennes", "lemme": null, "cibles": [{"nom": "Vincennes", "poids": 63.0}]}
+{"terme": "Virginie", "lemme": null, "cibles": [{"nom": "Virginie", "poids": 61.0}]}
+{"terme": "Zambie", "lemme": null, "cibles": [{"nom": "Zambie", "poids": 54.0}]}
+{"terme": "Zanzibar", "lemme": null, "cibles": [{"nom": "Zanzibar", "poids": 34.0}]}
+{"terme": "abattage", "lemme": null, "cibles": [{"nom": "abattage", "poids": 59.0}]}
+{"terme": "abbaye", "lemme": null, "cibles": [{"nom": "abbaye", "poids": 54.0}]}
+{"terme": "abeille", "lemme": null, "cibles": [{"nom": "abeille", "poids": 52.0}]}
+{"terme": "abeilles", "lemme": "abeille", "cibles": [{"nom": "abeille", "poids": 72.0}]}
+{"terme": "aboiement", "lemme": null, "cibles": [{"nom": "aboiement", "poids": 59.0}]}
+{"terme": "absurdité", "lemme": null, "cibles": [{"nom": "absurdité", "poids": 54.0}]}
+{"terme": "académie", "lemme": null, "cibles": [{"nom": "académie", "poids": 59.0}]}
+{"terme": "acajou", "lemme": null, "cibles": [{"nom": "acajou", "poids": 53.0}]}
+{"terme": "accident", "lemme": null, "cibles": [{"nom": "accident", "poids": 60.0}]}
+{"terme": "accordéon", "lemme": null, "cibles": [{"nom": "accordéon", "poids": 53.0}]}
+{"terme": "accueil", "lemme": null, "cibles": [{"nom": "accueil", "poids": 51.0}]}
+{"terme": "accusé", "lemme": "accuser", "cibles": [{"nom": "accuser", "poids": 92.0}, {"nom": "accusé", "poids": 52.0}]}
+{"terme": "accès", "lemme": null, "cibles": [{"nom": "accès", "poids": 59.0}]}
+{"terme": "achat", "lemme": null, "cibles": [{"nom": "achat", "poids": 54.0}]}
+{"terme": "acidité", "lemme": null, "cibles": [{"nom": "acidité", "poids": 52.0}]}
+{"terme": "acier", "lemme": null, "cibles": [{"nom": "acier", "poids": 54.0}]}
+{"terme": "aciérie", "lemme": null, "cibles": [{"nom": "aciérie", "poids": 52.0}]}
+{"terme": "acouphènes", "lemme": "acouphène", "cibles": [{"nom": "acouphène", "poids": 83.0}]}
+{"terme": "acrobate", "lemme": null, "cibles": [{"nom": "acrobate", "poids": 51.0}]}
+{"terme": "adolescent", "lemme": null, "cibles": [{"nom": "adolescent", "poids": 51.0}]}
+{"terme": "adolescente", "lemme": "adolescenter", "cibles": [{"nom": "adolescenter", "poids": 173.0}, {"nom": "adolescente", "poids": 90.0}, {"nom": "adolescent", "poids": 57.0}]}
+{"terme": "adversaire", "lemme": null, "cibles": [{"nom": "adversaire", "poids": 55.0}]}
+{"terme": "affiche", "lemme": "afficher", "cibles": [{"nom": "afficher", "poids": 186.0}, {"nom": "affiche", "poids": 55.0}]}
+{"terme": "agence", "lemme": "agencer", "cibles": [{"nom": "agence", "poids": 281.0}, {"nom": "agencer", "poids": 193.0}]}
+{"terme": "agilité", "lemme": null, "cibles": [{"nom": "agilité", "poids": 51.0}]}
+{"terme": "agrafe", "lemme": "agrafer", "cibles": [{"nom": "agrafer", "poids": 196.0}, {"nom": "agrafe", "poids": 56.0}]}
+{"terme": "agriculteur", "lemme": null, "cibles": [{"nom": "agriculteur", "poids": 60.0}]}
+{"terme": "aigle", "lemme": null, "cibles": [{"nom": "aigle", "poids": 59.0}]}
+{"terme": "aiguille", "lemme": "aiguiller", "cibles": [{"nom": "aiguiller", "poids": 185.0}, {"nom": "aiguille", "poids": 56.0}]}
+{"terme": "ail", "lemme": null, "cibles": [{"nom": "ail", "poids": 56.0}]}
+{"terme": "aile", "lemme": "ailer", "cibles": [{"nom": "ailer", "poids": 200.0}, {"nom": "aile", "poids": 57.0}]}
+{"terme": "air", "lemme": null, "cibles": [{"nom": "air", "poids": 52.0}]}
+{"terme": "alarme", "lemme": "alarmer", "cibles": [{"nom": "alarmer", "poids": 187.0}, {"nom": "alarme", "poids": 51.0}]}
+{"terme": "album", "lemme": null, "cibles": [{"nom": "album", "poids": 51.0}]}
+{"terme": "albâtre", "lemme": null, "cibles": [{"nom": "albâtre", "poids": 53.0}]}
+{"terme": "alcool", "lemme": null, "cibles": [{"nom": "alcool", "poids": 51.0}]}
+{"terme": "allié", "lemme": "allier", "cibles": [{"nom": "allier", "poids": 72.0}, {"nom": "allié", "poids": 58.0}]}
+{"terme": "allocution", "lemme": null, "cibles": [{"nom": "allocution", "poids": 54.0}]}
+{"terme": "allée", "lemme": "aller", "cibles": [{"nom": "aller", "poids": 72.0}, {"nom": "allée", "poids": 56.0}]}
+{"terme": "alpiniste", "lemme": null, "cibles": [{"nom": "alpiniste", "poids": 57.0}]}
+{"terme": "aluminium", "lemme": null, "cibles": [{"nom": "aluminium", "poids": 56.0}]}
+{"terme": "amarrage", "lemme": null, "cibles": [{"nom": "amarrage", "poids": 57.0}]}
+{"terme": "ambassadeur", "lemme": null, "cibles": [{"nom": "ambassadeur", "poids": 55.0}]}
+{"terme": "ambre", "lemme": "ambrer", "cibles": [{"nom": "ambrer", "poids": 200.0}, {"nom": "ambre", "poids": 57.0}]}
+{"terme": "amertume", "lemme": "amertumer", "cibles": [{"nom": "amertumer", "poids": 171.0}, {"nom": "amertume", "poids": 59.0}]}
+{"terme": "ami", "lemme": null, "cibles": [{"nom": "ami", "poids": 52.0}]}
+{"terme": "amour", "lemme": null, "cibles": [{"nom": "amour", "poids": 58.0}]}
+{"terme": "ampoules", "lemme": "ampoule", "cibles": [{"nom": "ampoule", "poids": 76.0}, {"nom": "ampouler", "poids": 51.0}]}
+{"terme": "analyse", "lemme": "analyser", "cibles": [{"nom": "analyser", "poids": 189.0}, {"nom": "analyse", "poids": 52.0}]}
+{"terme": "ananas", "lemme": null, "cibles": [{"nom": "ananas", "poids": 58.0}]}
+{"terme": "ancre", "lemme": "ancrer", "cibles": [{"nom": "ancrer", "poids": 186.0}, {"nom": "ancre", "poids": 54.0}]}
+{"terme": "anesthésie", "lemme": "anesthésier", "cibles": [{"nom": "anesthésier", "poids": 195.0}, {"nom": "anesthésie", "poids": 58.0}]}
+{"terme": "animaux", "lemme": "animal", "cibles": [{"nom": "animal", "poids": 92.0}, {"nom": "animaux", "poids": 54.0}]}
+{"terme": "annulation", "lemme": null, "cibles": [{"nom": "annulation", "poids": 55.0}]}
+{"terme": "année", "lemme": null, "cibles": [{"nom": "année", "poids": 54.0}]}
+{"terme": "antenne", "lemme": null, "cibles": [{"nom": "antenne", "poids": 60.0}]}
+{"terme": "apiculteur", "lemme": null, "cibles": [{"nom": "apiculteur", "poids": 52.0}]}
+{"terme": "appareil", "lemme": null, "cibles": [{"nom": "appareil", "poids": 55.0}]}
+{"terme": "appartement", "lemme": null, "cibles": [{"nom": "appartement", "poids": 55.0}]}
+{"terme": "applaudissements", "lemme": "applaudissement", "cibles": [{"nom": "applaudissement", "poids": 72.0}]}
+{"terme": "apprenti", "lemme": null, "cibles": [{"nom": "apprenti", "poids": 52.0}]}
+{"terme": "aquarelle", "lemme": "aquareller", "cibles": [{"nom": "aquareller", "poids": 195.0}, {"nom": "aquarelle", "poids": 57.0}]}
+{"terme": "araignée", "lemme": "araigner", "cibles": [{"nom": "araigner", "poids": 71.0}, {"nom": "araignée", "poids": 55.0}]}
+{"terme": "arbitrage", "lemme": "arbitrager", "cibles": [{"nom": "arbitrager", "poids": 60.0}, {"nom": "arbitrage", "poids": 59.0}]}
+{"terme": "arbitre", "lemme": "arbitrer", "cibles": [{"nom": "arbitrer", "poids": 194.0}, {"nom": "arbitre", "poids": 56.0}]}
+{"terme": "arbre", "lemme": null, "cibles": [{"nom": "arbre", "poids": 55.0}]}
+{"terme": "arbres", "lemme": "arbre", "cibles": [{"nom": "arbre", "poids": 80.0}]}
+{"terme": "archange", "lemme": null, "cibles": [{"nom": "archange", "poids": 52.0}]}
+{"terme": "arche", "lemme": null, "cibles": [{"nom": "arche", "poids": 57.0}]}
+{"terme": "archet", "lemme": null, "cibles": [{"nom": "archet", "poids": 51.0}]}
+{"terme": "archipel", "lemme": null, "cibles": [{"nom": "archipel", "poids": 59.0}]}
+{"terme": "architecte", "lemme": null, "cibles": [{"nom": "architecte", "poids": 51.0}]}
+{"terme": "archives", "lemme": "archive", "cibles": [{"nom": "archive", "poids": 169.0}, {"nom": "archiver", "poids": 111.0}]}
+{"terme": "archéologie", "lemme": null, "cibles": [{"nom": "archéologie", "poids": 57.0}]}
+{"terme": "archéologue", "lemme": null, "cibles": [{"nom": "archéologue", "poids": 56.0}]}
+{"terme": "ardoise", "lemme": "ardoiser", "cibles": [{"nom": "ardoiser", "poids": 198.0}, {"nom": "ardoise", "poids": 54.0}]}
+{"terme": "argent", "lemme": null, "cibles": [{"nom": "argent", "poids": 56.0}]}
+{"terme": "argile", "lemme": null, "cibles": [{"nom": "argile", "poids": 53.0}]}
+{"terme": "armateur", "lemme": null, "cibles": [{"nom": "armateur", "poids": 56.0}]}
+{"terme": "armoire", "lemme": null, "cibles": [{"nom": "armoire", "poids": 60.0}]}
+{"terme": "armée", "lemme": "armer", "cibles": [{"nom": "armer", "poids": 101.0}, {"nom": "armé", "poids": 75.0}, {"nom": "armée", "poids": 58.0}]}
+{"terme": "arrogance", "lemme": null, "cibles": [{"nom": "arrogance", "poids": 54.0}]}
+{"terme": "arrosage", "lemme": null, "cibles": [{"nom": "arrosage", "poids": 55.0}]}
+{"terme": "article", "lemme": "articler", "cibles": [{"nom": "articler", "poids": 214.0}, {"nom": "article", "poids": 58.0}]}
+{"terme": "artisan", "lemme": null, "cibles": [{"nom": "artisan", "poids": 58.0}]}
+{"terme": "artiste", "lemme": null, "cibles": [{"nom": "artiste", "poids": 53.0}]}
+{"terme": "aspiration", "lemme": null, "cibles": [{"nom": "aspiration", "poids": 58.0}]}
+{"terme": "assemblage", "lemme": null, "cibles": [{"nom": "assemblage", "poids": 53.0}]}
+{"terme": "assiette", "lemme": null, "cibles": [{"nom": "assiette", "poids": 53.0}]}
+{"terme": "assistante", "lemme": "assistant", "cibles": [{"nom": "assistant", "poids": 53.0}, {"nom": "assistante", "poids": 27.0}]}
+{"terme": "association", "lemme": null, "cibles": [{"nom": "association", "poids": 52.0}]}
+{"terme": "atelier", "lemme": null, "cibles": [{"nom": "atelier", "poids": 58.0}]}
+{"terme": "attaque", "lemme": "attaquer", "cibles": [{"nom": "attaquer", "poids": 195.0}, {"nom": "attaque", "poids": 54.0}]}
+{"terme": "attelle", "lemme": "atteler", "cibles": [{"nom": "atteler", "poids": 188.0}, {"nom": "attelle", "poids": 53.0}]}
+{"terme": "attentat", "lemme": null, "cibles": [{"nom": "attentat", "poids": 60.0}]}
+{"terme": "audit", "lemme": null, "cibles": [{"nom": "audit", "poids": 51.0}]}
+{"terme": "aurores", "lemme": "aurore", "cibles": [{"nom": "aurore", "poids": 71.0}]}
+{"terme": "auscultation", "lemme": null, "cibles": [{"nom": "auscultation", "poids": 58.0}]}
+{"terme": "auteur", "lemme": null, "cibles": [{"nom": "auteur", "poids": 55.0}]}
+{"terme": "automobile", "lemme": null, "cibles": [{"nom": "automobile", "poids": 52.0}]}
+{"terme": "avarice", "lemme": null, "cibles": [{"nom": "avarice", "poids": 53.0}]}
+{"terme": "avaries", "lemme": "avarier", "cibles": [{"nom": "avarier", "poids": 112.0}, {"nom": "avarie", "poids": 71.0}, {"nom": "avaries", "poids": 31.0}]}
+{"terme": "aventure", "lemme": "aventurer", "cibles": [{"nom": "aventurer", "poids": 196.0}, {"nom": "aventure", "poids": 60.0}]}
+{"terme": "avion", "lemme": null, "cibles": [{"nom": "avion", "poids": 56.0}]}
+{"terme": "avocat", "lemme": null, "cibles": [{"nom": "avocat", "poids": 54.0}]}
+{"terme": "avocats", "lemme": "avocat", "cibles": [{"nom": "avocat", "poids": 88.0}]}
+{"terme": "aéroport", "lemme": null, "cibles": [{"nom": "aéroport", "poids": 60.0}]}
+{"terme": "bac", "lemme": null, "cibles": [{"nom": "bac", "poids": 55.0}]}
+{"terme": "badge", "lemme": "badger", "cibles": [{"nom": "badger", "poids": 189.0}, {"nom": "badge", "poids": 54.0}]}
+{"terme": "bagarre", "lemme": "bagarrer", "cibles": [{"nom": "bagarrer", "poids": 201.0}, {"nom": "bagarre", "poids": 58.0}]}
+{"terme": "bague", "lemme": "baguer", "cibles": [{"nom": "baguer", "poids": 189.0}, {"nom": "bague", "poids": 51.0}]}
+{"terme": "bailleur", "lemme": null, "cibles": [{"nom": "bailleur", "poids": 52.0}]}
+{"terme": "balai", "lemme": "baler", "cibles": [{"nom": "balai", "poids": 95.0}, {"nom": "baler", "poids": 25.0}]}
+{"terme": "balance", "lemme": "balancer", "cibles": [{"nom": "balancer", "poids": 186.0}, {"nom": "balance", "poids": 55.0}]}
+{"terme": "balcon", "lemme": null, "cibles": [{"nom": "balcon", "poids": 53.0}]}
+{"terme": "ballerine", "lemme": null, "cibles": [{"nom": "ballerine", "poids": 51.0}]}
+{"terme": "bambou", "lemme": null, "cibles": [{"nom": "bambou", "poids": 54.0}]}
+{"terme": "banane", "lemme": "bananer", "cibles": [{"nom": "bananer", "poids": 165.0}, {"nom": "banane", "poids": 58.0}]}
+{"terme": "bananes", "lemme": "banane", "cibles": [{"nom": "banane", "poids": 196.0}, {"nom": "bananer", "poids": 84.0}]}
+{"terme": "banc", "lemme": null, "cibles": [{"nom": "banc", "poids": 59.0}]}
+{"terme": "banquier", "lemme": null, "cibles": [{"nom": "banquier", "poids": 52.0}]}
+{"terme": "banquise", "lemme": "banquiser", "cibles": [{"nom": "banquiser", "poids": 159.0}, {"nom": "banquise", "poids": 53.0}]}
+{"terme": "barman", "lemme": null, "cibles": [{"nom": "barman", "poids": 55.0}]}
+{"terme": "baron", "lemme": null, "cibles": [{"nom": "baron", "poids": 56.0}]}
+{"terme": "barque", "lemme": null, "cibles": [{"nom": "barque", "poids": 57.0}]}
+{"terme": "barrage", "lemme": null, "cibles": [{"nom": "barrage", "poids": 59.0}]}
+{"terme": "barre", "lemme": "barrer", "cibles": [{"nom": "barre", "poids": 211.0}, {"nom": "barrer", "poids": 207.0}]}
+{"terme": "bas-relief", "lemme": null, "cibles": [{"nom": "bas-relief", "poids": 59.0}]}
+{"terme": "basilique", "lemme": null, "cibles": [{"nom": "basilique", "poids": 59.0}]}
+{"terme": "bataille", "lemme": "batailler", "cibles": [{"nom": "bataille", "poids": 252.0}, {"nom": "batailler", "poids": 203.0}]}
+{"terme": "bateau", "lemme": null, "cibles": [{"nom": "bateau", "poids": 52.0}]}
+{"terme": "bayous", "lemme": "bayou", "cibles": [{"nom": "bayou", "poids": 71.0}]}
+{"terme": "bazar", "lemme": null, "cibles": [{"nom": "bazar", "poids": 53.0}]}
+{"terme": "beau-père", "lemme": null, "cibles": [{"nom": "beau-père", "poids": 60.0}]}
+{"terme": "beauté", "lemme": null, "cibles": [{"nom": "beauté", "poids": 60.0}]}
+{"terme": "bec", "lemme": null, "cibles": [{"nom": "bec", "poids": 53.0}]}
+{"terme": "belle-sœur", "lemme": null, "cibles": [{"nom": "belle-sœur", "poids": 29.0}]}
+{"terme": "berger", "lemme": null, "cibles": [{"nom": "berger", "poids": 51.0}]}
+{"terme": "beurre", "lemme": "beurrer", "cibles": [{"nom": "beurrer", "poids": 190.0}, {"nom": "beurre", "poids": 60.0}]}
+{"terme": "bibliothèque", "lemme": null, "cibles": [{"nom": "bibliothèque", "poids": 52.0}]}
+{"terme": "bidonvilles", "lemme": "bidonville", "cibles": [{"nom": "bidonville", "poids": 75.0}]}
+{"terme": "bijou", "lemme": null, "cibles": [{"nom": "bijou", "poids": 58.0}]}
+{"terme": "bijoutier", "lemme": null, "cibles": [{"nom": "bijoutier", "poids": 53.0}]}
+{"terme": "bijoux", "lemme": "bijou", "cibles": [{"nom": "bijou", "poids": 76.0}]}
+{"terme": "biologie", "lemme": null, "cibles": [{"nom": "biologie", "poids": 59.0}]}
+{"terme": "bioéthique", "lemme": null, "cibles": [{"nom": "bioéthique", "poids": 62.0}]}
+{"terme": "bière", "lemme": null, "cibles": [{"nom": "bière", "poids": 53.0}]}
+{"terme": "blancheur", "lemme": null, "cibles": [{"nom": "blancheur", "poids": 59.0}]}
+{"terme": "blason", "lemme": null, "cibles": [{"nom": "blason", "poids": 59.0}]}
+{"terme": "blessures", "lemme": "blessure", "cibles": [{"nom": "blessure", "poids": 85.0}]}
+{"terme": "bleus", "lemme": "bleu", "cibles": [{"nom": "bleu", "poids": 80.0}]}
+{"terme": "bloc", "lemme": null, "cibles": [{"nom": "bloc", "poids": 56.0}]}
+{"terme": "blog", "lemme": null, "cibles": [{"nom": "blog", "poids": 57.0}]}
+{"terme": "blouse", "lemme": "blouser", "cibles": [{"nom": "blouser", "poids": 189.0}, {"nom": "blouse", "poids": 59.0}]}
+{"terme": "blé", "lemme": null, "cibles": [{"nom": "blé", "poids": 109.0}]}
+{"terme": "bocal", "lemme": null, "cibles": [{"nom": "bocal", "poids": 60.0}]}
+{"terme": "bois", "lemme": "boire", "cibles": [{"nom": "boire", "poids": 151.0}, {"nom": "bois", "poids": 56.0}]}
+{"terme": "bol", "lemme": null, "cibles": [{"nom": "bol", "poids": 52.0}]}
+{"terme": "bonhomme", "lemme": null, "cibles": [{"nom": "bonhomme", "poids": 51.0}]}
+{"terme": "bonté", "lemme": null, "cibles": [{"nom": "bonté", "poids": 58.0}]}
+{"terme": "bosse", "lemme": "bosser", "cibles": [{"nom": "bosser", "poids": 200.0}, {"nom": "bosse", "poids": 60.0}]}
+{"terme": "botte", "lemme": "botter", "cibles": [{"nom": "botter", "poids": 196.0}, {"nom": "botte", "poids": 56.0}]}
+{"terme": "bouchon", "lemme": null, "cibles": [{"nom": "bouchon", "poids": 60.0}]}
+{"terme": "bouchée", "lemme": "boucher", "cibles": [{"nom": "boucher", "poids": 85.0}, {"nom": "bouché", "poids": 61.0}, {"nom": "bouchée", "poids": 59.0}]}
+{"terme": "boucle", "lemme": "boucler", "cibles": [{"nom": "boucler", "poids": 194.0}, {"nom": "boucle", "poids": 54.0}]}
+{"terme": "bougie", "lemme": "bougier", "cibles": [{"nom": "bougier", "poids": 185.0}, {"nom": "bougie", "poids": 138.0}]}
+{"terme": "bouillon", "lemme": null, "cibles": [{"nom": "bouillon", "poids": 51.0}]}
+{"terme": "boulanger", "lemme": null, "cibles": [{"nom": "boulanger", "poids": 58.0}]}
+{"terme": "boule", "lemme": "bouler", "cibles": [{"nom": "bouler", "poids": 208.0}, {"nom": "boule", "poids": 60.0}]}
+{"terme": "bouleau", "lemme": null, "cibles": [{"nom": "bouleau", "poids": 59.0}]}
+{"terme": "bouquet", "lemme": null, "cibles": [{"nom": "bouquet", "poids": 57.0}]}
+{"terme": "bourdon", "lemme": null, "cibles": [{"nom": "bourdon", "poids": 56.0}]}
+{"terme": "bouteille", "lemme": "bouteiller", "cibles": [{"nom": "bouteiller", "poids": 158.0}, {"nom": "bouteille", "poids": 52.0}]}
+{"terme": "bouteilles", "lemme": "bouteiller", "cibles": [{"nom": "bouteiller", "poids": 84.0}, {"nom": "bouteille", "poids": 71.0}]}
+{"terme": "boutique", "lemme": "boutiquer", "cibles": [{"nom": "boutiquer", "poids": 159.0}, {"nom": "boutique", "poids": 52.0}]}
+{"terme": "bouton", "lemme": null, "cibles": [{"nom": "bouton", "poids": 58.0}]}
+{"terme": "boxeur", "lemme": null, "cibles": [{"nom": "boxeur", "poids": 56.0}]}
+{"terme": "boîte", "lemme": "boîter", "cibles": [{"nom": "boîter", "poids": 162.0}, {"nom": "boîte", "poids": 58.0}]}
+{"terme": "branche", "lemme": "brancher", "cibles": [{"nom": "brancher", "poids": 186.0}, {"nom": "branche", "poids": 59.0}]}
+{"terme": "brasseur", "lemme": null, "cibles": [{"nom": "brasseur", "poids": 60.0}]}
+{"terme": "brassée", "lemme": "brasser", "cibles": [{"nom": "brasser", "poids": 86.0}, {"nom": "brassée", "poids": 58.0}]}
+{"terme": "bravoure", "lemme": null, "cibles": [{"nom": "bravoure", "poids": 51.0}]}
+{"terme": "bricolage", "lemme": null, "cibles": [{"nom": "bricolage", "poids": 58.0}]}
+{"terme": "bricoleur", "lemme": null, "cibles": [{"nom": "bricoleur", "poids": 51.0}]}
+{"terme": "brin", "lemme": null, "cibles": [{"nom": "brin", "poids": 57.0}]}
+{"terme": "brique", "lemme": "briquer", "cibles": [{"nom": "briquer", "poids": 187.0}, {"nom": "brique", "poids": 60.0}]}
+{"terme": "briqueterie", "lemme": null, "cibles": [{"nom": "briqueterie", "poids": 56.0}]}
+{"terme": "brise", "lemme": "briser", "cibles": [{"nom": "briser", "poids": 201.0}, {"nom": "brise", "poids": 178.0}]}
+{"terme": "brochure", "lemme": "brochurer", "cibles": [{"nom": "brochurer", "poids": 163.0}, {"nom": "brochure", "poids": 57.0}]}
+{"terme": "bronzage", "lemme": null, "cibles": [{"nom": "bronzage", "poids": 56.0}]}
+{"terme": "bronze", "lemme": "bronzer", "cibles": [{"nom": "bronzer", "poids": 186.0}, {"nom": "bronze", "poids": 60.0}, {"nom": "bronzeur", "poids": 1.0}]}
+{"terme": "brosse", "lemme": "brosser", "cibles": [{"nom": "brosse", "poids": 342.0}, {"nom": "brosser", "poids": 195.0}]}
+{"terme": "brouillard", "lemme": null, "cibles": [{"nom": "brouillard", "poids": 54.0}]}
+{"terme": "brouille", "lemme": "brouiller", "cibles": [{"nom": "brouiller", "poids": 191.0}, {"nom": "brouille", "poids": 58.0}]}
+{"terme": "broyage", "lemme": null, "cibles": [{"nom": "broyage", "poids": 52.0}]}
+{"terme": "broyeur", "lemme": null, "cibles": [{"nom": "broyeur", "poids": 55.0}]}
+{"terme": "brûlure", "lemme": null, "cibles": [{"nom": "brûlure", "poids": 52.0}]}
+{"terme": "brûlures", "lemme": "brûlure", "cibles": [{"nom": "brûlure", "poids": 69.0}]}
+{"terme": "buffet", "lemme": null, "cibles": [{"nom": "buffet", "poids": 54.0}]}
+{"terme": "bureau", "lemme": null, "cibles": [{"nom": "bureau", "poids": 52.0}]}
+{"terme": "bus", "lemme": "boire", "cibles": [{"nom": "boire", "poids": 145.0}, {"nom": "bus", "poids": 57.0}, {"nom": "bu", "poids": 32.0}]}
+{"terme": "buste", "lemme": null, "cibles": [{"nom": "buste", "poids": 51.0}]}
+{"terme": "but", "lemme": "boire", "cibles": [{"nom": "but", "poids": 267.0}, {"nom": "boire", "poids": 87.0}]}
+{"terme": "buée", "lemme": "buer", "cibles": [{"nom": "buer", "poids": 84.0}, {"nom": "buée", "poids": 59.0}]}
+{"terme": "bâtiment", "lemme": null, "cibles": [{"nom": "bâtiment", "poids": 58.0}]}
+{"terme": "bébé", "lemme": null, "cibles": [{"nom": "bébé", "poids": 55.0}]}
+{"terme": "bénéfices", "lemme": "bénéfice", "cibles": [{"nom": "bénéfice", "poids": 76.0}]}
+{"terme": "béquille", "lemme": "béquiller", "cibles": [{"nom": "béquiller", "poids": 193.0}, {"nom": "béquille", "poids": 60.0}]}
+{"terme": "bétail", "lemme": null, "cibles": [{"nom": "bétail", "poids": 56.0}]}
+{"terme": "béton", "lemme": null, "cibles": [{"nom": "béton", "poids": 57.0}]}
+{"terme": "cabinet", "lemme": null, "cibles": [{"nom": "cabinet", "poids": 53.0}]}
+{"terme": "cacao", "lemme": null, "cibles": [{"nom": "cacao", "poids": 59.0}]}
+{"terme": "cachemire", "lemme": null, "cibles": [{"nom": "cachemire", "poids": 55.0}]}
+{"terme": "cadenas", "lemme": null, "cibles": [{"nom": "cadenas", "poids": 59.0}]}
+{"terme": "cadran", "lemme": null, "cibles": [{"nom": "cadran", "poids": 57.0}]}
+{"terme": "café", "lemme": null, "cibles": [{"nom": "café", "poids": 56.0}]}
+{"terme": "cageot", "lemme": null, "cibles": [{"nom": "cageot", "poids": 53.0}]}
+{"terme": "cahier", "lemme": null, "cibles": [{"nom": "cahier", "poids": 51.0}]}
+{"terme": "caisse", "lemme": null, "cibles": [{"nom": "caisse", "poids": 53.0}]}
+{"terme": "calcul", "lemme": null, "cibles": [{"nom": "calcul", "poids": 59.0}]}
+{"terme": "camion", "lemme": null, "cibles": [{"nom": "camion", "poids": 52.0}]}
+{"terme": "camionnette", "lemme": null, "cibles": [{"nom": "camionnette", "poids": 53.0}]}
+{"terme": "campeur", "lemme": null, "cibles": [{"nom": "campeur", "poids": 51.0}]}
+{"terme": "caméra", "lemme": null, "cibles": [{"nom": "caméra", "poids": 57.0}]}
+{"terme": "canal", "lemme": null, "cibles": [{"nom": "canal", "poids": 52.0}]}
+{"terme": "canaux", "lemme": "canal", "cibles": [{"nom": "canal", "poids": 74.0}, {"nom": "canaux", "poids": 28.0}]}
+{"terme": "candidat", "lemme": null, "cibles": [{"nom": "candidat", "poids": 54.0}]}
+{"terme": "canicule", "lemme": null, "cibles": [{"nom": "canicule", "poids": 52.0}]}
+{"terme": "canne", "lemme": "canner", "cibles": [{"nom": "canner", "poids": 199.0}, {"nom": "canne", "poids": 53.0}]}
+{"terme": "canon", "lemme": null, "cibles": [{"nom": "canon", "poids": 60.0}]}
+{"terme": "caoutchouc", "lemme": null, "cibles": [{"nom": "caoutchouc", "poids": 55.0}]}
+{"terme": "capitaine", "lemme": null, "cibles": [{"nom": "capitaine", "poids": 56.0}]}
+{"terme": "carapace", "lemme": "carapacer", "cibles": [{"nom": "carapace", "poids": 247.0}, {"nom": "carapacer", "poids": 165.0}]}
+{"terme": "caravelle", "lemme": null, "cibles": [{"nom": "caravelle", "poids": 51.0}]}
+{"terme": "cargaison", "lemme": null, "cibles": [{"nom": "cargaison", "poids": 52.0}]}
+{"terme": "caricature", "lemme": "caricaturer", "cibles": [{"nom": "caricaturer", "poids": 194.0}, {"nom": "caricature", "poids": 56.0}]}
+{"terme": "caries", "lemme": "carier", "cibles": [{"nom": "carier", "poids": 112.0}, {"nom": "cary", "poids": 56.0}, {"nom": "carie", "poids": 35.0}]}
+{"terme": "carnaval", "lemme": null, "cibles": [{"nom": "carnaval", "poids": 58.0}]}
+{"terme": "carnet", "lemme": null, "cibles": [{"nom": "carnet", "poids": 56.0}]}
+{"terme": "carrelage", "lemme": null, "cibles": [{"nom": "carrelage", "poids": 53.0}]}
+{"terme": "cartable", "lemme": null, "cibles": [{"nom": "cartable", "poids": 59.0}]}
+{"terme": "carte", "lemme": "carter", "cibles": [{"nom": "carter", "poids": 183.0}, {"nom": "carte", "poids": 53.0}]}
+{"terme": "carton", "lemme": null, "cibles": [{"nom": "carton", "poids": 51.0}]}
+{"terme": "cartouche", "lemme": "cartoucher", "cibles": [{"nom": "cartoucher", "poids": 170.0}, {"nom": "cartouche", "poids": 54.0}]}
+{"terme": "cascades", "lemme": "cascader", "cibles": [{"nom": "cascader", "poids": 105.0}, {"nom": "cascade", "poids": 69.0}]}
+{"terme": "casino", "lemme": null, "cibles": [{"nom": "casino", "poids": 52.0}]}
+{"terme": "casque", "lemme": "casquer", "cibles": [{"nom": "casque", "poids": 247.0}, {"nom": "casquer", "poids": 195.0}]}
+{"terme": "casserole", "lemme": "casseroler", "cibles": [{"nom": "casseroler", "poids": 157.0}, {"nom": "casserole", "poids": 52.0}]}
+{"terme": "castor", "lemme": null, "cibles": [{"nom": "castor", "poids": 53.0}]}
+{"terme": "cathédrale", "lemme": "cathédral", "cibles": [{"nom": "cathédrale", "poids": 52.0}, {"nom": "cathédral", "poids": 32.0}]}
+{"terme": "cavalerie", "lemme": null, "cibles": [{"nom": "cavalerie", "poids": 55.0}]}
+{"terme": "cavalier", "lemme": null, "cibles": [{"nom": "cavalier", "poids": 57.0}]}
+{"terme": "cave", "lemme": "caver", "cibles": [{"nom": "cave", "poids": 209.0}, {"nom": "caver", "poids": 190.0}]}
+{"terme": "caves", "lemme": "caver", "cibles": [{"nom": "caver", "poids": 111.0}, {"nom": "cave", "poids": 72.0}]}
+{"terme": "caviar", "lemme": null, "cibles": [{"nom": "caviar", "poids": 57.0}]}
+{"terme": "cellule", "lemme": null, "cibles": [{"nom": "cellule", "poids": 59.0}]}
+{"terme": "cendres", "lemme": "cendrer", "cibles": [{"nom": "cendrer", "poids": 109.0}, {"nom": "cendre", "poids": 72.0}, {"nom": "cendres", "poids": 56.0}]}
+{"terme": "centaine", "lemme": null, "cibles": [{"nom": "centaine", "poids": 57.0}]}
+{"terme": "centre", "lemme": "centrer", "cibles": [{"nom": "centrer", "poids": 193.0}, {"nom": "centre", "poids": 53.0}]}
+{"terme": "cerf", "lemme": null, "cibles": [{"nom": "cerf", "poids": 52.0}]}
+{"terme": "cerveau", "lemme": null, "cibles": [{"nom": "cerveau", "poids": 57.0}]}
+{"terme": "chagrin", "lemme": null, "cibles": [{"nom": "chagrin", "poids": 54.0}]}
+{"terme": "chaise", "lemme": null, "cibles": [{"nom": "chaise", "poids": 54.0}]}
+{"terme": "chambre", "lemme": "chambrer", "cibles": [{"nom": "chambre", "poids": 311.0}, {"nom": "chambrer", "poids": 194.0}]}
+{"terme": "chameau", "lemme": null, "cibles": [{"nom": "chameau", "poids": 59.0}]}
+{"terme": "champagne", "lemme": null, "cibles": [{"nom": "champagne", "poids": 60.0}]}
+{"terme": "champion", "lemme": null, "cibles": [{"nom": "champion", "poids": 51.0}]}
+{"terme": "championnat", "lemme": null, "cibles": [{"nom": "championnat", "poids": 53.0}]}
+{"terme": "championne", "lemme": "championner", "cibles": [{"nom": "championner", "poids": 176.0}, {"nom": "champion", "poids": 55.0}, {"nom": "championne", "poids": 28.0}]}
+{"terme": "chanson", "lemme": null, "cibles": [{"nom": "chanson", "poids": 52.0}]}
+{"terme": "chant", "lemme": null, "cibles": [{"nom": "chant", "poids": 69.0}]}
+{"terme": "chanteur", "lemme": null, "cibles": [{"nom": "chanteur", "poids": 53.0}]}
+{"terme": "chantier", "lemme": null, "cibles": [{"nom": "chantier", "poids": 55.0}]}
+{"terme": "chanvre", "lemme": null, "cibles": [{"nom": "chanvre", "poids": 54.0}]}
+{"terme": "chapeau", "lemme": null, "cibles": [{"nom": "chapeau", "poids": 55.0}]}
+{"terme": "chapitre", "lemme": "chapitrer", "cibles": [{"nom": "chapitrer", "poids": 188.0}, {"nom": "chapitre", "poids": 59.0}]}
+{"terme": "charbon", "lemme": null, "cibles": [{"nom": "charbon", "poids": 57.0}]}
+{"terme": "charcutier", "lemme": null, "cibles": [{"nom": "charcutier", "poids": 51.0}]}
+{"terme": "charge", "lemme": "charger", "cibles": [{"nom": "charger", "poids": 190.0}, {"nom": "charge", "poids": 51.0}]}
+{"terme": "chargement", "lemme": null, "cibles": [{"nom": "chargement", "poids": 54.0}]}
+{"terme": "chariot", "lemme": null, "cibles": [{"nom": "chariot", "poids": 54.0}]}
+{"terme": "charpente", "lemme": "charpenter", "cibles": [{"nom": "charpenter", "poids": 194.0}, {"nom": "charpente", "poids": 57.0}]}
+{"terme": "charrette", "lemme": null, "cibles": [{"nom": "charrette", "poids": 54.0}]}
+{"terme": "chasse", "lemme": "chasser", "cibles": [{"nom": "chasser", "poids": 197.0}, {"nom": "chasse", "poids": 54.0}]}
+{"terme": "chasseur", "lemme": null, "cibles": [{"nom": "chasseur", "poids": 61.0}]}
+{"terme": "chat", "lemme": null, "cibles": [{"nom": "chat", "poids": 142.0}]}
+{"terme": "chaton", "lemme": null, "cibles": [{"nom": "chaton", "poids": 58.0}]}
+{"terme": "chaudière", "lemme": null, "cibles": [{"nom": "chaudière", "poids": 51.0}]}
+{"terme": "chauffage", "lemme": null, "cibles": [{"nom": "chauffage", "poids": 57.0}]}
+{"terme": "chauffeur", "lemme": null, "cibles": [{"nom": "chauffeur", "poids": 56.0}]}
+{"terme": "chaussettes", "lemme": "chaussette", "cibles": [{"nom": "chaussette", "poids": 76.0}]}
+{"terme": "chaussure", "lemme": null, "cibles": [{"nom": "chaussure", "poids": 54.0}]}
+{"terme": "chaussures", "lemme": "chaussure", "cibles": [{"nom": "chaussure", "poids": 71.0}]}
+{"terme": "chaîne", "lemme": "chaîner", "cibles": [{"nom": "chaîner", "poids": 199.0}, {"nom": "chaîne", "poids": 152.0}]}
+{"terme": "chef", "lemme": null, "cibles": [{"nom": "chef", "poids": 51.0}]}
+{"terme": "cheminots", "lemme": "cheminot", "cibles": [{"nom": "cheminot", "poids": 85.0}]}
+{"terme": "cheminée", "lemme": "cheminer", "cibles": [{"nom": "cheminer", "poids": 91.0}, {"nom": "cheminée", "poids": 54.0}]}
+{"terme": "chemise", "lemme": "chemiser", "cibles": [{"nom": "chemiser", "poids": 186.0}, {"nom": "chemise", "poids": 55.0}]}
+{"terme": "chemises", "lemme": "chemise", "cibles": [{"nom": "chemise", "poids": 149.0}, {"nom": "chemiser", "poids": 109.0}]}
+{"terme": "chercheur", "lemme": null, "cibles": [{"nom": "chercheur", "poids": 56.0}]}
+{"terme": "cheval", "lemme": null, "cibles": [{"nom": "cheval", "poids": 92.0}]}
+{"terme": "chevalet", "lemme": null, "cibles": [{"nom": "chevalet", "poids": 52.0}]}
+{"terme": "chevalier", "lemme": null, "cibles": [{"nom": "chevalier", "poids": 59.0}]}
+{"terme": "chevaux", "lemme": "cheval", "cibles": [{"nom": "cheval", "poids": 127.0}]}
+{"terme": "cheveux", "lemme": "cheveu", "cibles": [{"nom": "cheveu", "poids": 75.0}, {"nom": "cheveux", "poids": 59.0}]}
+{"terme": "chien", "lemme": null, "cibles": [{"nom": "chien", "poids": 85.0}]}
+{"terme": "chiffrement", "lemme": null, "cibles": [{"nom": "chiffrement", "poids": 58.0}]}
+{"terme": "chimie", "lemme": null, "cibles": [{"nom": "chimie", "poids": 55.0}]}
+{"terme": "chiot", "lemme": null, "cibles": [{"nom": "chiot", "poids": 51.0}]}
+{"terme": "chirurgien", "lemme": null, "cibles": [{"nom": "chirurgien", "poids": 51.0}]}
+{"terme": "choc", "lemme": null, "cibles": [{"nom": "choc", "poids": 58.0}]}
+{"terme": "chocolat", "lemme": null, "cibles": [{"nom": "chocolat", "poids": 56.0}]}
+{"terme": "chocolatier", "lemme": null, "cibles": [{"nom": "chocolatier", "poids": 51.0}]}
+{"terme": "chute", "lemme": "chuter", "cibles": [{"nom": "chuter", "poids": 196.0}, {"nom": "chute", "poids": 54.0}]}
+{"terme": "château", "lemme": null, "cibles": [{"nom": "château", "poids": 57.0}]}
+{"terme": "chêne", "lemme": null, "cibles": [{"nom": "chêne", "poids": 51.0}]}
+{"terme": "cicatrice", "lemme": null, "cibles": [{"nom": "cicatrice", "poids": 54.0}]}
+{"terme": "cidre", "lemme": null, "cibles": [{"nom": "cidre", "poids": 55.0}]}
+{"terme": "ciel", "lemme": null, "cibles": [{"nom": "ciel", "poids": 56.0}]}
+{"terme": "cigares", "lemme": "cigarer", "cibles": [{"nom": "cigarer", "poids": 78.0}, {"nom": "cigare", "poids": 50.0}]}
+{"terme": "cigogne", "lemme": "cigogner", "cibles": [{"nom": "cigogner", "poids": 149.0}, {"nom": "cigogne", "poids": 59.0}]}
+{"terme": "ciment", "lemme": "cimer", "cibles": [{"nom": "cimer", "poids": 79.0}, {"nom": "ciment", "poids": 55.0}]}
+{"terme": "cimenterie", "lemme": null, "cibles": [{"nom": "cimenterie", "poids": 53.0}]}
+{"terme": "cinéma", "lemme": null, "cibles": [{"nom": "cinéma", "poids": 55.0}]}
+{"terme": "circuit", "lemme": "circuir", "cibles": [{"nom": "circuit", "poids": 58.0}, {"nom": "circuir", "poids": 34.0}]}
+{"terme": "circulation", "lemme": null, "cibles": [{"nom": "circulation", "poids": 59.0}]}
+{"terme": "cire", "lemme": "cirer", "cibles": [{"nom": "cirer", "poids": 193.0}, {"nom": "cire", "poids": 58.0}]}
+{"terme": "ciseaux", "lemme": "ciseau", "cibles": [{"nom": "ciseau", "poids": 75.0}, {"nom": "ciseaux", "poids": 58.0}]}
+{"terme": "citron", "lemme": null, "cibles": [{"nom": "citron", "poids": 57.0}]}
+{"terme": "clarté", "lemme": null, "cibles": [{"nom": "clarté", "poids": 58.0}]}
+{"terme": "classe", "lemme": "classer", "cibles": [{"nom": "classe", "poids": 241.0}, {"nom": "classer", "poids": 185.0}]}
+{"terme": "clavier", "lemme": null, "cibles": [{"nom": "clavier", "poids": 55.0}]}
+{"terme": "cliché", "lemme": "clicher", "cibles": [{"nom": "clicher", "poids": 90.0}, {"nom": "cliché", "poids": 59.0}]}
+{"terme": "client", "lemme": null, "cibles": [{"nom": "client", "poids": 102.0}]}
+{"terme": "clip", "lemme": null, "cibles": [{"nom": "clip", "poids": 59.0}]}
+{"terme": "clocher", "lemme": null, "cibles": [{"nom": "clocher", "poids": 57.0}]}
+{"terme": "cloison", "lemme": null, "cibles": [{"nom": "cloison", "poids": 51.0}]}
+{"terme": "cloques", "lemme": "cloquer", "cibles": [{"nom": "cloquer", "poids": 108.0}, {"nom": "cloque", "poids": 74.0}]}
+{"terme": "clou", "lemme": null, "cibles": [{"nom": "clou", "poids": 53.0}]}
+{"terme": "clown", "lemme": null, "cibles": [{"nom": "clown", "poids": 59.0}]}
+{"terme": "club", "lemme": null, "cibles": [{"nom": "club", "poids": 52.0}]}
+{"terme": "clé", "lemme": null, "cibles": [{"nom": "clé", "poids": 107.0}]}
+{"terme": "clés", "lemme": "clé", "cibles": [{"nom": "clé", "poids": 81.0}]}
+{"terme": "cocktail", "lemme": null, "cibles": [{"nom": "cocktail", "poids": 56.0}]}
+{"terme": "code", "lemme": "coder", "cibles": [{"nom": "coder", "poids": 191.0}, {"nom": "code", "poids": 55.0}]}
+{"terme": "coffre", "lemme": "coffrer", "cibles": [{"nom": "coffrer", "poids": 193.0}, {"nom": "coffre", "poids": 51.0}]}
+{"terme": "coiffure", "lemme": null, "cibles": [{"nom": "coiffure", "poids": 57.0}]}
+{"terme": "col", "lemme": null, "cibles": [{"nom": "col", "poids": 54.0}]}
+{"terme": "colis", "lemme": null, "cibles": [{"nom": "colis", "poids": 60.0}]}
+{"terme": "colisée", "lemme": "coliser", "cibles": [{"nom": "coliser", "poids": 58.0}]}
+{"terme": "collectionneur", "lemme": null, "cibles": [{"nom": "collectionneur", "poids": 58.0}]}
+{"terme": "collier", "lemme": null, "cibles": [{"nom": "collier", "poids": 54.0}]}
+{"terme": "collines", "lemme": "colline", "cibles": [{"nom": "colline", "poids": 72.0}]}
+{"terme": "colloque", "lemme": "colloquer", "cibles": [{"nom": "colloquer", "poids": 198.0}, {"nom": "colloque", "poids": 57.0}]}
+{"terme": "collègue", "lemme": null, "cibles": [{"nom": "collègue", "poids": 53.0}]}
+{"terme": "colombe", "lemme": null, "cibles": [{"nom": "colombe", "poids": 52.0}]}
+{"terme": "colonel", "lemme": null, "cibles": [{"nom": "colonel", "poids": 55.0}]}
+{"terme": "colonne", "lemme": null, "cibles": [{"nom": "colonne", "poids": 57.0}]}
+{"terme": "combustion", "lemme": null, "cibles": [{"nom": "combustion", "poids": 59.0}]}
+{"terme": "comité", "lemme": null, "cibles": [{"nom": "comité", "poids": 55.0}]}
+{"terme": "commandant", "lemme": "commander", "cibles": [{"nom": "commander", "poids": 69.0}, {"nom": "commandant", "poids": 60.0}]}
+{"terme": "commentaire", "lemme": null, "cibles": [{"nom": "commentaire", "poids": 51.0}]}
+{"terme": "commerce", "lemme": "commercer", "cibles": [{"nom": "commercer", "poids": 192.0}, {"nom": "commerce", "poids": 58.0}]}
+{"terme": "commerçant", "lemme": "commercer", "cibles": [{"nom": "commercer", "poids": 72.0}, {"nom": "commerçant", "poids": 54.0}]}
+{"terme": "commissaire", "lemme": null, "cibles": [{"nom": "commissaire", "poids": 53.0}]}
+{"terme": "commission", "lemme": null, "cibles": [{"nom": "commission", "poids": 60.0}]}
+{"terme": "commune", "lemme": "commun", "cibles": [{"nom": "commun", "poids": 67.0}, {"nom": "commune", "poids": 60.0}]}
+{"terme": "complexité", "lemme": null, "cibles": [{"nom": "complexité", "poids": 56.0}]}
+{"terme": "complice", "lemme": null, "cibles": [{"nom": "complice", "poids": 59.0}]}
+{"terme": "compositeur", "lemme": null, "cibles": [{"nom": "compositeur", "poids": 55.0}]}
+{"terme": "compression", "lemme": null, "cibles": [{"nom": "compression", "poids": 55.0}]}
+{"terme": "comptable", "lemme": null, "cibles": [{"nom": "comptable", "poids": 59.0}]}
+{"terme": "compte", "lemme": "compter", "cibles": [{"nom": "compter", "poids": 187.0}, {"nom": "compte", "poids": 85.0}]}
+{"terme": "comptoir", "lemme": null, "cibles": [{"nom": "comptoir", "poids": 60.0}]}
+{"terme": "comtesse", "lemme": "comte", "cibles": [{"nom": "comte", "poids": 60.0}, {"nom": "comtesse", "poids": 57.0}]}
+{"terme": "comédie", "lemme": null, "cibles": [{"nom": "comédie", "poids": 52.0}]}
+{"terme": "concert", "lemme": null, "cibles": [{"nom": "concert", "poids": 54.0}]}
+{"terme": "concours", "lemme": "concourir", "cibles": [{"nom": "concourir", "poids": 138.0}, {"nom": "concours", "poids": 53.0}]}
+{"terme": "conducteur", "lemme": null, "cibles": [{"nom": "conducteur", "poids": 55.0}]}
+{"terme": "conduite", "lemme": "conduire", "cibles": [{"nom": "conduire", "poids": 85.0}, {"nom": "conduite", "poids": 51.0}]}
+{"terme": "confinement", "lemme": null, "cibles": [{"nom": "confinement", "poids": 57.0}]}
+{"terme": "confiture", "lemme": "confiturer", "cibles": [{"nom": "confiturer", "poids": 176.0}, {"nom": "confiture", "poids": 53.0}]}
+{"terme": "conflit", "lemme": null, "cibles": [{"nom": "conflit", "poids": 55.0}]}
+{"terme": "conférence", "lemme": "conférencer", "cibles": [{"nom": "conférencer", "poids": 178.0}, {"nom": "conférence", "poids": 59.0}]}
+{"terme": "congélation", "lemme": null, "cibles": [{"nom": "congélation", "poids": 57.0}]}
+{"terme": "conseiller", "lemme": null, "cibles": [{"nom": "conseiller", "poids": 58.0}]}
+{"terme": "conserve", "lemme": "conserver", "cibles": [{"nom": "conserver", "poids": 192.0}, {"nom": "conserve", "poids": 52.0}]}
+{"terme": "constructeur", "lemme": null, "cibles": [{"nom": "constructeur", "poids": 56.0}]}
+{"terme": "construction", "lemme": null, "cibles": [{"nom": "construction", "poids": 51.0}]}
+{"terme": "conséquences", "lemme": "conséquence", "cibles": [{"nom": "conséquence", "poids": 77.0}]}
+{"terme": "conte", "lemme": "conter", "cibles": [{"nom": "conter", "poids": 191.0}, {"nom": "conte", "poids": 53.0}]}
+{"terme": "contrôle", "lemme": "contrôler", "cibles": [{"nom": "contrôler", "poids": 186.0}, {"nom": "contrôle", "poids": 60.0}]}
+{"terme": "contrôleur", "lemme": null, "cibles": [{"nom": "contrôleur", "poids": 60.0}]}
+{"terme": "copeau", "lemme": null, "cibles": [{"nom": "copeau", "poids": 54.0}]}
+{"terme": "copies", "lemme": "copier", "cibles": [{"nom": "copier", "poids": 109.0}, {"nom": "copie", "poids": 69.0}]}
+{"terme": "copropriété", "lemme": null, "cibles": [{"nom": "copropriété", "poids": 58.0}]}
+{"terme": "coque", "lemme": "coquer", "cibles": [{"nom": "coquer", "poids": 173.0}, {"nom": "coque", "poids": 57.0}]}
+{"terme": "coquille", "lemme": "coquiller", "cibles": [{"nom": "coquiller", "poids": 198.0}, {"nom": "coquille", "poids": 57.0}]}
+{"terme": "corail", "lemme": null, "cibles": [{"nom": "corail", "poids": 57.0}]}
+{"terme": "corde", "lemme": "corder", "cibles": [{"nom": "corder", "poids": 197.0}, {"nom": "corde", "poids": 52.0}]}
+{"terme": "cordonnier", "lemme": null, "cibles": [{"nom": "cordonnier", "poids": 59.0}]}
+{"terme": "corne", "lemme": "corner", "cibles": [{"nom": "corner", "poids": 217.0}, {"nom": "corne", "poids": 178.0}]}
+{"terme": "correction", "lemme": null, "cibles": [{"nom": "correction", "poids": 52.0}]}
+{"terme": "correspondant", "lemme": "correspondre", "cibles": [{"nom": "correspondre", "poids": 69.0}, {"nom": "correspondant", "poids": 51.0}]}
+{"terme": "costume", "lemme": "costumer", "cibles": [{"nom": "costumer", "poids": 198.0}, {"nom": "costume", "poids": 59.0}]}
+{"terme": "coton", "lemme": null, "cibles": [{"nom": "coton", "poids": 55.0}]}
+{"terme": "coupe", "lemme": "couper", "cibles": [{"nom": "couper", "poids": 203.0}, {"nom": "coupe", "poids": 54.0}]}
+{"terme": "courage", "lemme": null, "cibles": [{"nom": "courage", "poids": 60.0}]}
+{"terme": "courbatures", "lemme": "courbaturer", "cibles": [{"nom": "courbaturer", "poids": 111.0}, {"nom": "courbature", "poids": 72.0}]}
+{"terme": "coureur", "lemme": null, "cibles": [{"nom": "coureur", "poids": 56.0}]}
+{"terme": "cours", "lemme": "courir", "cibles": [{"nom": "courir", "poids": 143.0}, {"nom": "cour", "poids": 69.0}, {"nom": "cours", "poids": 54.0}]}
+{"terme": "course", "lemme": "courser", "cibles": [{"nom": "courser", "poids": 192.0}, {"nom": "course", "poids": 60.0}]}
+{"terme": "coursier", "lemme": null, "cibles": [{"nom": "coursier", "poids": 55.0}]}
+{"terme": "court-circuit", "lemme": null, "cibles": [{"nom": "court-circuit", "poids": 29.0}]}
+{"terme": "cousin", "lemme": null, "cibles": [{"nom": "cousin", "poids": 52.0}]}
+{"terme": "couteau", "lemme": null, "cibles": [{"nom": "couteau", "poids": 58.0}]}
+{"terme": "couteaux", "lemme": "couteau", "cibles": [{"nom": "couteau", "poids": 54.0}]}
+{"terme": "couture", "lemme": "couturer", "cibles": [{"nom": "couturer", "poids": 191.0}, {"nom": "couture", "poids": 54.0}]}
+{"terme": "couturière", "lemme": "couturier", "cibles": [{"nom": "couturier", "poids": 68.0}, {"nom": "couturière", "poids": 59.0}]}
+{"terme": "couverts", "lemme": "couvrir", "cibles": [{"nom": "couvrir", "poids": 93.0}, {"nom": "couvert", "poids": 51.0}]}
+{"terme": "couverture", "lemme": null, "cibles": [{"nom": "couverture", "poids": 55.0}]}
+{"terme": "couvreur", "lemme": null, "cibles": [{"nom": "couvreur", "poids": 56.0}]}
+{"terme": "crabe", "lemme": null, "cibles": [{"nom": "crabe", "poids": 56.0}]}
+{"terme": "cratère", "lemme": null, "cibles": [{"nom": "cratère", "poids": 55.0}]}
+{"terme": "crayon", "lemme": null, "cibles": [{"nom": "crayon", "poids": 56.0}]}
+{"terme": "creusement", "lemme": null, "cibles": [{"nom": "creusement", "poids": 57.0}]}
+{"terme": "crime", "lemme": null, "cibles": [{"nom": "crime", "poids": 51.0}]}
+{"terme": "crin", "lemme": null, "cibles": [{"nom": "crin", "poids": 52.0}]}
+{"terme": "crinière", "lemme": null, "cibles": [{"nom": "crinière", "poids": 58.0}]}
+{"terme": "criquet", "lemme": null, "cibles": [{"nom": "criquet", "poids": 54.0}]}
+{"terme": "cris", "lemme": "cri", "cibles": [{"nom": "cri", "poids": 75.0}]}
+{"terme": "crise", "lemme": "criser", "cibles": [{"nom": "crise", "poids": 281.0}, {"nom": "criser", "poids": 175.0}]}
+{"terme": "cristal", "lemme": null, "cibles": [{"nom": "cristal", "poids": 53.0}]}
+{"terme": "croissance", "lemme": null, "cibles": [{"nom": "croissance", "poids": 55.0}]}
+{"terme": "croissant", "lemme": "croître", "cibles": [{"nom": "croître", "poids": 76.0}, {"nom": "croissant", "poids": 51.0}]}
+{"terme": "croquis", "lemme": null, "cibles": [{"nom": "croquis", "poids": 59.0}]}
+{"terme": "cruauté", "lemme": null, "cibles": [{"nom": "cruauté", "poids": 51.0}]}
+{"terme": "crâne", "lemme": "crâner", "cibles": [{"nom": "crâner", "poids": 183.0}, {"nom": "crâne", "poids": 52.0}]}
+{"terme": "cueillette", "lemme": null, "cibles": [{"nom": "cueillette", "poids": 60.0}]}
+{"terme": "cuillère", "lemme": null, "cibles": [{"nom": "cuillère", "poids": 81.0}]}
+{"terme": "cuir", "lemme": null, "cibles": [{"nom": "cuir", "poids": 54.0}]}
+{"terme": "cuisine", "lemme": "cuisiner", "cibles": [{"nom": "cuisiner", "poids": 212.0}, {"nom": "cuisine", "poids": 169.0}]}
+{"terme": "cuisinier", "lemme": null, "cibles": [{"nom": "cuisinier", "poids": 57.0}]}
+{"terme": "cuisson", "lemme": null, "cibles": [{"nom": "cuisson", "poids": 59.0}]}
+{"terme": "cuivre", "lemme": "cuivrer", "cibles": [{"nom": "cuivrer", "poids": 183.0}, {"nom": "cuivre", "poids": 51.0}]}
+{"terme": "curieux", "lemme": null, "cibles": [{"nom": "curieux", "poids": 52.0}]}
+{"terme": "curiosité", "lemme": null, "cibles": [{"nom": "curiosité", "poids": 56.0}]}
+{"terme": "curry", "lemme": null, "cibles": [{"nom": "curry", "poids": 52.0}]}
+{"terme": "curé", "lemme": "curer", "cibles": [{"nom": "curer", "poids": 94.0}, {"nom": "curé", "poids": 58.0}]}
+{"terme": "cécité", "lemme": null, "cibles": [{"nom": "cécité", "poids": 58.0}]}
+{"terme": "céramique", "lemme": "céramiquer", "cibles": [{"nom": "céramiquer", "poids": 159.0}, {"nom": "céramique", "poids": 59.0}]}
+{"terme": "cérémonie", "lemme": null, "cibles": [{"nom": "cérémonie", "poids": 52.0}]}
+{"terme": "daim", "lemme": null, "cibles": [{"nom": "daim", "poids": 56.0}]}
+{"terme": "dalle", "lemme": "daller", "cibles": [{"nom": "daller", "poids": 198.0}, {"nom": "dalle", "poids": 53.0}]}
+{"terme": "danse", "lemme": "danser", "cibles": [{"nom": "danse", "poids": 338.0}, {"nom": "danser", "poids": 203.0}]}
+{"terme": "danseuse", "lemme": "danseur", "cibles": [{"nom": "danseur", "poids": 54.0}, {"nom": "danseuse", "poids": 31.0}]}
+{"terme": "dard", "lemme": null, "cibles": [{"nom": "dard", "poids": 60.0}]}
+{"terme": "dattes", "lemme": "datte", "cibles": [{"nom": "datte", "poids": 49.0}]}
+{"terme": "dauphin", "lemme": null, "cibles": [{"nom": "dauphin", "poids": 52.0}]}
+{"terme": "dentelle", "lemme": "denteler", "cibles": [{"nom": "denteler", "poids": 194.0}, {"nom": "dentelle", "poids": 51.0}]}
+{"terme": "dessin", "lemme": null, "cibles": [{"nom": "dessin", "poids": 59.0}]}
+{"terme": "destruction", "lemme": null, "cibles": [{"nom": "destruction", "poids": 56.0}]}
+{"terme": "dettes", "lemme": "dette", "cibles": [{"nom": "dette", "poids": 76.0}, {"nom": "dettes", "poids": 60.0}]}
+{"terme": "devoir", "lemme": null, "cibles": [{"nom": "devoir", "poids": 58.0}]}
+{"terme": "diagnostic", "lemme": null, "cibles": [{"nom": "diagnostic", "poids": 52.0}]}
+{"terme": "diagramme", "lemme": null, "cibles": [{"nom": "diagramme", "poids": 59.0}]}
+{"terme": "diamant", "lemme": null, "cibles": [{"nom": "diamant", "poids": 53.0}]}
+{"terme": "diamants", "lemme": "diamant", "cibles": [{"nom": "diamant", "poids": 70.0}]}
+{"terme": "dictionnaire", "lemme": null, "cibles": [{"nom": "dictionnaire", "poids": 61.0}]}
+{"terme": "diffusion", "lemme": null, "cibles": [{"nom": "diffusion", "poids": 52.0}]}
+{"terme": "dinosaure", "lemme": null, "cibles": [{"nom": "dinosaure", "poids": 54.0}]}
+{"terme": "diplomate", "lemme": null, "cibles": [{"nom": "diplomate", "poids": 54.0}]}
+{"terme": "directeur", "lemme": null, "cibles": [{"nom": "directeur", "poids": 52.0}]}
+{"terme": "disciple", "lemme": null, "cibles": [{"nom": "disciple", "poids": 55.0}]}
+{"terme": "discours", "lemme": "discourir", "cibles": [{"nom": "discourir", "poids": 134.0}, {"nom": "discours", "poids": 51.0}]}
+{"terme": "discrétion", "lemme": null, "cibles": [{"nom": "discrétion", "poids": 59.0}]}
+{"terme": "discussion", "lemme": null, "cibles": [{"nom": "discussion", "poids": 53.0}]}
+{"terme": "distillation", "lemme": null, "cibles": [{"nom": "distillation", "poids": 53.0}]}
+{"terme": "dizaine", "lemme": null, "cibles": [{"nom": "dizaine", "poids": 53.0}]}
+{"terme": "docilité", "lemme": null, "cibles": [{"nom": "docilité", "poids": 57.0}]}
+{"terme": "doctorant", "lemme": null, "cibles": [{"nom": "doctorant", "poids": 56.0}]}
+{"terme": "documentaire", "lemme": null, "cibles": [{"nom": "documentaire", "poids": 51.0}]}
+{"terme": "doigt", "lemme": null, "cibles": [{"nom": "doigt", "poids": 53.0}]}
+{"terme": "domaine", "lemme": null, "cibles": [{"nom": "domaine", "poids": 55.0}]}
+{"terme": "dommages", "lemme": "dommager", "cibles": [{"nom": "dommager", "poids": 94.0}, {"nom": "dommage", "poids": 73.0}, {"nom": "dommages", "poids": 60.0}]}
+{"terme": "données", "lemme": "donner", "cibles": [{"nom": "donner", "poids": 83.0}, {"nom": "donnée", "poids": 75.0}, {"nom": "donné", "poids": 54.0}, {"nom": "données", "poids": 27.0}]}
+{"terme": "dosage", "lemme": null, "cibles": [{"nom": "dosage", "poids": 56.0}]}
+{"terme": "dose", "lemme": "doser", "cibles": [{"nom": "doser", "poids": 204.0}, {"nom": "dose", "poids": 53.0}]}
+{"terme": "douceur", "lemme": null, "cibles": [{"nom": "douceur", "poids": 59.0}]}
+{"terme": "douche", "lemme": "doucher", "cibles": [{"nom": "doucher", "poids": 206.0}, {"nom": "douche", "poids": 58.0}]}
+{"terme": "douleur", "lemme": null, "cibles": [{"nom": "douleur", "poids": 51.0}]}
+{"terme": "douzaine", "lemme": null, "cibles": [{"nom": "douzaine", "poids": 59.0}]}
+{"terme": "doyen", "lemme": null, "cibles": [{"nom": "doyen", "poids": 53.0}]}
+{"terme": "dragon", "lemme": null, "cibles": [{"nom": "dragon", "poids": 58.0}]}
+{"terme": "dressage", "lemme": null, "cibles": [{"nom": "dressage", "poids": 60.0}]}
+{"terme": "duchesse", "lemme": "duc", "cibles": [{"nom": "duc", "poids": 54.0}, {"nom": "duchesse", "poids": 51.0}]}
+{"terme": "dunes", "lemme": "dune", "cibles": [{"nom": "dune", "poids": 72.0}]}
+{"terme": "dureté", "lemme": null, "cibles": [{"nom": "dureté", "poids": 53.0}]}
+{"terme": "débat", "lemme": "débattre", "cibles": [{"nom": "débattre", "poids": 87.0}, {"nom": "débat", "poids": 52.0}]}
+{"terme": "débutant", "lemme": "débuter", "cibles": [{"nom": "débuter", "poids": 73.0}, {"nom": "débutant", "poids": 57.0}]}
+{"terme": "déchargement", "lemme": null, "cibles": [{"nom": "déchargement", "poids": 59.0}]}
+{"terme": "déchets", "lemme": "déchet", "cibles": [{"nom": "déchet", "poids": 79.0}, {"nom": "déchets", "poids": 32.0}]}
+{"terme": "décision", "lemme": null, "cibles": [{"nom": "décision", "poids": 55.0}]}
+{"terme": "décombres", "lemme": "décombrer", "cibles": [{"nom": "décombrer", "poids": 115.0}, {"nom": "décombres", "poids": 59.0}]}
+{"terme": "découpe", "lemme": "découper", "cibles": [{"nom": "découper", "poids": 192.0}, {"nom": "découpe", "poids": 51.0}]}
+{"terme": "déesse", "lemme": null, "cibles": [{"nom": "déesse", "poids": 56.0}]}
+{"terme": "défaite", "lemme": "défaire", "cibles": [{"nom": "défaire", "poids": 86.0}, {"nom": "défait", "poids": 64.0}, {"nom": "défaite", "poids": 57.0}]}
+{"terme": "défense", "lemme": null, "cibles": [{"nom": "défense", "poids": 56.0}]}
+{"terme": "défenseur", "lemme": null, "cibles": [{"nom": "défenseur", "poids": 58.0}]}
+{"terme": "défilé", "lemme": "défiler", "cibles": [{"nom": "défiler", "poids": 76.0}, {"nom": "défilé", "poids": 56.0}]}
+{"terme": "dégustation", "lemme": null, "cibles": [{"nom": "dégustation", "poids": 54.0}]}
+{"terme": "dégâts", "lemme": "dégât", "cibles": [{"nom": "dégât", "poids": 71.0}, {"nom": "dégâts", "poids": 52.0}]}
+{"terme": "délégation", "lemme": null, "cibles": [{"nom": "délégation", "poids": 56.0}]}
+{"terme": "délégué", "lemme": "déléguer", "cibles": [{"nom": "déléguer", "poids": 96.0}, {"nom": "délégué", "poids": 60.0}]}
+{"terme": "démangeaisons", "lemme": "démangeaison", "cibles": [{"nom": "démangeaison", "poids": 69.0}]}
+{"terme": "démission", "lemme": null, "cibles": [{"nom": "démission", "poids": 56.0}]}
+{"terme": "démolition", "lemme": null, "cibles": [{"nom": "démolition", "poids": 54.0}]}
+{"terme": "démon", "lemme": null, "cibles": [{"nom": "démon", "poids": 53.0}]}
+{"terme": "démonstration", "lemme": null, "cibles": [{"nom": "démonstration", "poids": 55.0}]}
+{"terme": "démontage", "lemme": null, "cibles": [{"nom": "démontage", "poids": 55.0}]}
+{"terme": "député", "lemme": "députer", "cibles": [{"nom": "députer", "poids": 97.0}, {"nom": "député", "poids": 51.0}]}
+{"terme": "députés", "lemme": "députer", "cibles": [{"nom": "députer", "poids": 92.0}, {"nom": "député", "poids": 78.0}]}
+{"terme": "désert", "lemme": null, "cibles": [{"nom": "désert", "poids": 54.0}]}
+{"terme": "déserteur", "lemme": null, "cibles": [{"nom": "déserteur", "poids": 60.0}]}
+{"terme": "déshydratation", "lemme": null, "cibles": [{"nom": "déshydratation", "poids": 52.0}]}
+{"terme": "désordre", "lemme": null, "cibles": [{"nom": "désordre", "poids": 58.0}]}
+{"terme": "détecteur", "lemme": null, "cibles": [{"nom": "détecteur", "poids": 57.0}]}
+{"terme": "détritus", "lemme": null, "cibles": [{"nom": "détritus", "poids": 59.0}]}
+{"terme": "développeur", "lemme": null, "cibles": [{"nom": "développeur", "poids": 54.0}]}
+{"terme": "dôme", "lemme": null, "cibles": [{"nom": "dôme", "poids": 60.0}]}
+{"terme": "eau", "lemme": null, "cibles": [{"nom": "eau", "poids": 59.0}]}
+{"terme": "eaux", "lemme": "eau", "cibles": [{"nom": "eau", "poids": 69.0}, {"nom": "eaux", "poids": 52.0}]}
+{"terme": "effets", "lemme": "effet", "cibles": [{"nom": "effet", "poids": 70.0}, {"nom": "effets", "poids": 52.0}]}
+{"terme": "effigie", "lemme": "effigier", "cibles": [{"nom": "effigier", "poids": 187.0}, {"nom": "effigie", "poids": 55.0}]}
+{"terme": "effort", "lemme": null, "cibles": [{"nom": "effort", "poids": 58.0}]}
+{"terme": "emballage", "lemme": null, "cibles": [{"nom": "emballage", "poids": 52.0}]}
+{"terme": "embout", "lemme": null, "cibles": [{"nom": "embout", "poids": 54.0}]}
+{"terme": "embouteillage", "lemme": null, "cibles": [{"nom": "embouteillage", "poids": 55.0}]}
+{"terme": "embouteillages", "lemme": "embouteillage", "cibles": [{"nom": "embouteillage", "poids": 47.0}]}
+{"terme": "empereur", "lemme": null, "cibles": [{"nom": "empereur", "poids": 53.0}]}
+{"terme": "employeur", "lemme": null, "cibles": [{"nom": "employeur", "poids": 57.0}]}
+{"terme": "employé", "lemme": "employer", "cibles": [{"nom": "employer", "poids": 85.0}, {"nom": "employé", "poids": 53.0}]}
+{"terme": "encre", "lemme": "encrer", "cibles": [{"nom": "encrer", "poids": 200.0}, {"nom": "encre", "poids": 55.0}]}
+{"terme": "encyclopédie", "lemme": "encyclopédier", "cibles": [{"nom": "encyclopédier", "poids": 259.0}, {"nom": "encyclopédie", "poids": 57.0}]}
+{"terme": "enfance", "lemme": null, "cibles": [{"nom": "enfance", "poids": 51.0}]}
+{"terme": "enfant", "lemme": null, "cibles": [{"nom": "enfant", "poids": 56.0}]}
+{"terme": "enfants", "lemme": "enfant", "cibles": [{"nom": "enfant", "poids": 59.0}]}
+{"terme": "ennui", "lemme": null, "cibles": [{"nom": "ennui", "poids": 56.0}]}
+{"terme": "enquête", "lemme": "enquêter", "cibles": [{"nom": "enquêter", "poids": 188.0}, {"nom": "enquête", "poids": 54.0}]}
+{"terme": "enregistrement", "lemme": null, "cibles": [{"nom": "enregistrement", "poids": 56.0}]}
+{"terme": "entonnoir", "lemme": null, "cibles": [{"nom": "entonnoir", "poids": 55.0}]}
+{"terme": "entraînement", "lemme": null, "cibles": [{"nom": "entraînement", "poids": 56.0}]}
+{"terme": "entraîneur", "lemme": null, "cibles": [{"nom": "entraîneur", "poids": 58.0}]}
+{"terme": "entreprise", "lemme": "entreprendre", "cibles": [{"nom": "entreprendre", "poids": 87.0}, {"nom": "entreprise", "poids": 64.0}]}
+{"terme": "entêtement", "lemme": null, "cibles": [{"nom": "entêtement", "poids": 55.0}]}
+{"terme": "envol", "lemme": null, "cibles": [{"nom": "envol", "poids": 51.0}]}
+{"terme": "escalade", "lemme": "escalader", "cibles": [{"nom": "escalader", "poids": 203.0}, {"nom": "escalade", "poids": 57.0}]}
+{"terme": "escalier", "lemme": null, "cibles": [{"nom": "escalier", "poids": 51.0}]}
+{"terme": "escargot", "lemme": null, "cibles": [{"nom": "escargot", "poids": 59.0}]}
+{"terme": "espionnage", "lemme": null, "cibles": [{"nom": "espionnage", "poids": 51.0}]}
+{"terme": "esquisse", "lemme": "esquisser", "cibles": [{"nom": "esquisser", "poids": 183.0}, {"nom": "esquisse", "poids": 54.0}]}
+{"terme": "essaim", "lemme": null, "cibles": [{"nom": "essaim", "poids": 52.0}]}
+{"terme": "essence", "lemme": null, "cibles": [{"nom": "essence", "poids": 55.0}]}
+{"terme": "essieu", "lemme": null, "cibles": [{"nom": "essieu", "poids": 56.0}]}
+{"terme": "essoreuse", "lemme": null, "cibles": [{"nom": "essoreuse", "poids": 60.0}]}
+{"terme": "estampe", "lemme": "estamper", "cibles": [{"nom": "estamper", "poids": 194.0}, {"nom": "estampe", "poids": 53.0}]}
+{"terme": "estampes", "lemme": "estamper", "cibles": [{"nom": "estamper", "poids": 108.0}, {"nom": "estampe", "poids": 71.0}]}
+{"terme": "euphorie", "lemme": null, "cibles": [{"nom": "euphorie", "poids": 57.0}]}
+{"terme": "examen", "lemme": null, "cibles": [{"nom": "examen", "poids": 52.0}]}
+{"terme": "examens", "lemme": "examen", "cibles": [{"nom": "examen", "poids": 77.0}]}
+{"terme": "exiguïté", "lemme": null, "cibles": [{"nom": "exiguïté", "poids": 58.0}]}
+{"terme": "exode", "lemme": null, "cibles": [{"nom": "exode", "poids": 59.0}]}
+{"terme": "expert", "lemme": null, "cibles": [{"nom": "expert", "poids": 55.0}]}
+{"terme": "explication", "lemme": null, "cibles": [{"nom": "explication", "poids": 57.0}]}
+{"terme": "explosion", "lemme": null, "cibles": [{"nom": "explosion", "poids": 59.0}]}
+{"terme": "exposition", "lemme": null, "cibles": [{"nom": "exposition", "poids": 59.0}]}
+{"terme": "exposé", "lemme": "exposer", "cibles": [{"nom": "exposer", "poids": 96.0}, {"nom": "exposé", "poids": 54.0}]}
+{"terme": "expérience", "lemme": null, "cibles": [{"nom": "expérience", "poids": 53.0}]}
+{"terme": "extincteur", "lemme": null, "cibles": [{"nom": "extincteur", "poids": 58.0}]}
+{"terme": "extraction", "lemme": null, "cibles": [{"nom": "extraction", "poids": 55.0}]}
+{"terme": "facteur", "lemme": null, "cibles": [{"nom": "facteur", "poids": 54.0}]}
+{"terme": "faculté", "lemme": null, "cibles": [{"nom": "faculté", "poids": 53.0}]}
+{"terme": "faim", "lemme": null, "cibles": [{"nom": "faim", "poids": 55.0}]}
+{"terme": "falaise", "lemme": "falaiser", "cibles": [{"nom": "falaiser", "poids": 159.0}, {"nom": "falaise", "poids": 51.0}]}
+{"terme": "falaises", "lemme": "falaiser", "cibles": [{"nom": "falaiser", "poids": 89.0}, {"nom": "falaise", "poids": 71.0}]}
+{"terme": "famille", "lemme": null, "cibles": [{"nom": "famille", "poids": 55.0}]}
+{"terme": "fantômes", "lemme": "fantômer", "cibles": [{"nom": "fantômer", "poids": 97.0}, {"nom": "fantôme", "poids": 70.0}]}
+{"terme": "farine", "lemme": "fariner", "cibles": [{"nom": "farine", "poids": 284.0}, {"nom": "fariner", "poids": 202.0}]}
+{"terme": "fatigue", "lemme": "fatiguer", "cibles": [{"nom": "fatiguer", "poids": 197.0}, {"nom": "fatigue", "poids": 150.0}]}
+{"terme": "fauteuil", "lemme": null, "cibles": [{"nom": "fauteuil", "poids": 53.0}]}
+{"terme": "favelas", "lemme": "favela", "cibles": [{"nom": "favela", "poids": 73.0}]}
+{"terme": "façade", "lemme": null, "cibles": [{"nom": "façade", "poids": 60.0}]}
+{"terme": "faïence", "lemme": "faïencer", "cibles": [{"nom": "faïencer", "poids": 196.0}, {"nom": "faïence", "poids": 51.0}]}
+{"terme": "fenêtre", "lemme": "fenêtrer", "cibles": [{"nom": "fenêtrer", "poids": 178.0}, {"nom": "fenêtre", "poids": 52.0}]}
+{"terme": "fer", "lemme": null, "cibles": [{"nom": "fer", "poids": 60.0}]}
+{"terme": "ferme", "lemme": "fermer", "cibles": [{"nom": "fermer", "poids": 229.0}, {"nom": "ferme", "poids": 55.0}]}
+{"terme": "fermentation", "lemme": null, "cibles": [{"nom": "fermentation", "poids": 58.0}]}
+{"terme": "fermeture", "lemme": null, "cibles": [{"nom": "fermeture", "poids": 53.0}]}
+{"terme": "fermier", "lemme": null, "cibles": [{"nom": "fermier", "poids": 54.0}]}
+{"terme": "ferrage", "lemme": null, "cibles": [{"nom": "ferrage", "poids": 60.0}]}
+{"terme": "ferraille", "lemme": "ferrailler", "cibles": [{"nom": "ferrailler", "poids": 188.0}, {"nom": "ferraille", "poids": 51.0}]}
+{"terme": "ferronnier", "lemme": null, "cibles": [{"nom": "ferronnier", "poids": 55.0}]}
+{"terme": "ferveur", "lemme": null, "cibles": [{"nom": "ferveur", "poids": 51.0}]}
+{"terme": "festival", "lemme": null, "cibles": [{"nom": "festival", "poids": 53.0}]}
+{"terme": "feuille", "lemme": "feuiller", "cibles": [{"nom": "feuiller", "poids": 199.0}, {"nom": "feuille", "poids": 51.0}]}
+{"terme": "feutre", "lemme": "feutrer", "cibles": [{"nom": "feutrer", "poids": 199.0}, {"nom": "feutre", "poids": 51.0}]}
+{"terme": "fiabilité", "lemme": null, "cibles": [{"nom": "fiabilité", "poids": 51.0}]}
+{"terme": "fiancée", "lemme": "fiancer", "cibles": [{"nom": "fiancer", "poids": 88.0}, {"nom": "fiancée", "poids": 57.0}, {"nom": "fiancé", "poids": 56.0}]}
+{"terme": "fichiers", "lemme": "fichier", "cibles": [{"nom": "fichier", "poids": 73.0}]}
+{"terme": "fidèles", "lemme": "fidèle", "cibles": [{"nom": "fidèle", "poids": 103.0}]}
+{"terme": "figues", "lemme": "figue", "cibles": [{"nom": "figue", "poids": 78.0}]}
+{"terme": "figurine", "lemme": null, "cibles": [{"nom": "figurine", "poids": 51.0}]}
+{"terme": "fil", "lemme": null, "cibles": [{"nom": "fil", "poids": 68.0}]}
+{"terme": "filature", "lemme": "filaturer", "cibles": [{"nom": "filature", "poids": 54.0}, {"nom": "filaturer", "poids": 25.0}]}
+{"terme": "filet", "lemme": null, "cibles": [{"nom": "filet", "poids": 60.0}]}
+{"terme": "fille", "lemme": null, "cibles": [{"nom": "fille", "poids": 52.0}]}
+{"terme": "filleul", "lemme": null, "cibles": [{"nom": "filleul", "poids": 59.0}]}
+{"terme": "film", "lemme": null, "cibles": [{"nom": "film", "poids": 56.0}]}
+{"terme": "fils", "lemme": "fil", "cibles": [{"nom": "fil", "poids": 81.0}, {"nom": "fils", "poids": 60.0}]}
+{"terme": "filtrage", "lemme": null, "cibles": [{"nom": "filtrage", "poids": 57.0}]}
+{"terme": "filtration", "lemme": null, "cibles": [{"nom": "filtration", "poids": 51.0}]}
+{"terme": "finances", "lemme": "financer", "cibles": [{"nom": "financer", "poids": 105.0}, {"nom": "finance", "poids": 78.0}, {"nom": "finances", "poids": 52.0}]}
+{"terme": "finesse", "lemme": null, "cibles": [{"nom": "finesse", "poids": 53.0}]}
+{"terme": "fissures", "lemme": "fissurer", "cibles": [{"nom": "fissurer", "poids": 114.0}, {"nom": "fissure", "poids": 79.0}, {"nom": "fissures", "poids": 31.0}]}
+{"terme": "fixation", "lemme": null, "cibles": [{"nom": "fixation", "poids": 58.0}]}
+{"terme": "fièvre", "lemme": null, "cibles": [{"nom": "fièvre", "poids": 54.0}]}
+{"terme": "fjords", "lemme": "fjord", "cibles": [{"nom": "fjord", "poids": 72.0}]}
+{"terme": "flacon", "lemme": null, "cibles": [{"nom": "flacon", "poids": 58.0}]}
+{"terme": "flaque", "lemme": "flaquer", "cibles": [{"nom": "flaque", "poids": 224.0}, {"nom": "flaquer", "poids": 188.0}]}
+{"terme": "flaques", "lemme": "flaquer", "cibles": [{"nom": "flaquer", "poids": 114.0}, {"nom": "flaque", "poids": 71.0}]}
+{"terme": "fleur", "lemme": null, "cibles": [{"nom": "fleur", "poids": 53.0}]}
+{"terme": "fleuriste", "lemme": null, "cibles": [{"nom": "fleuriste", "poids": 57.0}]}
+{"terme": "fleurs", "lemme": "fleur", "cibles": [{"nom": "fleur", "poids": 68.0}]}
+{"terme": "flocon", "lemme": null, "cibles": [{"nom": "flocon", "poids": 52.0}]}
+{"terme": "flèche", "lemme": "flécher", "cibles": [{"nom": "flécher", "poids": 187.0}, {"nom": "flèche", "poids": 56.0}]}
+{"terme": "foire", "lemme": "foirer", "cibles": [{"nom": "foirer", "poids": 200.0}, {"nom": "foire", "poids": 58.0}]}
+{"terme": "fondateur", "lemme": null, "cibles": [{"nom": "fondateur", "poids": 51.0}]}
+{"terme": "fondeur", "lemme": null, "cibles": [{"nom": "fondeur", "poids": 51.0}]}
+{"terme": "fonte", "lemme": null, "cibles": [{"nom": "fonte", "poids": 95.0}]}
+{"terme": "football", "lemme": null, "cibles": [{"nom": "football", "poids": 51.0}]}
+{"terme": "forage", "lemme": null, "cibles": [{"nom": "forage", "poids": 58.0}]}
+{"terme": "forgeron", "lemme": null, "cibles": [{"nom": "forgeron", "poids": 54.0}]}
+{"terme": "formation", "lemme": null, "cibles": [{"nom": "formation", "poids": 51.0}]}
+{"terme": "forêt", "lemme": null, "cibles": [{"nom": "forêt", "poids": 53.0}]}
+{"terme": "fouille", "lemme": "fouiller", "cibles": [{"nom": "fouiller", "poids": 192.0}, {"nom": "fouille", "poids": 58.0}]}
+{"terme": "foulard", "lemme": null, "cibles": [{"nom": "foulard", "poids": 51.0}]}
+{"terme": "foule", "lemme": "fouler", "cibles": [{"nom": "fouler", "poids": 209.0}, {"nom": "foule", "poids": 52.0}]}
+{"terme": "four", "lemme": null, "cibles": [{"nom": "four", "poids": 53.0}]}
+{"terme": "fourmi", "lemme": null, "cibles": [{"nom": "fourmi", "poids": 60.0}]}
+{"terme": "fourmis", "lemme": "fourmi", "cibles": [{"nom": "fourmi", "poids": 76.0}]}
+{"terme": "fourrure", "lemme": null, "cibles": [{"nom": "fourrure", "poids": 57.0}]}
+{"terme": "fractures", "lemme": "fracturer", "cibles": [{"nom": "fracturer", "poids": 109.0}, {"nom": "fracture", "poids": 76.0}]}
+{"terme": "fragilité", "lemme": null, "cibles": [{"nom": "fragilité", "poids": 57.0}]}
+{"terme": "fraises", "lemme": "fraiser", "cibles": [{"nom": "fraiser", "poids": 115.0}, {"nom": "fraise", "poids": 57.0}, {"nom": "fraises", "poids": 56.0}]}
+{"terme": "franchise", "lemme": "franchiser", "cibles": [{"nom": "franchiser", "poids": 188.0}, {"nom": "franchise", "poids": 51.0}]}
+{"terme": "fraude", "lemme": "frauder", "cibles": [{"nom": "frauder", "poids": 186.0}, {"nom": "fraude", "poids": 58.0}]}
+{"terme": "fraîcheur", "lemme": null, "cibles": [{"nom": "fraîcheur", "poids": 53.0}]}
+{"terme": "freinage", "lemme": null, "cibles": [{"nom": "freinage", "poids": 52.0}]}
+{"terme": "fresque", "lemme": null, "cibles": [{"nom": "fresque", "poids": 57.0}]}
+{"terme": "frissons", "lemme": "frisson", "cibles": [{"nom": "frisson", "poids": 44.0}, {"nom": "frisser", "poids": 30.0}]}
+{"terme": "froid", "lemme": null, "cibles": [{"nom": "froid", "poids": 60.0}]}
+{"terme": "froideur", "lemme": null, "cibles": [{"nom": "froideur", "poids": 60.0}]}
+{"terme": "fromage", "lemme": "fromager", "cibles": [{"nom": "fromage", "poids": 251.0}, {"nom": "fromager", "poids": 182.0}]}
+{"terme": "fromager", "lemme": null, "cibles": [{"nom": "fromager", "poids": 60.0}]}
+{"terme": "fruits", "lemme": "fruit", "cibles": [{"nom": "fruit", "poids": 76.0}]}
+{"terme": "frère", "lemme": null, "cibles": [{"nom": "frère", "poids": 58.0}]}
+{"terme": "fumage", "lemme": null, "cibles": [{"nom": "fumage", "poids": 54.0}]}
+{"terme": "fumée", "lemme": "fumer", "cibles": [{"nom": "fumée", "poids": 241.0}, {"nom": "fumer", "poids": 95.0}, {"nom": "fumé", "poids": 73.0}]}
+{"terme": "fusain", "lemme": null, "cibles": [{"nom": "fusain", "poids": 51.0}]}
+{"terme": "fusil", "lemme": null, "cibles": [{"nom": "fusil", "poids": 53.0}]}
+{"terme": "fées", "lemme": "fée", "cibles": [{"nom": "fée", "poids": 88.0}, {"nom": "féer", "poids": 88.0}]}
+{"terme": "férocité", "lemme": null, "cibles": [{"nom": "férocité", "poids": 59.0}]}
+{"terme": "fête", "lemme": "fêter", "cibles": [{"nom": "fêter", "poids": 187.0}, {"nom": "fête", "poids": 55.0}]}
+{"terme": "fœtus", "lemme": null, "cibles": [{"nom": "fœtus", "poids": 25.0}]}
+{"terme": "galette", "lemme": "galeter", "cibles": [{"nom": "galette", "poids": 241.0}, {"nom": "galeter", "poids": 186.0}]}
+{"terme": "galop", "lemme": null, "cibles": [{"nom": "galop", "poids": 58.0}]}
+{"terme": "gants", "lemme": "gant", "cibles": [{"nom": "gant", "poids": 75.0}, {"nom": "gants", "poids": 58.0}]}
+{"terme": "gardien", "lemme": null, "cibles": [{"nom": "gardien", "poids": 57.0}]}
+{"terme": "gare", "lemme": "garer", "cibles": [{"nom": "garer", "poids": 187.0}, {"nom": "gare", "poids": 56.0}]}
+{"terme": "garnison", "lemme": null, "cibles": [{"nom": "garnison", "poids": 53.0}]}
+{"terme": "garçon", "lemme": null, "cibles": [{"nom": "garçon", "poids": 57.0}]}
+{"terme": "gazelle", "lemme": null, "cibles": [{"nom": "gazelle", "poids": 56.0}]}
+{"terme": "gel", "lemme": null, "cibles": [{"nom": "gel", "poids": 52.0}]}
+{"terme": "gendarmes", "lemme": "gendarmer", "cibles": [{"nom": "gendarmer", "poids": 105.0}, {"nom": "gendarme", "poids": 69.0}]}
+{"terme": "genou", "lemme": null, "cibles": [{"nom": "genou", "poids": 58.0}]}
+{"terme": "gentillesse", "lemme": null, "cibles": [{"nom": "gentillesse", "poids": 60.0}]}
+{"terme": "gerbe", "lemme": "gerber", "cibles": [{"nom": "gerber", "poids": 215.0}, {"nom": "gerbe", "poids": 54.0}]}
+{"terme": "gerçures", "lemme": "gerçure", "cibles": [{"nom": "gerçure", "poids": 72.0}]}
+{"terme": "gestion", "lemme": null, "cibles": [{"nom": "gestion", "poids": 51.0}]}
+{"terme": "geysers", "lemme": "geyser", "cibles": [{"nom": "geyser", "poids": 70.0}]}
+{"terme": "gilet", "lemme": null, "cibles": [{"nom": "gilet", "poids": 60.0}]}
+{"terme": "glace", "lemme": "glacer", "cibles": [{"nom": "glace", "poids": 319.0}, {"nom": "glacer", "poids": 189.0}]}
+{"terme": "glacier", "lemme": null, "cibles": [{"nom": "glacier", "poids": 52.0}]}
+{"terme": "glaucome", "lemme": null, "cibles": [{"nom": "glaucome", "poids": 52.0}]}
+{"terme": "gloire", "lemme": null, "cibles": [{"nom": "gloire", "poids": 56.0}]}
+{"terme": "gobelet", "lemme": null, "cibles": [{"nom": "gobelet", "poids": 57.0}]}
+{"terme": "gorges", "lemme": "gorge", "cibles": [{"nom": "gorge", "poids": 256.0}, {"nom": "gorger", "poids": 107.0}]}
+{"terme": "gorgée", "lemme": "gorger", "cibles": [{"nom": "gorger", "poids": 92.0}, {"nom": "gorgée", "poids": 57.0}]}
+{"terme": "gousse", "lemme": "gousser", "cibles": [{"nom": "gousser", "poids": 165.0}, {"nom": "gousse", "poids": 53.0}]}
+{"terme": "goutte", "lemme": "goutter", "cibles": [{"nom": "goutter", "poids": 185.0}, {"nom": "goutte", "poids": 53.0}]}
+{"terme": "gouvernail", "lemme": null, "cibles": [{"nom": "gouvernail", "poids": 54.0}]}
+{"terme": "gouvernante", "lemme": "gouvernant", "cibles": [{"nom": "gouvernant", "poids": 60.0}, {"nom": "gouvernante", "poids": 51.0}]}
+{"terme": "gouvernement", "lemme": null, "cibles": [{"nom": "gouvernement", "poids": 53.0}]}
+{"terme": "goélette", "lemme": null, "cibles": [{"nom": "goélette", "poids": 51.0}]}
+{"terme": "grain", "lemme": null, "cibles": [{"nom": "grain", "poids": 60.0}]}
+{"terme": "grains", "lemme": "grain", "cibles": [{"nom": "grain", "poids": 73.0}, {"nom": "grains", "poids": 53.0}]}
+{"terme": "grand-mère", "lemme": null, "cibles": [{"nom": "grand-mère", "poids": 55.0}]}
+{"terme": "grand-père", "lemme": null, "cibles": [{"nom": "grand-père", "poids": 58.0}]}
+{"terme": "granit", "lemme": null, "cibles": [{"nom": "granit", "poids": 51.0}]}
+{"terme": "graphiste", "lemme": null, "cibles": [{"nom": "graphiste", "poids": 60.0}]}
+{"terme": "gratte-ciels", "lemme": "gratte-ciel", "cibles": [{"nom": "gratte-ciel", "poids": 41.0}]}
+{"terme": "graveur", "lemme": null, "cibles": [{"nom": "graveur", "poids": 56.0}]}
+{"terme": "gravure", "lemme": "gravurer", "cibles": [{"nom": "gravure", "poids": 56.0}, {"nom": "gravurer", "poids": 53.0}]}
+{"terme": "grille", "lemme": "griller", "cibles": [{"nom": "griller", "poids": 192.0}, {"nom": "grille", "poids": 60.0}]}
+{"terme": "grippe", "lemme": "gripper", "cibles": [{"nom": "grippe", "poids": 356.0}, {"nom": "gripper", "poids": 186.0}]}
+{"terme": "grossesse", "lemme": null, "cibles": [{"nom": "grossesse", "poids": 59.0}]}
+{"terme": "grotte", "lemme": null, "cibles": [{"nom": "grotte", "poids": 59.0}]}
+{"terme": "grottes", "lemme": "grotte", "cibles": [{"nom": "grotte", "poids": 75.0}]}
+{"terme": "groupe", "lemme": "grouper", "cibles": [{"nom": "grouper", "poids": 259.0}, {"nom": "groupe", "poids": 56.0}]}
+{"terme": "grève", "lemme": "grever", "cibles": [{"nom": "grève", "poids": 334.0}, {"nom": "grever", "poids": 111.0}, {"nom": "gréver", "poids": 79.0}]}
+{"terme": "grévistes", "lemme": "gréviste", "cibles": [{"nom": "gréviste", "poids": 72.0}]}
+{"terme": "grêle", "lemme": "grêler", "cibles": [{"nom": "grêler", "poids": 187.0}, {"nom": "grêle", "poids": 57.0}]}
+{"terme": "guerre", "lemme": "guerrer", "cibles": [{"nom": "guerrer", "poids": 159.0}, {"nom": "guerre", "poids": 113.0}]}
+{"terme": "guide", "lemme": "guider", "cibles": [{"nom": "guide", "poids": 220.0}, {"nom": "guider", "poids": 220.0}]}
+{"terme": "guidon", "lemme": null, "cibles": [{"nom": "guidon", "poids": 52.0}]}
+{"terme": "guitare", "lemme": "guitarer", "cibles": [{"nom": "guitarer", "poids": 158.0}, {"nom": "guitare", "poids": 59.0}]}
+{"terme": "guépard", "lemme": null, "cibles": [{"nom": "guépard", "poids": 58.0}]}
+{"terme": "gâchette", "lemme": null, "cibles": [{"nom": "gâchette", "poids": 54.0}]}
+{"terme": "gâteau", "lemme": null, "cibles": [{"nom": "gâteau", "poids": 57.0}]}
+{"terme": "générosité", "lemme": null, "cibles": [{"nom": "générosité", "poids": 56.0}]}
+{"terme": "géographie", "lemme": "géographier", "cibles": [{"nom": "géographier", "poids": 204.0}, {"nom": "géographie", "poids": 53.0}]}
+{"terme": "hache", "lemme": "hacher", "cibles": [{"nom": "hacher", "poids": 186.0}, {"nom": "hache", "poids": 52.0}]}
+{"terme": "hallucinations", "lemme": "hallucination", "cibles": [{"nom": "hallucination", "poids": 76.0}]}
+{"terme": "hauteur", "lemme": null, "cibles": [{"nom": "hauteur", "poids": 56.0}]}
+{"terme": "hectare", "lemme": "hectarer", "cibles": [{"nom": "hectarer", "poids": 162.0}, {"nom": "hectare", "poids": 54.0}]}
+{"terme": "herbe", "lemme": "herber", "cibles": [{"nom": "herber", "poids": 195.0}, {"nom": "herbe", "poids": 55.0}]}
+{"terme": "heure", "lemme": null, "cibles": [{"nom": "heure", "poids": 60.0}]}
+{"terme": "hibernation", "lemme": null, "cibles": [{"nom": "hibernation", "poids": 60.0}]}
+{"terme": "hirondelles", "lemme": "hirondelle", "cibles": [{"nom": "hirondelle", "poids": 78.0}, {"nom": "hirondelle>140176", "poids": 55.0}, {"nom": "hirondelle>52335", "poids": 45.0}]}
+{"terme": "histoire", "lemme": null, "cibles": [{"nom": "histoire", "poids": 57.0}]}
+{"terme": "hiver", "lemme": null, "cibles": [{"nom": "hiver", "poids": 57.0}]}
+{"terme": "honte", "lemme": null, "cibles": [{"nom": "honte", "poids": 56.0}]}
+{"terme": "horloge", "lemme": "horloger", "cibles": [{"nom": "horloger", "poids": 154.0}, {"nom": "horloge", "poids": 52.0}]}
+{"terme": "horloger", "lemme": null, "cibles": [{"nom": "horloger", "poids": 54.0}]}
+{"terme": "huile", "lemme": "huiler", "cibles": [{"nom": "huile", "poids": 222.0}, {"nom": "huiler", "poids": 194.0}]}
+{"terme": "humidité", "lemme": null, "cibles": [{"nom": "humidité", "poids": 53.0}]}
+{"terme": "humilité", "lemme": null, "cibles": [{"nom": "humilité", "poids": 54.0}]}
+{"terme": "huées", "lemme": "huer", "cibles": [{"nom": "huer", "poids": 93.0}, {"nom": "huée", "poids": 73.0}, {"nom": "huées", "poids": 51.0}]}
+{"terme": "huître", "lemme": null, "cibles": [{"nom": "huître", "poids": 60.0}]}
+{"terme": "huîtres", "lemme": "huître", "cibles": [{"nom": "huître", "poids": 73.0}]}
+{"terme": "hématome", "lemme": "hématomer", "cibles": [{"nom": "hématomer", "poids": 164.0}, {"nom": "hématome", "poids": 60.0}]}
+{"terme": "héritier", "lemme": null, "cibles": [{"nom": "héritier", "poids": 57.0}]}
+{"terme": "hôte", "lemme": null, "cibles": [{"nom": "hôte", "poids": 58.0}]}
+{"terme": "icône", "lemme": null, "cibles": [{"nom": "icône", "poids": 60.0}]}
+{"terme": "illustrateur", "lemme": null, "cibles": [{"nom": "illustrateur", "poids": 58.0}]}
+{"terme": "illustration", "lemme": null, "cibles": [{"nom": "illustration", "poids": 59.0}]}
+{"terme": "imam", "lemme": null, "cibles": [{"nom": "imam", "poids": 59.0}]}
+{"terme": "immensité", "lemme": null, "cibles": [{"nom": "immensité", "poids": 56.0}]}
+{"terme": "immeuble", "lemme": null, "cibles": [{"nom": "immeuble", "poids": 53.0}]}
+{"terme": "immobilisation", "lemme": null, "cibles": [{"nom": "immobilisation", "poids": 55.0}]}
+{"terme": "impatience", "lemme": null, "cibles": [{"nom": "impatience", "poids": 53.0}]}
+{"terme": "inauguration", "lemme": null, "cibles": [{"nom": "inauguration", "poids": 52.0}]}
+{"terme": "incendie", "lemme": "incendier", "cibles": [{"nom": "incendier", "poids": 190.0}, {"nom": "incendie", "poids": 59.0}]}
+{"terme": "incendies", "lemme": "incendier", "cibles": [{"nom": "incendier", "poids": 112.0}, {"nom": "incendie", "poids": 70.0}]}
+{"terme": "incision", "lemme": null, "cibles": [{"nom": "incision", "poids": 60.0}]}
+{"terme": "inconnu", "lemme": null, "cibles": [{"nom": "inconnu", "poids": 52.0}]}
+{"terme": "index", "lemme": null, "cibles": [{"nom": "index", "poids": 56.0}]}
+{"terme": "indulgence", "lemme": null, "cibles": [{"nom": "indulgence", "poids": 54.0}]}
+{"terme": "infirmière", "lemme": "infirmier", "cibles": [{"nom": "infirmier", "poids": 65.0}, {"nom": "infirmière", "poids": 29.0}]}
+{"terme": "information", "lemme": null, "cibles": [{"nom": "information", "poids": 57.0}]}
+{"terme": "informatique", "lemme": null, "cibles": [{"nom": "informatique", "poids": 59.0}]}
+{"terme": "ingénieur", "lemme": null, "cibles": [{"nom": "ingénieur", "poids": 54.0}]}
+{"terme": "injection", "lemme": null, "cibles": [{"nom": "injection", "poids": 57.0}]}
+{"terme": "inondation", "lemme": null, "cibles": [{"nom": "inondation", "poids": 57.0}]}
+{"terme": "inondations", "lemme": "inondation", "cibles": [{"nom": "inondation", "poids": 75.0}]}
+{"terme": "inox", "lemme": null, "cibles": [{"nom": "inox", "poids": 59.0}]}
+{"terme": "insectes", "lemme": "insecter", "cibles": [{"nom": "insecter", "poids": 86.0}, {"nom": "insecte", "poids": 81.0}]}
+{"terme": "inspecteur", "lemme": null, "cibles": [{"nom": "inspecteur", "poids": 57.0}]}
+{"terme": "inspection", "lemme": null, "cibles": [{"nom": "inspection", "poids": 56.0}]}
+{"terme": "installation", "lemme": null, "cibles": [{"nom": "installation", "poids": 52.0}]}
+{"terme": "institut", "lemme": null, "cibles": [{"nom": "institut", "poids": 54.0}]}
+{"terme": "instituteur", "lemme": null, "cibles": [{"nom": "instituteur", "poids": 56.0}]}
+{"terme": "instruments", "lemme": "instrument", "cibles": [{"nom": "instrument", "poids": 75.0}]}
+{"terme": "interprète", "lemme": "interpréter", "cibles": [{"nom": "interpréter", "poids": 178.0}, {"nom": "interprète", "poids": 60.0}]}
+{"terme": "intervention", "lemme": null, "cibles": [{"nom": "intervention", "poids": 60.0}]}
+{"terme": "intrusion", "lemme": null, "cibles": [{"nom": "intrusion", "poids": 59.0}]}
+{"terme": "invité", "lemme": "inviter", "cibles": [{"nom": "inviter", "poids": 89.0}, {"nom": "invité", "poids": 58.0}]}
+{"terme": "ivoire", "lemme": null, "cibles": [{"nom": "ivoire", "poids": 55.0}]}
+{"terme": "ivresse", "lemme": null, "cibles": [{"nom": "ivresse", "poids": 55.0}]}
+{"terme": "jade", "lemme": null, "cibles": [{"nom": "jade", "poids": 60.0}]}
+{"terme": "jambon", "lemme": null, "cibles": [{"nom": "jambon", "poids": 53.0}]}
+{"terme": "jardin", "lemme": null, "cibles": [{"nom": "jardin", "poids": 55.0}]}
+{"terme": "jardinage", "lemme": null, "cibles": [{"nom": "jardinage", "poids": 54.0}]}
+{"terme": "jardins", "lemme": "jardin", "cibles": [{"nom": "jardin", "poids": 75.0}]}
+{"terme": "jazz", "lemme": null, "cibles": [{"nom": "jazz", "poids": 56.0}]}
+{"terme": "jet", "lemme": null, "cibles": [{"nom": "jet", "poids": 55.0}]}
+{"terme": "jeu", "lemme": null, "cibles": [{"nom": "jeu", "poids": 56.0}]}
+{"terme": "jeune femme", "lemme": null, "cibles": [{"nom": "jeune femme", "poids": 35.0}]}
+{"terme": "joie", "lemme": null, "cibles": [{"nom": "joie", "poids": 52.0}]}
+{"terme": "jouet", "lemme": null, "cibles": [{"nom": "jouet", "poids": 54.0}]}
+{"terme": "jouets", "lemme": "jouet", "cibles": [{"nom": "jouet", "poids": 73.0}]}
+{"terme": "joueurs", "lemme": "joueur", "cibles": [{"nom": "joueur", "poids": 86.0}]}
+{"terme": "journal", "lemme": null, "cibles": [{"nom": "journal", "poids": 52.0}]}
+{"terme": "journaliste", "lemme": null, "cibles": [{"nom": "journaliste", "poids": 56.0}]}
+{"terme": "journaux", "lemme": "journal", "cibles": [{"nom": "journal", "poids": 81.0}]}
+{"terme": "journée", "lemme": null, "cibles": [{"nom": "journée", "poids": 53.0}]}
+{"terme": "juge", "lemme": "juger", "cibles": [{"nom": "juger", "poids": 190.0}, {"nom": "juge", "poids": 56.0}]}
+{"terme": "jumeaux", "lemme": "jumeau", "cibles": [{"nom": "jumeau", "poids": 76.0}, {"nom": "jumeaux", "poids": 60.0}]}
+{"terme": "jumelles", "lemme": "jumeler", "cibles": [{"nom": "jumeler", "poids": 109.0}, {"nom": "jumelle", "poids": 95.0}, {"nom": "jumeau", "poids": 56.0}, {"nom": "jumelles", "poids": 56.0}]}
+{"terme": "jument", "lemme": null, "cibles": [{"nom": "jument", "poids": 59.0}]}
+{"terme": "jungle", "lemme": null, "cibles": [{"nom": "jungle", "poids": 52.0}]}
+{"terme": "justesse", "lemme": null, "cibles": [{"nom": "justesse", "poids": 56.0}]}
+{"terme": "jute", "lemme": "juter", "cibles": [{"nom": "juter", "poids": 182.0}, {"nom": "jute", "poids": 51.0}]}
+{"terme": "kangourou", "lemme": null, "cibles": [{"nom": "kangourou", "poids": 53.0}]}
+{"terme": "kilo", "lemme": "kilo-octet", "cibles": [{"nom": "kilo-octet", "poids": 60.0}, {"nom": "kilogramme", "poids": 60.0}, {"nom": "kilo", "poids": 53.0}]}
+{"terme": "kiwis", "lemme": "kiwi", "cibles": [{"nom": "kiwi", "poids": 94.0}]}
+{"terme": "krach", "lemme": null, "cibles": [{"nom": "krach", "poids": 59.0}]}
+{"terme": "laboratoire", "lemme": null, "cibles": [{"nom": "laboratoire", "poids": 51.0}]}
+{"terme": "lac", "lemme": null, "cibles": [{"nom": "lac", "poids": 52.0}]}
+{"terme": "laideur", "lemme": null, "cibles": [{"nom": "laideur", "poids": 51.0}]}
+{"terme": "laine", "lemme": "lainer", "cibles": [{"nom": "lainer", "poids": 195.0}, {"nom": "laine", "poids": 51.0}]}
+{"terme": "lait", "lemme": null, "cibles": [{"nom": "lait", "poids": 56.0}]}
+{"terme": "laiterie", "lemme": null, "cibles": [{"nom": "laiterie", "poids": 54.0}]}
+{"terme": "laiton", "lemme": null, "cibles": [{"nom": "laiton", "poids": 54.0}]}
+{"terme": "laitue", "lemme": null, "cibles": [{"nom": "laitue", "poids": 58.0}]}
+{"terme": "lame", "lemme": "lamer", "cibles": [{"nom": "lamer", "poids": 188.0}, {"nom": "lame", "poids": 60.0}]}
+{"terme": "lampe", "lemme": "lamper", "cibles": [{"nom": "lamper", "poids": 197.0}, {"nom": "lampe", "poids": 52.0}]}
+{"terme": "lampée", "lemme": "lamper", "cibles": [{"nom": "lamper", "poids": 88.0}, {"nom": "lampée", "poids": 56.0}]}
+{"terme": "lanterne", "lemme": "lanterner", "cibles": [{"nom": "lanterner", "poids": 183.0}, {"nom": "lanterne", "poids": 55.0}]}
+{"terme": "largeur", "lemme": null, "cibles": [{"nom": "largeur", "poids": 52.0}]}
+{"terme": "larmes", "lemme": "larmer", "cibles": [{"nom": "larmer", "poids": 111.0}, {"nom": "larme", "poids": 77.0}]}
+{"terme": "larve", "lemme": "larver", "cibles": [{"nom": "larver", "poids": 179.0}, {"nom": "larve", "poids": 53.0}]}
+{"terme": "lavage", "lemme": null, "cibles": [{"nom": "lavage", "poids": 59.0}]}
+{"terme": "lavande", "lemme": "lavander", "cibles": [{"nom": "lavander", "poids": 159.0}, {"nom": "lavande", "poids": 59.0}]}
+{"terme": "lecture", "lemme": "lecturer", "cibles": [{"nom": "lecturer", "poids": 170.0}, {"nom": "lecture", "poids": 60.0}]}
+{"terme": "lenteur", "lemme": null, "cibles": [{"nom": "lenteur", "poids": 57.0}]}
+{"terme": "levage", "lemme": null, "cibles": [{"nom": "levage", "poids": 52.0}]}
+{"terme": "leçon", "lemme": null, "cibles": [{"nom": "leçon", "poids": 53.0}]}
+{"terme": "lin", "lemme": null, "cibles": [{"nom": "lin", "poids": 52.0}]}
+{"terme": "linge", "lemme": "linger", "cibles": [{"nom": "linger", "poids": 184.0}, {"nom": "linge", "poids": 57.0}]}
+{"terme": "linguistique", "lemme": null, "cibles": [{"nom": "linguistique", "poids": 51.0}]}
+{"terme": "linoléum", "lemme": null, "cibles": [{"nom": "linoléum", "poids": 51.0}]}
+{"terme": "lion", "lemme": null, "cibles": [{"nom": "lion", "poids": 61.0}]}
+{"terme": "litre", "lemme": "litrer", "cibles": [{"nom": "litrer", "poids": 202.0}, {"nom": "litre", "poids": 52.0}]}
+{"terme": "livraison", "lemme": null, "cibles": [{"nom": "livraison", "poids": 53.0}]}
+{"terme": "livre", "lemme": "livrer", "cibles": [{"nom": "livrer", "poids": 215.0}, {"nom": "livre", "poids": 52.0}]}
+{"terme": "livres", "lemme": "livrer", "cibles": [{"nom": "livrer", "poids": 118.0}, {"nom": "livre", "poids": 100.0}]}
+{"terme": "livreur", "lemme": null, "cibles": [{"nom": "livreur", "poids": 54.0}]}
+{"terme": "liège", "lemme": "liéger", "cibles": [{"nom": "liéger", "poids": 187.0}, {"nom": "liège", "poids": 53.0}]}
+{"terme": "locataire", "lemme": null, "cibles": [{"nom": "locataire", "poids": 54.0}]}
+{"terme": "location", "lemme": null, "cibles": [{"nom": "location", "poids": 55.0}]}
+{"terme": "locomotive", "lemme": "locomotif", "cibles": [{"nom": "locomotive", "poids": 217.0}, {"nom": "locomotif", "poids": 63.0}]}
+{"terme": "logiciel", "lemme": null, "cibles": [{"nom": "logiciel", "poids": 57.0}]}
+{"terme": "loi", "lemme": null, "cibles": [{"nom": "loi", "poids": 51.0}]}
+{"terme": "lot", "lemme": null, "cibles": [{"nom": "lot", "poids": 59.0}]}
+{"terme": "louche", "lemme": "loucher", "cibles": [{"nom": "loucher", "poids": 206.0}, {"nom": "louche", "poids": 51.0}]}
+{"terme": "loup", "lemme": null, "cibles": [{"nom": "loup", "poids": 51.0}]}
+{"terme": "loupe", "lemme": "louper", "cibles": [{"nom": "louper", "poids": 220.0}, {"nom": "loupe", "poids": 51.0}]}
+{"terme": "loups", "lemme": "loup", "cibles": [{"nom": "loup", "poids": 46.0}]}
+{"terme": "loyauté", "lemme": null, "cibles": [{"nom": "loyauté", "poids": 55.0}]}
+{"terme": "loyer", "lemme": null, "cibles": [{"nom": "loyer", "poids": 59.0}]}
+{"terme": "luminosité", "lemme": null, "cibles": [{"nom": "luminosité", "poids": 60.0}]}
+{"terme": "lunettes", "lemme": "lunetter", "cibles": [{"nom": "lunettes", "poids": 167.0}, {"nom": "lunetter", "poids": 110.0}, {"nom": "lunette", "poids": 99.0}]}
+{"terme": "luthier", "lemme": null, "cibles": [{"nom": "luthier", "poids": 53.0}]}
+{"terme": "lycéenne", "lemme": "lycéen", "cibles": [{"nom": "lycéen", "poids": 59.0}, {"nom": "lycéenne", "poids": 27.0}]}
+{"terme": "lâcheté", "lemme": null, "cibles": [{"nom": "lâcheté", "poids": 53.0}]}
+{"terme": "légende", "lemme": "légender", "cibles": [{"nom": "légende", "poids": 208.0}, {"nom": "légender", "poids": 178.0}]}
+{"terme": "légumes", "lemme": "légume", "cibles": [{"nom": "légume", "poids": 91.0}]}
+{"terme": "légèreté", "lemme": null, "cibles": [{"nom": "légèreté", "poids": 52.0}]}
+{"terme": "machine", "lemme": "machiner", "cibles": [{"nom": "machine", "poids": 228.0}, {"nom": "machiner", "poids": 212.0}]}
+{"terme": "macération", "lemme": null, "cibles": [{"nom": "macération", "poids": 55.0}]}
+{"terme": "magasin", "lemme": null, "cibles": [{"nom": "magasin", "poids": 58.0}]}
+{"terme": "magazine", "lemme": null, "cibles": [{"nom": "magazine", "poids": 51.0}]}
+{"terme": "maillot", "lemme": null, "cibles": [{"nom": "maillot", "poids": 53.0}]}
+{"terme": "main", "lemme": null, "cibles": [{"nom": "main", "poids": 51.0}]}
+{"terme": "maire", "lemme": null, "cibles": [{"nom": "maire", "poids": 53.0}]}
+{"terme": "maison", "lemme": null, "cibles": [{"nom": "maison", "poids": 51.0}]}
+{"terme": "majesté", "lemme": null, "cibles": [{"nom": "majesté", "poids": 57.0}]}
+{"terme": "majordome", "lemme": null, "cibles": [{"nom": "majordome", "poids": 54.0}]}
+{"terme": "maladresse", "lemme": null, "cibles": [{"nom": "maladresse", "poids": 60.0}]}
+{"terme": "malbouffe", "lemme": null, "cibles": [{"nom": "malbouffe", "poids": 26.0}]}
+{"terme": "malentendu", "lemme": "malentendre", "cibles": [{"nom": "malentendu", "poids": 59.0}, {"nom": "malentendre", "poids": 56.0}]}
+{"terme": "malice", "lemme": null, "cibles": [{"nom": "malice", "poids": 60.0}]}
+{"terme": "manche", "lemme": "mancher", "cibles": [{"nom": "mancher", "poids": 154.0}, {"nom": "manche", "poids": 54.0}]}
+{"terme": "mandibule", "lemme": null, "cibles": [{"nom": "mandibule", "poids": 51.0}]}
+{"terme": "mangrove", "lemme": null, "cibles": [{"nom": "mangrove", "poids": 51.0}]}
+{"terme": "mangues", "lemme": "mangue", "cibles": [{"nom": "mangue", "poids": 74.0}]}
+{"terme": "manifestants", "lemme": "manifestant", "cibles": [{"nom": "manifestant", "poids": 74.0}]}
+{"terme": "manifestation", "lemme": null, "cibles": [{"nom": "manifestation", "poids": 55.0}]}
+{"terme": "manteau", "lemme": null, "cibles": [{"nom": "manteau", "poids": 59.0}]}
+{"terme": "manuel", "lemme": null, "cibles": [{"nom": "manuel", "poids": 57.0}]}
+{"terme": "manuscrit", "lemme": null, "cibles": [{"nom": "manuscrit", "poids": 52.0}]}
+{"terme": "maquette", "lemme": "maquetter", "cibles": [{"nom": "maquetter", "poids": 181.0}, {"nom": "maquette", "poids": 52.0}]}
+{"terme": "marais", "lemme": "marer", "cibles": [{"nom": "marer", "poids": 95.0}, {"nom": "marais", "poids": 60.0}]}
+{"terme": "marbre", "lemme": "marbrer", "cibles": [{"nom": "marbrer", "poids": 196.0}, {"nom": "marbre", "poids": 54.0}]}
+{"terme": "marchand", "lemme": null, "cibles": [{"nom": "marchand", "poids": 56.0}]}
+{"terme": "marchandises", "lemme": "marchandiser", "cibles": [{"nom": "marchandiser", "poids": 107.0}, {"nom": "marchandise", "poids": 75.0}]}
+{"terme": "marche", "lemme": "marcher", "cibles": [{"nom": "marcher", "poids": 184.0}, {"nom": "marche", "poids": 57.0}]}
+{"terme": "marches", "lemme": "marcher", "cibles": [{"nom": "marcher", "poids": 114.0}, {"nom": "marche", "poids": 73.0}]}
+{"terme": "marché", "lemme": "marcher", "cibles": [{"nom": "marcher", "poids": 98.0}, {"nom": "marché", "poids": 51.0}]}
+{"terme": "marchés", "lemme": "marcher", "cibles": [{"nom": "marcher", "poids": 81.0}, {"nom": "marché", "poids": 73.0}]}
+{"terme": "mariage", "lemme": null, "cibles": [{"nom": "mariage", "poids": 53.0}]}
+{"terme": "marins", "lemme": "marin", "cibles": [{"nom": "marin", "poids": 101.0}]}
+{"terme": "marionnette", "lemme": null, "cibles": [{"nom": "marionnette", "poids": 51.0}]}
+{"terme": "marié", "lemme": "marier", "cibles": [{"nom": "marier", "poids": 91.0}, {"nom": "marié", "poids": 54.0}]}
+{"terme": "mariée", "lemme": "marier", "cibles": [{"nom": "marier", "poids": 89.0}, {"nom": "marié", "poids": 55.0}, {"nom": "mariée", "poids": 28.0}]}
+{"terme": "marraine", "lemme": "marrainer", "cibles": [{"nom": "marrainer", "poids": 159.0}, {"nom": "marraine", "poids": 60.0}]}
+{"terme": "masque", "lemme": "masquer", "cibles": [{"nom": "masquer", "poids": 182.0}, {"nom": "masque", "poids": 59.0}]}
+{"terme": "match", "lemme": null, "cibles": [{"nom": "match", "poids": 55.0}]}
+{"terme": "matelas", "lemme": null, "cibles": [{"nom": "matelas", "poids": 56.0}]}
+{"terme": "mathématicien", "lemme": null, "cibles": [{"nom": "mathématicien", "poids": 59.0}]}
+{"terme": "mathématiques", "lemme": "mathématique", "cibles": [{"nom": "mathématique", "poids": 76.0}, {"nom": "mathématiques", "poids": 58.0}]}
+{"terme": "matin", "lemme": null, "cibles": [{"nom": "matin", "poids": 52.0}]}
+{"terme": "maté", "lemme": "mater", "cibles": [{"nom": "mater", "poids": 88.0}, {"nom": "maté", "poids": 55.0}]}
+{"terme": "maçons", "lemme": "maçon", "cibles": [{"nom": "maçon", "poids": 85.0}, {"nom": "macer", "poids": 78.0}]}
+{"terme": "maître", "lemme": null, "cibles": [{"nom": "maître", "poids": 53.0}]}
+{"terme": "maïs", "lemme": null, "cibles": [{"nom": "maïs", "poids": 59.0}]}
+{"terme": "melons", "lemme": "melon", "cibles": [{"nom": "melon", "poids": 78.0}]}
+{"terme": "mentor", "lemme": null, "cibles": [{"nom": "mentor", "poids": 52.0}]}
+{"terme": "menu", "lemme": null, "cibles": [{"nom": "menu", "poids": 52.0}]}
+{"terme": "menuisier", "lemme": null, "cibles": [{"nom": "menuisier", "poids": 53.0}]}
+{"terme": "messages", "lemme": "message", "cibles": [{"nom": "message", "poids": 77.0}]}
+{"terme": "messe", "lemme": "messer", "cibles": [{"nom": "messe", "poids": 59.0}, {"nom": "messer", "poids": 25.0}]}
+{"terme": "mesure", "lemme": "mesurer", "cibles": [{"nom": "mesure", "poids": 294.0}, {"nom": "mesurer", "poids": 220.0}]}
+{"terme": "meuble", "lemme": "meubler", "cibles": [{"nom": "meubler", "poids": 276.0}, {"nom": "meuble", "poids": 53.0}]}
+{"terme": "meunier", "lemme": null, "cibles": [{"nom": "meunier", "poids": 51.0}]}
+{"terme": "meute", "lemme": null, "cibles": [{"nom": "meute", "poids": 55.0}]}
+{"terme": "micro", "lemme": null, "cibles": [{"nom": "micro", "poids": 55.0}]}
+{"terme": "microscope", "lemme": null, "cibles": [{"nom": "microscope", "poids": 57.0}]}
+{"terme": "midi", "lemme": null, "cibles": [{"nom": "midi", "poids": 60.0}]}
+{"terme": "miel", "lemme": null, "cibles": [{"nom": "miel", "poids": 53.0}]}
+{"terme": "miette", "lemme": null, "cibles": [{"nom": "miette", "poids": 51.0}]}
+{"terme": "migration", "lemme": null, "cibles": [{"nom": "migration", "poids": 55.0}]}
+{"terme": "militant", "lemme": "militer", "cibles": [{"nom": "militer", "poids": 70.0}, {"nom": "militant", "poids": 57.0}]}
+{"terme": "milliardaire", "lemme": null, "cibles": [{"nom": "milliardaire", "poids": 52.0}]}
+{"terme": "millier", "lemme": null, "cibles": [{"nom": "millier", "poids": 60.0}]}
+{"terme": "mines", "lemme": "mine", "cibles": [{"nom": "mine", "poids": 129.0}, {"nom": "miner", "poids": 105.0}, {"nom": "mines", "poids": 57.0}]}
+{"terme": "miniature", "lemme": "miniaturer", "cibles": [{"nom": "miniaturer", "poids": 187.0}, {"nom": "miniature", "poids": 56.0}]}
+{"terme": "ministre", "lemme": "ministrer", "cibles": [{"nom": "ministre", "poids": 310.0}, {"nom": "ministrer", "poids": 159.0}]}
+{"terme": "ministère", "lemme": null, "cibles": [{"nom": "ministère", "poids": 60.0}]}
+{"terme": "minuit", "lemme": null, "cibles": [{"nom": "minuit", "poids": 55.0}]}
+{"terme": "minute", "lemme": "minuter", "cibles": [{"nom": "minuter", "poids": 196.0}, {"nom": "minute", "poids": 55.0}]}
+{"terme": "mode", "lemme": "moder", "cibles": [{"nom": "moder", "poids": 164.0}, {"nom": "mode", "poids": 55.0}]}
+{"terme": "modiste", "lemme": null, "cibles": [{"nom": "modiste", "poids": 52.0}]}
+{"terme": "modéliste", "lemme": null, "cibles": [{"nom": "modéliste", "poids": 59.0}]}
+{"terme": "moine", "lemme": null, "cibles": [{"nom": "moine", "poids": 57.0}]}
+{"terme": "mois", "lemme": "moi", "cibles": [{"nom": "mois", "poids": 56.0}, {"nom": "moi", "poids": 55.0}]}
+{"terme": "moiteur", "lemme": null, "cibles": [{"nom": "moiteur", "poids": 60.0}]}
+{"terme": "monceau", "lemme": null, "cibles": [{"nom": "monceau", "poids": 57.0}]}
+{"terme": "moniteur", "lemme": null, "cibles": [{"nom": "moniteur", "poids": 56.0}]}
+{"terme": "montre", "lemme": "montrer", "cibles": [{"nom": "montrer", "poids": 181.0}, {"nom": "montre", "poids": 58.0}]}
+{"terme": "montres", "lemme": "montrer", "cibles": [{"nom": "montrer", "poids": 107.0}, {"nom": "montre", "poids": 76.0}]}
+{"terme": "monture", "lemme": null, "cibles": [{"nom": "monture", "poids": 51.0}]}
+{"terme": "morceau", "lemme": null, "cibles": [{"nom": "morceau", "poids": 56.0}]}
+{"terme": "morsure", "lemme": null, "cibles": [{"nom": "morsure", "poids": 60.0}]}
+{"terme": "mortier", "lemme": null, "cibles": [{"nom": "mortier", "poids": 55.0}]}
+{"terme": "morue", "lemme": null, "cibles": [{"nom": "morue", "poids": 51.0}]}
+{"terme": "mosaïque", "lemme": "mosaïquer", "cibles": [{"nom": "mosaïquer", "poids": 190.0}, {"nom": "mosaïque", "poids": 132.0}]}
+{"terme": "mosquées", "lemme": "mosquée", "cibles": [{"nom": "mosquée", "poids": 71.0}]}
+{"terme": "motard", "lemme": null, "cibles": [{"nom": "motard", "poids": 54.0}]}
+{"terme": "moteur", "lemme": null, "cibles": [{"nom": "moteur", "poids": 57.0}]}
+{"terme": "moto", "lemme": null, "cibles": [{"nom": "moto", "poids": 51.0}]}
+{"terme": "moulage", "lemme": null, "cibles": [{"nom": "moulage", "poids": 60.0}]}
+{"terme": "moules", "lemme": "moule", "cibles": [{"nom": "moule", "poids": 93.0}, {"nom": "mouler", "poids": 76.0}, {"nom": "moudre", "poids": 62.0}]}
+{"terme": "moulin", "lemme": null, "cibles": [{"nom": "moulin", "poids": 60.0}]}
+{"terme": "mousse", "lemme": "mousser", "cibles": [{"nom": "mousser", "poids": 193.0}, {"nom": "mousse", "poids": 60.0}]}
+{"terme": "mousson", "lemme": null, "cibles": [{"nom": "mousson", "poids": 58.0}]}
+{"terme": "moustique", "lemme": null, "cibles": [{"nom": "moustique", "poids": 83.0}]}
+{"terme": "moutarde", "lemme": "moutarder", "cibles": [{"nom": "moutarder", "poids": 186.0}, {"nom": "moutarde", "poids": 180.0}]}
+{"terme": "mouton", "lemme": null, "cibles": [{"nom": "mouton", "poids": 79.0}]}
+{"terme": "mouture", "lemme": null, "cibles": [{"nom": "mouture", "poids": 51.0}]}
+{"terme": "mue", "lemme": "muer", "cibles": [{"nom": "muer", "poids": 96.0}, {"nom": "mouvoir", "poids": 74.0}, {"nom": "mue", "poids": 60.0}]}
+{"terme": "mule", "lemme": "muler", "cibles": [{"nom": "muler", "poids": 160.0}, {"nom": "mule", "poids": 52.0}]}
+{"terme": "mur", "lemme": null, "cibles": [{"nom": "mur", "poids": 56.0}]}
+{"terme": "muraille", "lemme": "murailler", "cibles": [{"nom": "murailler", "poids": 185.0}, {"nom": "muraille", "poids": 52.0}]}
+{"terme": "muraliste", "lemme": null, "cibles": [{"nom": "muraliste", "poids": 54.0}]}
+{"terme": "musicien", "lemme": null, "cibles": [{"nom": "musicien", "poids": 54.0}]}
+{"terme": "musée", "lemme": "muser", "cibles": [{"nom": "muser", "poids": 62.0}, {"nom": "musée", "poids": 52.0}]}
+{"terme": "mât", "lemme": null, "cibles": [{"nom": "mât", "poids": 53.0}]}
+{"terme": "mèche", "lemme": "mécher", "cibles": [{"nom": "mécher", "poids": 177.0}, {"nom": "mèche", "poids": 52.0}]}
+{"terme": "mère", "lemme": null, "cibles": [{"nom": "mère", "poids": 52.0}]}
+{"terme": "mètre", "lemme": "métrer", "cibles": [{"nom": "métrer", "poids": 186.0}, {"nom": "mètre", "poids": 51.0}]}
+{"terme": "mécène", "lemme": "mécéner", "cibles": [{"nom": "mécéner", "poids": 169.0}, {"nom": "mécène", "poids": 59.0}]}
+{"terme": "médaillon", "lemme": null, "cibles": [{"nom": "médaillon", "poids": 55.0}]}
+{"terme": "médecin", "lemme": null, "cibles": [{"nom": "médecin", "poids": 51.0}]}
+{"terme": "médecine", "lemme": "médeciner", "cibles": [{"nom": "médecine", "poids": 218.0}, {"nom": "médeciner", "poids": 157.0}]}
+{"terme": "méditation", "lemme": null, "cibles": [{"nom": "méditation", "poids": 55.0}]}
+{"terme": "mélodie", "lemme": null, "cibles": [{"nom": "mélodie", "poids": 57.0}]}
+{"terme": "mémoire", "lemme": null, "cibles": [{"nom": "mémoire", "poids": 67.0}]}
+{"terme": "ménage", "lemme": "ménager", "cibles": [{"nom": "ménager", "poids": 181.0}, {"nom": "ménage", "poids": 60.0}]}
+{"terme": "méthode", "lemme": null, "cibles": [{"nom": "méthode", "poids": 53.0}]}
+{"terme": "métier", "lemme": null, "cibles": [{"nom": "métier", "poids": 54.0}]}
+{"terme": "métro", "lemme": null, "cibles": [{"nom": "métro", "poids": 57.0}]}
+{"terme": "météorite", "lemme": null, "cibles": [{"nom": "météorite", "poids": 57.0}]}
+{"terme": "mœurs", "lemme": null, "cibles": [{"nom": "mœurs", "poids": 31.0}]}
+{"terme": "nacre", "lemme": "nacrer", "cibles": [{"nom": "nacre", "poids": 187.0}, {"nom": "nacrer", "poids": 177.0}]}
+{"terme": "nage", "lemme": "nager", "cibles": [{"nom": "nage", "poids": 205.0}, {"nom": "nager", "poids": 187.0}]}
+{"terme": "nageoire", "lemme": null, "cibles": [{"nom": "nageoire", "poids": 53.0}]}
+{"terme": "nappe", "lemme": "napper", "cibles": [{"nom": "napper", "poids": 216.0}, {"nom": "nappe", "poids": 54.0}]}
+{"terme": "natation", "lemme": null, "cibles": [{"nom": "natation", "poids": 58.0}]}
+{"terme": "nausées", "lemme": "nausée", "cibles": [{"nom": "nausée", "poids": 47.0}]}
+{"terme": "navire", "lemme": null, "cibles": [{"nom": "navire", "poids": 51.0}]}
+{"terme": "naïveté", "lemme": null, "cibles": [{"nom": "naïveté", "poids": 59.0}]}
+{"terme": "nectar", "lemme": null, "cibles": [{"nom": "nectar", "poids": 60.0}]}
+{"terme": "neige", "lemme": "neiger", "cibles": [{"nom": "neiger", "poids": 156.0}, {"nom": "neige", "poids": 60.0}]}
+{"terme": "nettoyage", "lemme": null, "cibles": [{"nom": "nettoyage", "poids": 57.0}]}
+{"terme": "neveu", "lemme": null, "cibles": [{"nom": "neveu", "poids": 59.0}]}
+{"terme": "nidification", "lemme": null, "cibles": [{"nom": "nidification", "poids": 57.0}]}
+{"terme": "notaire", "lemme": null, "cibles": [{"nom": "notaire", "poids": 51.0}]}
+{"terme": "note", "lemme": "noter", "cibles": [{"nom": "noter", "poids": 189.0}, {"nom": "note", "poids": 56.0}]}
+{"terme": "nougat", "lemme": null, "cibles": [{"nom": "nougat", "poids": 54.0}]}
+{"terme": "nounou", "lemme": null, "cibles": [{"nom": "nounou", "poids": 55.0}]}
+{"terme": "nourrisson", "lemme": null, "cibles": [{"nom": "nourrisson", "poids": 51.0}]}
+{"terme": "noyau", "lemme": null, "cibles": [{"nom": "noyau", "poids": 55.0}]}
+{"terme": "noyer", "lemme": null, "cibles": [{"nom": "noyer", "poids": 54.0}]}
+{"terme": "nuage", "lemme": "nuager", "cibles": [{"nom": "nuager", "poids": 199.0}, {"nom": "nuage", "poids": 60.0}]}
+{"terme": "nuisances", "lemme": "nuisance", "cibles": [{"nom": "nuisance", "poids": 72.0}]}
+{"terme": "nuit", "lemme": "nuire", "cibles": [{"nom": "nuire", "poids": 85.0}, {"nom": "nuit", "poids": 52.0}]}
+{"terme": "nuits", "lemme": "nuit", "cibles": [{"nom": "nuit", "poids": 71.0}]}
+{"terme": "numérisation", "lemme": null, "cibles": [{"nom": "numérisation", "poids": 56.0}]}
+{"terme": "numéro", "lemme": null, "cibles": [{"nom": "numéro", "poids": 60.0}]}
+{"terme": "nuée", "lemme": "nuer", "cibles": [{"nom": "nuer", "poids": 94.0}, {"nom": "nuée", "poids": 59.0}, {"nom": "nué", "poids": 54.0}]}
+{"terme": "nylon", "lemme": null, "cibles": [{"nom": "nylon", "poids": 55.0}]}
+{"terme": "nymphe", "lemme": null, "cibles": [{"nom": "nymphe", "poids": 57.0}]}
+{"terme": "négociation", "lemme": null, "cibles": [{"nom": "négociation", "poids": 57.0}]}
+{"terme": "objectif", "lemme": null, "cibles": [{"nom": "objectif", "poids": 56.0}]}
+{"terme": "obscurité", "lemme": null, "cibles": [{"nom": "obscurité", "poids": 52.0}]}
+{"terme": "observation", "lemme": null, "cibles": [{"nom": "observation", "poids": 55.0}]}
+{"terme": "obésité", "lemme": null, "cibles": [{"nom": "obésité", "poids": 53.0}]}
+{"terme": "odeurs", "lemme": "odeur", "cibles": [{"nom": "odeur", "poids": 77.0}]}
+{"terme": "offensive", "lemme": "offensif", "cibles": [{"nom": "offensive", "poids": 57.0}, {"nom": "offensif", "poids": 54.0}]}
+{"terme": "oies", "lemme": "oie", "cibles": [{"nom": "oie", "poids": 157.0}, {"nom": "ouïr", "poids": 82.0}, {"nom": "oir", "poids": 30.0}]}
+{"terme": "oiseaux", "lemme": "oiseau", "cibles": [{"nom": "oiseau", "poids": 74.0}]}
+{"terme": "oliveraies", "lemme": "oliveraie", "cibles": [{"nom": "oliveraie", "poids": 78.0}]}
+{"terme": "olives", "lemme": "olive", "cibles": [{"nom": "olive", "poids": 218.0}, {"nom": "oliver", "poids": 107.0}]}
+{"terme": "oncle", "lemme": null, "cibles": [{"nom": "oncle", "poids": 55.0}]}
+{"terme": "opacité", "lemme": null, "cibles": [{"nom": "opacité", "poids": 54.0}]}
+{"terme": "opéra", "lemme": "opérer", "cibles": [{"nom": "opérer", "poids": 86.0}, {"nom": "opéra", "poids": 59.0}]}
+{"terme": "opération", "lemme": null, "cibles": [{"nom": "opération", "poids": 56.0}]}
+{"terme": "or", "lemme": null, "cibles": [{"nom": "or", "poids": 57.0}]}
+{"terme": "orange", "lemme": "oranger", "cibles": [{"nom": "oranger", "poids": 205.0}, {"nom": "orange", "poids": 51.0}]}
+{"terme": "oranges", "lemme": "oranger", "cibles": [{"nom": "oranger", "poids": 107.0}, {"nom": "orange", "poids": 71.0}]}
+{"terme": "ordinateur", "lemme": null, "cibles": [{"nom": "ordinateur", "poids": 59.0}]}
+{"terme": "orfèvre", "lemme": "orfévrer", "cibles": [{"nom": "orfèvre", "poids": 53.0}, {"nom": "orfévrer", "poids": 51.0}]}
+{"terme": "originalité", "lemme": null, "cibles": [{"nom": "originalité", "poids": 51.0}]}
+{"terme": "ornithologue", "lemme": null, "cibles": [{"nom": "ornithologue", "poids": 54.0}]}
+{"terme": "orphelins", "lemme": "orphelin", "cibles": [{"nom": "orphelin", "poids": 80.0}]}
+{"terme": "os", "lemme": "o", "cibles": [{"nom": "os", "poids": 57.0}, {"nom": "o", "poids": 42.0}]}
+{"terme": "osier", "lemme": null, "cibles": [{"nom": "osier", "poids": 58.0}]}
+{"terme": "ours", "lemme": null, "cibles": [{"nom": "ours", "poids": 59.0}]}
+{"terme": "outils", "lemme": "outil", "cibles": [{"nom": "outil", "poids": 74.0}]}
+{"terme": "ouverture", "lemme": null, "cibles": [{"nom": "ouverture", "poids": 58.0}]}
+{"terme": "ouvre-boîte", "lemme": null, "cibles": [{"nom": "ouvre-boîte", "poids": 51.0}]}
+{"terme": "ouvriers", "lemme": "ouvrier", "cibles": [{"nom": "ouvrier", "poids": 73.0}]}
+{"terme": "page", "lemme": "pager", "cibles": [{"nom": "pager", "poids": 199.0}, {"nom": "page", "poids": 53.0}]}
+{"terme": "pagodes", "lemme": "pagode", "cibles": [{"nom": "pagode", "poids": 72.0}]}
+{"terme": "paille", "lemme": "pailler", "cibles": [{"nom": "pailler", "poids": 187.0}, {"nom": "paille", "poids": 51.0}]}
+{"terme": "pain", "lemme": null, "cibles": [{"nom": "pain", "poids": 53.0}]}
+{"terme": "paire", "lemme": "pairer", "cibles": [{"nom": "pairer", "poids": 161.0}, {"nom": "pair", "poids": 62.0}, {"nom": "paire", "poids": 57.0}]}
+{"terme": "paix", "lemme": null, "cibles": [{"nom": "paix", "poids": 54.0}]}
+{"terme": "palais", "lemme": null, "cibles": [{"nom": "palais", "poids": 56.0}]}
+{"terme": "palan", "lemme": null, "cibles": [{"nom": "palan", "poids": 52.0}]}
+{"terme": "panier", "lemme": null, "cibles": [{"nom": "panier", "poids": 56.0}]}
+{"terme": "paon", "lemme": null, "cibles": [{"nom": "paon", "poids": 60.0}]}
+{"terme": "papeterie", "lemme": null, "cibles": [{"nom": "papeterie", "poids": 53.0}]}
+{"terme": "papier", "lemme": null, "cibles": [{"nom": "papier", "poids": 60.0}]}
+{"terme": "papillon", "lemme": null, "cibles": [{"nom": "papillon", "poids": 119.0}]}
+{"terme": "papyrus", "lemme": null, "cibles": [{"nom": "papyrus", "poids": 59.0}]}
+{"terme": "paralysie", "lemme": null, "cibles": [{"nom": "paralysie", "poids": 53.0}]}
+{"terme": "parapluie", "lemme": null, "cibles": [{"nom": "parapluie", "poids": 53.0}]}
+{"terme": "parents", "lemme": "parent", "cibles": [{"nom": "parent", "poids": 77.0}, {"nom": "parents", "poids": 53.0}]}
+{"terme": "parquet", "lemme": null, "cibles": [{"nom": "parquet", "poids": 51.0}]}
+{"terme": "parrain", "lemme": null, "cibles": [{"nom": "parrain", "poids": 60.0}]}
+{"terme": "partenaire", "lemme": null, "cibles": [{"nom": "partenaire", "poids": 51.0}]}
+{"terme": "passager", "lemme": null, "cibles": [{"nom": "passager", "poids": 94.0}]}
+{"terme": "passeport", "lemme": null, "cibles": [{"nom": "passeport", "poids": 51.0}]}
+{"terme": "passeur", "lemme": null, "cibles": [{"nom": "passeur", "poids": 55.0}]}
+{"terme": "passoire", "lemme": null, "cibles": [{"nom": "passoire", "poids": 52.0}]}
+{"terme": "pastel", "lemme": null, "cibles": [{"nom": "pastel", "poids": 58.0}]}
+{"terme": "patience", "lemme": null, "cibles": [{"nom": "patience", "poids": 57.0}]}
+{"terme": "patient", "lemme": null, "cibles": [{"nom": "patient", "poids": 58.0}]}
+{"terme": "patine", "lemme": "patiner", "cibles": [{"nom": "patiner", "poids": 183.0}, {"nom": "patine", "poids": 51.0}]}
+{"terme": "patron", "lemme": null, "cibles": [{"nom": "patron", "poids": 59.0}]}
+{"terme": "patrouille", "lemme": "patrouiller", "cibles": [{"nom": "patrouiller", "poids": 191.0}, {"nom": "patrouille", "poids": 52.0}]}
+{"terme": "patte", "lemme": "patter", "cibles": [{"nom": "patter", "poids": 184.0}, {"nom": "patte", "poids": 53.0}]}
+{"terme": "pavage", "lemme": null, "cibles": [{"nom": "pavage", "poids": 59.0}]}
+{"terme": "paysage", "lemme": "paysager", "cibles": [{"nom": "paysager", "poids": 191.0}, {"nom": "paysage", "poids": 60.0}]}
+{"terme": "paysan", "lemme": null, "cibles": [{"nom": "paysan", "poids": 55.0}]}
+{"terme": "peau", "lemme": null, "cibles": [{"nom": "peau", "poids": 53.0}]}
+{"terme": "peigne", "lemme": "peigner", "cibles": [{"nom": "peigner", "poids": 102.0}, {"nom": "peindre", "poids": 69.0}, {"nom": "peigne", "poids": 53.0}]}
+{"terme": "peintre", "lemme": null, "cibles": [{"nom": "peintre", "poids": 60.0}]}
+{"terme": "peinture", "lemme": "peinturer", "cibles": [{"nom": "peinturer", "poids": 192.0}, {"nom": "peinture", "poids": 57.0}]}
+{"terme": "pelouse", "lemme": null, "cibles": [{"nom": "pelouse", "poids": 56.0}]}
+{"terme": "performance", "lemme": null, "cibles": [{"nom": "performance", "poids": 57.0}]}
+{"terme": "perle", "lemme": "perler", "cibles": [{"nom": "perler", "poids": 190.0}, {"nom": "perle", "poids": 53.0}]}
+{"terme": "permis", "lemme": "permettre", "cibles": [{"nom": "permettre", "poids": 133.0}, {"nom": "permis", "poids": 60.0}]}
+{"terme": "perroquet", "lemme": null, "cibles": [{"nom": "perroquet", "poids": 51.0}]}
+{"terme": "persil", "lemme": null, "cibles": [{"nom": "persil", "poids": 58.0}]}
+{"terme": "personnel", "lemme": null, "cibles": [{"nom": "personnel", "poids": 52.0}]}
+{"terme": "pertes", "lemme": "perte", "cibles": [{"nom": "perte", "poids": 70.0}, {"nom": "pertes", "poids": 55.0}]}
+{"terme": "perturbations", "lemme": "perturbation", "cibles": [{"nom": "perturbation", "poids": 76.0}]}
+{"terme": "perçage", "lemme": null, "cibles": [{"nom": "perçage", "poids": 53.0}]}
+{"terme": "pesage", "lemme": null, "cibles": [{"nom": "pesage", "poids": 60.0}]}
+{"terme": "petite", "lemme": "petit", "cibles": [{"nom": "petit", "poids": 70.0}, {"nom": "petite", "poids": 27.0}]}
+{"terme": "peur", "lemme": null, "cibles": [{"nom": "peur", "poids": 52.0}]}
+{"terme": "pharaon", "lemme": null, "cibles": [{"nom": "pharaon", "poids": 57.0}]}
+{"terme": "phare", "lemme": null, "cibles": [{"nom": "phare", "poids": 60.0}]}
+{"terme": "phares", "lemme": "phare", "cibles": [{"nom": "phare", "poids": 71.0}]}
+{"terme": "philosophe", "lemme": "philosopher", "cibles": [{"nom": "philosopher", "poids": 186.0}, {"nom": "philosophe", "poids": 57.0}]}
+{"terme": "philosophie", "lemme": "philosophier", "cibles": [{"nom": "philosophier", "poids": 169.0}, {"nom": "philosophie", "poids": 55.0}]}
+{"terme": "photo", "lemme": null, "cibles": [{"nom": "photo", "poids": 55.0}]}
+{"terme": "photographe", "lemme": null, "cibles": [{"nom": "photographe", "poids": 53.0}]}
+{"terme": "photographie", "lemme": "photographier", "cibles": [{"nom": "photographier", "poids": 233.0}, {"nom": "photographie", "poids": 56.0}]}
+{"terme": "pianiste", "lemme": null, "cibles": [{"nom": "pianiste", "poids": 51.0}]}
+{"terme": "piano", "lemme": null, "cibles": [{"nom": "piano", "poids": 59.0}]}
+{"terme": "pierre", "lemme": "pierrer", "cibles": [{"nom": "pierrer", "poids": 188.0}, {"nom": "pierre", "poids": 58.0}]}
+{"terme": "pile", "lemme": "piler", "cibles": [{"nom": "piler", "poids": 182.0}, {"nom": "pile", "poids": 58.0}]}
+{"terme": "pilier", "lemme": null, "cibles": [{"nom": "pilier", "poids": 54.0}]}
+{"terme": "pilote", "lemme": "piloter", "cibles": [{"nom": "piloter", "poids": 194.0}, {"nom": "pilote", "poids": 54.0}]}
+{"terme": "pinceau", "lemme": null, "cibles": [{"nom": "pinceau", "poids": 59.0}]}
+{"terme": "pinceaux", "lemme": "pinceau", "cibles": [{"nom": "pinceau", "poids": 77.0}]}
+{"terme": "pincée", "lemme": "pincer", "cibles": [{"nom": "pincer", "poids": 90.0}, {"nom": "pincé", "poids": 59.0}, {"nom": "pincée", "poids": 59.0}]}
+{"terme": "pipette", "lemme": "pipeter", "cibles": [{"nom": "pipeter", "poids": 79.0}, {"nom": "pipetter", "poids": 71.0}, {"nom": "pipette", "poids": 58.0}]}
+{"terme": "piqûre", "lemme": null, "cibles": [{"nom": "piqûre", "poids": 51.0}]}
+{"terme": "piste", "lemme": "pister", "cibles": [{"nom": "pister", "poids": 212.0}, {"nom": "piste", "poids": 58.0}]}
+{"terme": "pistolet", "lemme": null, "cibles": [{"nom": "pistolet", "poids": 54.0}]}
+{"terme": "pisé", "lemme": "piser", "cibles": [{"nom": "piser", "poids": 69.0}, {"nom": "pisé", "poids": 51.0}]}
+{"terme": "pièce", "lemme": "piécer", "cibles": [{"nom": "piécer", "poids": 159.0}, {"nom": "pièce", "poids": 53.0}]}
+{"terme": "pièces", "lemme": "piécer", "cibles": [{"nom": "piécer", "poids": 84.0}, {"nom": "pièce", "poids": 72.0}]}
+{"terme": "plafond", "lemme": null, "cibles": [{"nom": "plafond", "poids": 54.0}]}
+{"terme": "plage", "lemme": "plager", "cibles": [{"nom": "plager", "poids": 182.0}, {"nom": "plage", "poids": 57.0}]}
+{"terme": "plaidoirie", "lemme": null, "cibles": [{"nom": "plaidoirie", "poids": 58.0}]}
+{"terme": "plaidoyer", "lemme": null, "cibles": [{"nom": "plaidoyer", "poids": 53.0}]}
+{"terme": "plaines", "lemme": "plainer", "cibles": [{"nom": "plainer", "poids": 113.0}, {"nom": "plaine", "poids": 69.0}, {"nom": "plain", "poids": 52.0}]}
+{"terme": "plan", "lemme": null, "cibles": [{"nom": "plan", "poids": 60.0}]}
+{"terme": "planche", "lemme": "plancher", "cibles": [{"nom": "plancher", "poids": 193.0}, {"nom": "planche", "poids": 58.0}]}
+{"terme": "plantes", "lemme": "planter", "cibles": [{"nom": "planter", "poids": 109.0}, {"nom": "plante", "poids": 72.0}]}
+{"terme": "plaque", "lemme": "plaquer", "cibles": [{"nom": "plaquer", "poids": 196.0}, {"nom": "plaque", "poids": 57.0}]}
+{"terme": "plaquette", "lemme": null, "cibles": [{"nom": "plaquette", "poids": 52.0}]}
+{"terme": "plastique", "lemme": "plastiquer", "cibles": [{"nom": "plastiquer", "poids": 290.0}, {"nom": "plastique", "poids": 55.0}]}
+{"terme": "plat", "lemme": null, "cibles": [{"nom": "plat", "poids": 55.0}]}
+{"terme": "platane", "lemme": null, "cibles": [{"nom": "platane", "poids": 58.0}]}
+{"terme": "pleurs", "lemme": "pleur", "cibles": [{"nom": "pleur", "poids": 74.0}]}
+{"terme": "plexiglas", "lemme": null, "cibles": [{"nom": "plexiglas", "poids": 60.0}]}
+{"terme": "plomb", "lemme": null, "cibles": [{"nom": "plomb", "poids": 51.0}]}
+{"terme": "plombier", "lemme": null, "cibles": [{"nom": "plombier", "poids": 55.0}]}
+{"terme": "plongée", "lemme": "plonger", "cibles": [{"nom": "plonger", "poids": 108.0}, {"nom": "plongée", "poids": 56.0}, {"nom": "plongé", "poids": 36.0}]}
+{"terme": "pluie", "lemme": null, "cibles": [{"nom": "pluie", "poids": 51.0}]}
+{"terme": "plumage", "lemme": null, "cibles": [{"nom": "plumage", "poids": 60.0}]}
+{"terme": "plume", "lemme": "plumer", "cibles": [{"nom": "plumer", "poids": 284.0}, {"nom": "plume", "poids": 56.0}]}
+{"terme": "plâtre", "lemme": "plâtrer", "cibles": [{"nom": "plâtrer", "poids": 193.0}, {"nom": "plâtre", "poids": 56.0}]}
+{"terme": "pneu", "lemme": null, "cibles": [{"nom": "pneu", "poids": 58.0}]}
+{"terme": "pneus", "lemme": "pneu", "cibles": [{"nom": "pneu", "poids": 78.0}]}
+{"terme": "podcast", "lemme": null, "cibles": []}
+{"terme": "poignée", "lemme": "poigner", "cibles": [{"nom": "poignée", "poids": 128.0}, {"nom": "poigner", "poids": 94.0}]}
+{"terme": "pointe", "lemme": "pointer", "cibles": [{"nom": "pointer", "poids": 196.0}, {"nom": "poindre", "poids": 58.0}, {"nom": "pointe", "poids": 52.0}]}
+{"terme": "poisson", "cibles": [{"nom": "poisson", "poids": 53.0}]}
+{"terme": "poissonnier", "cibles": [{"nom": "poissonnier", "poids": 59.0}]}
+{"terme": "poissons", "cibles": [{"nom": "poisson", "poids": 383.0}, {"nom": "poisser", "poids": 107.0}]}
+{"terme": "policier", "cibles": [{"nom": "policier", "poids": 58.0}]}
+{"terme": "polissage", "cibles": [{"nom": "polissage", "poids": 56.0}]}
+{"terme": "politesse", "cibles": [{"nom": "politesse", "poids": 55.0}]}
+{"terme": "polyester", "cibles": [{"nom": "polyester", "poids": 59.0}]}
+{"terme": "polystyrène", "cibles": [{"nom": "polystyrène", "poids": 60.0}]}
+{"terme": "pomme", "cibles": [{"nom": "pommer", "poids": 237.0}, {"nom": "pomme", "poids": 57.0}]}
+{"terme": "pommeau", "cibles": [{"nom": "pommeau", "poids": 55.0}]}
+{"terme": "pommes", "cibles": [{"nom": "pomme", "poids": 258.0}, {"nom": "pommer", "poids": 107.0}]}
+{"terme": "pompe", "cibles": [{"nom": "pomper", "poids": 190.0}, {"nom": "pompe", "poids": 58.0}]}
+{"terme": "pompier", "cibles": [{"nom": "pompier", "poids": 61.0}]}
+{"terme": "pompiers", "cibles": [{"nom": "pompier", "poids": 86.0}]}
+{"terme": "pont", "cibles": [{"nom": "pont", "poids": 54.0}]}
+{"terme": "ponte", "cibles": [{"nom": "ponter", "poids": 205.0}, {"nom": "ponte", "poids": 59.0}]}
+{"terme": "ponçage", "cibles": [{"nom": "ponçage", "poids": 55.0}]}
+{"terme": "porcelaine", "cibles": [{"nom": "porcelaine", "poids": 55.0}]}
+{"terme": "port", "cibles": [{"nom": "port", "poids": 52.0}]}
+{"terme": "portail", "cibles": [{"nom": "portail", "poids": 60.0}]}
+{"terme": "porte", "cibles": [{"nom": "porter", "poids": 181.0}, {"nom": "porte", "poids": 53.0}]}
+{"terme": "porte-parole", "cibles": [{"nom": "porte-paroler", "poids": 234.0}, {"nom": "porte-parole", "poids": 55.0}]}
+{"terme": "portefeuille", "cibles": [{"nom": "portefeuille", "poids": 59.0}]}
+{"terme": "portière", "cibles": [{"nom": "portière", "poids": 57.0}, {"nom": "portier", "poids": 54.0}]}
+{"terme": "portrait", "cibles": [{"nom": "portrait", "poids": 185.0}, {"nom": "portraire", "poids": 84.0}]}
+{"terme": "portraitiste", "cibles": [{"nom": "portraitiste", "poids": 57.0}]}
+{"terme": "poste", "cibles": [{"nom": "poster", "poids": 193.0}, {"nom": "poste", "poids": 151.0}]}
+{"terme": "pot", "cibles": [{"nom": "pot", "poids": 51.0}]}
+{"terme": "poterie", "cibles": [{"nom": "poterie", "poids": 56.0}]}
+{"terme": "potier", "cibles": [{"nom": "potier", "poids": 55.0}]}
+{"terme": "poulain", "cibles": [{"nom": "poulain", "poids": 54.0}]}
+{"terme": "poule", "cibles": [{"nom": "pouler", "poids": 177.0}, {"nom": "poule", "poids": 56.0}]}
+{"terme": "poulet", "cibles": [{"nom": "poulet", "poids": 51.0}]}
+{"terme": "poumon", "cibles": [{"nom": "poumon", "poids": 56.0}]}
+{"terme": "poussière", "cibles": [{"nom": "poussiérer", "poids": 233.0}, {"nom": "poussière", "poids": 57.0}]}
+{"terme": "poutre", "cibles": [{"nom": "poutrer", "poids": 155.0}, {"nom": "poutre", "poids": 57.0}]}
+{"terme": "poème", "cibles": [{"nom": "poème", "poids": 56.0}]}
+{"terme": "poète", "cibles": [{"nom": "poéter", "poids": 234.0}, {"nom": "poète", "poids": 57.0}]}
+{"terme": "poêle", "cibles": [{"nom": "poêler", "poids": 287.0}, {"nom": "poêle", "poids": 51.0}]}
+{"terme": "presse", "cibles": [{"nom": "presser", "poids": 200.0}, {"nom": "presse", "poids": 60.0}]}
+{"terme": "prince", "cibles": [{"nom": "prince", "poids": 59.0}]}
+{"terme": "prière", "cibles": [{"nom": "prière", "poids": 52.0}]}
+{"terme": "problème", "cibles": [{"nom": "problème", "poids": 52.0}]}
+{"terme": "procession", "cibles": [{"nom": "procession", "poids": 56.0}]}
+{"terme": "procureur", "cibles": [{"nom": "procureur", "poids": 59.0}]}
+{"terme": "produit", "cibles": [{"nom": "produire", "poids": 126.0}, {"nom": "produit", "poids": 60.0}]}
+{"terme": "professeur", "cibles": [{"nom": "professeur", "poids": 53.0}]}
+{"terme": "profondeur", "cibles": [{"nom": "profondeur", "poids": 53.0}]}
+{"terme": "projection", "cibles": [{"nom": "projection", "poids": 55.0}]}
+{"terme": "projet", "cibles": [{"nom": "projet", "poids": 60.0}]}
+{"terme": "promeneuse", "cibles": [{"nom": "promeneuse", "poids": 55.0}, {"nom": "promeneur", "poids": 51.0}]}
+{"terme": "promesse", "cibles": [{"nom": "promesse", "poids": 59.0}]}
+{"terme": "propreté", "cibles": [{"nom": "propreté", "poids": 60.0}]}
+{"terme": "propriétaire", "cibles": [{"nom": "propriétaire", "poids": 58.0}]}
+{"terme": "prototype", "cibles": [{"nom": "prototyper", "poids": 190.0}, {"nom": "prototype", "poids": 55.0}]}
+{"terme": "prudence", "cibles": [{"nom": "prudence", "poids": 56.0}]}
+{"terme": "pruneaux", "cibles": [{"nom": "pruneau", "poids": 74.0}]}
+{"terme": "précision", "cibles": [{"nom": "précision", "poids": 52.0}]}
+{"terme": "préface", "cibles": [{"nom": "préfacer", "poids": 238.0}, {"nom": "préface", "poids": 56.0}]}
+{"terme": "président", "cibles": [{"nom": "présider", "poids": 131.0}, {"nom": "président", "poids": 53.0}]}
+{"terme": "prévention", "cibles": [{"nom": "prévention", "poids": 52.0}]}
+{"terme": "prêche", "cibles": [{"nom": "prêcher", "poids": 239.0}, {"nom": "prêche", "poids": 57.0}]}
+{"terme": "public", "cibles": [{"nom": "public", "poids": 53.0}]}
+{"terme": "publication", "cibles": [{"nom": "publication", "poids": 58.0}]}
+{"terme": "publicité", "cibles": [{"nom": "publicité", "poids": 51.0}]}
+{"terme": "puissance", "cibles": [{"nom": "puissance", "poids": 52.0}]}
+{"terme": "puits", "cibles": [{"nom": "puits", "poids": 56.0}, {"nom": "puit", "poids": 49.0}]}
+{"terme": "pull", "cibles": [{"nom": "pull", "poids": 56.0}]}
+{"terme": "pyramides", "cibles": [{"nom": "pyramider", "poids": 108.0}, {"nom": "pyramide", "poids": 70.0}]}
+{"terme": "pâte", "cibles": [{"nom": "pâter", "poids": 183.0}, {"nom": "pâte", "poids": 51.0}]}
+{"terme": "pâtes", "cibles": [{"nom": "pâter", "poids": 113.0}, {"nom": "pâte", "poids": 69.0}, {"nom": "pâtes", "poids": 53.0}]}
+{"terme": "pâtissière", "cibles": [{"nom": "pâtissier", "poids": 63.0}, {"nom": "pâtissière", "poids": 27.0}]}
+{"terme": "pâté", "cibles": [{"nom": "pâter", "poids": 96.0}, {"nom": "pâté", "poids": 59.0}]}
+{"terme": "pèlerins", "cibles": [{"nom": "pèlerin", "poids": 78.0}]}
+{"terme": "père", "cibles": [{"nom": "père", "poids": 53.0}]}
+{"terme": "pédale", "cibles": [{"nom": "pédaler", "poids": 77.0}, {"nom": "pédale", "poids": 60.0}]}
+{"terme": "pépin", "cibles": [{"nom": "pépin", "poids": 52.0}]}
+{"terme": "pétale", "cibles": [{"nom": "pétale", "poids": 55.0}]}
+{"terme": "pétrissage", "cibles": [{"nom": "pétrissage", "poids": 57.0}]}
+{"terme": "pétrole", "cibles": [{"nom": "pétrole", "poids": 255.0}, {"nom": "pétroler", "poids": 195.0}]}
+{"terme": "pêche", "cibles": [{"nom": "pêcher", "poids": 187.0}, {"nom": "pêche", "poids": 52.0}]}
+{"terme": "pêcheur", "cibles": [{"nom": "pêcheur", "poids": 60.0}]}
+{"terme": "quai", "cibles": [{"nom": "quai", "poids": 52.0}]}
+{"terme": "quartier", "cibles": [{"nom": "quartier", "poids": 54.0}]}
+{"terme": "questions", "cibles": [{"nom": "question", "poids": 52.0}]}
+{"terme": "queue", "cibles": [{"nom": "queue", "poids": 54.0}]}
+{"terme": "quinoa", "cibles": [{"nom": "quinoa", "poids": 53.0}]}
+{"terme": "racine", "cibles": [{"nom": "raciner", "poids": 189.0}, {"nom": "racine", "poids": 54.0}]}
+{"terme": "radar", "cibles": [{"nom": "radar", "poids": 60.0}]}
+{"terme": "radiographie", "cibles": [{"nom": "radiographier", "poids": 230.0}, {"nom": "radiographie", "poids": 53.0}]}
+{"terme": "radis", "cibles": [{"nom": "radis", "poids": 53.0}]}
+{"terme": "rafale", "cibles": [{"nom": "rafaler", "poids": 234.0}, {"nom": "rafale", "poids": 58.0}]}
+{"terme": "raffinage", "cibles": [{"nom": "raffinage", "poids": 58.0}]}
+{"terme": "raffinerie", "cibles": [{"nom": "raffinerie", "poids": 60.0}]}
+{"terme": "raisin", "cibles": [{"nom": "raisin", "poids": 58.0}]}
+{"terme": "raisins", "cibles": [{"nom": "raisin", "poids": 75.0}]}
+{"terme": "rambarde", "cibles": [{"nom": "rambarde", "poids": 59.0}]}
+{"terme": "rame", "cibles": [{"nom": "ramer", "poids": 187.0}, {"nom": "rame", "poids": 55.0}]}
+{"terme": "randonneur", "cibles": [{"nom": "randonneur", "poids": 60.0}]}
+{"terme": "randonnée", "cibles": [{"nom": "randonnée", "poids": 58.0}, {"nom": "randonner", "poids": 55.0}]}
+{"terme": "rangée", "cibles": [{"nom": "ranger", "poids": 94.0}, {"nom": "rangé", "poids": 61.0}, {"nom": "rangée", "poids": 56.0}]}
+{"terme": "rapidité", "cibles": [{"nom": "rapidité", "poids": 60.0}]}
+{"terme": "rapport", "cibles": [{"nom": "rapport", "poids": 52.0}]}
+{"terme": "raquette", "cibles": [{"nom": "raquette", "poids": 57.0}]}
+{"terme": "ravages", "cibles": [{"nom": "ravager", "poids": 108.0}, {"nom": "ravage", "poids": 70.0}]}
+{"terme": "rayon", "cibles": [{"nom": "rayon", "poids": 114.0}]}
+{"terme": "reconstitution", "cibles": [{"nom": "reconstitution", "poids": 52.0}]}
+{"terme": "recteur", "cibles": [{"nom": "recteur", "poids": 53.0}]}
+{"terme": "recueil", "cibles": [{"nom": "recueil", "poids": 51.0}]}
+{"terme": "recyclage", "cibles": [{"nom": "recyclage", "poids": 52.0}]}
+{"terme": "refrain", "cibles": [{"nom": "refrain", "poids": 55.0}]}
+{"terme": "reine", "cibles": [{"nom": "reine", "poids": 56.0}, {"nom": "roi", "poids": 56.0}]}
+{"terme": "relecture", "cibles": [{"nom": "relecture", "poids": 55.0}]}
+{"terme": "relevage", "cibles": [{"nom": "relevage", "poids": 54.0}]}
+{"terme": "reliure", "cibles": [{"nom": "reliure", "poids": 53.0}]}
+{"terme": "remords", "cibles": [{"nom": "remordre", "poids": 164.0}, {"nom": "remord", "poids": 58.0}, {"nom": "remords", "poids": 41.0}]}
+{"terme": "remorquage", "cibles": [{"nom": "remorquage", "poids": 59.0}]}
+{"terme": "remorque", "cibles": [{"nom": "remorquer", "poids": 229.0}, {"nom": "remorque", "poids": 56.0}]}
+{"terme": "remplaçant", "cibles": [{"nom": "remplacer", "poids": 76.0}, {"nom": "remplaçant", "poids": 58.0}]}
+{"terme": "remplissage", "cibles": [{"nom": "remplissage", "poids": 58.0}]}
+{"terme": "renard", "cibles": [{"nom": "renard", "poids": 54.0}]}
+{"terme": "rencontres", "cibles": [{"nom": "rencontrer", "poids": 112.0}, {"nom": "rencontre", "poids": 73.0}]}
+{"terme": "repas", "cibles": [{"nom": "repas", "poids": 54.0}]}
+{"terme": "repassage", "cibles": [{"nom": "repassage", "poids": 54.0}]}
+{"terme": "report", "cibles": [{"nom": "report", "poids": 56.0}]}
+{"terme": "reportage", "cibles": [{"nom": "reportage", "poids": 54.0}]}
+{"terme": "reporter", "cibles": [{"nom": "reporter", "poids": 55.0}]}
+{"terme": "représentant", "cibles": [{"nom": "représenter", "poids": 76.0}, {"nom": "représentant", "poids": 53.0}]}
+{"terme": "requin", "cibles": [{"nom": "requin", "poids": 58.0}]}
+{"terme": "responsable", "cibles": [{"nom": "responsable", "poids": 52.0}]}
+{"terme": "restaurateur", "cibles": [{"nom": "restaurateur", "poids": 54.0}]}
+{"terme": "restauration", "cibles": [{"nom": "restauration", "poids": 52.0}]}
+{"terme": "retards", "cibles": [{"nom": "retard", "poids": 72.0}]}
+{"terme": "retombées", "cibles": [{"nom": "retomber", "poids": 88.0}, {"nom": "retombée", "poids": 69.0}]}
+{"terme": "retraite", "cibles": [{"nom": "retraiter", "poids": 107.0}, {"nom": "retraire", "poids": 76.0}, {"nom": "retraite", "poids": 51.0}, {"nom": "retrait", "poids": 33.0}]}
+{"terme": "retraites", "cibles": [{"nom": "retraiter", "poids": 76.0}, {"nom": "retraire", "poids": 73.0}, {"nom": "retraite", "poids": 69.0}]}
+{"terme": "retraitée", "cibles": [{"nom": "retraiter", "poids": 85.0}, {"nom": "retraité", "poids": 60.0}, {"nom": "retraitée", "poids": 34.0}]}
+{"terme": "retrouvailles", "cibles": [{"nom": "retrouvaille", "poids": 65.0}, {"nom": "retrouvailles", "poids": 54.0}]}
+{"terme": "revue", "cibles": [{"nom": "revoir", "poids": 92.0}, {"nom": "revue", "poids": 51.0}, {"nom": "revu", "poids": 32.0}]}
+{"terme": "revêtement", "cibles": [{"nom": "revêtement", "poids": 60.0}]}
+{"terme": "rhum", "cibles": [{"nom": "rhum", "poids": 58.0}]}
+{"terme": "richesse", "cibles": [{"nom": "richesse", "poids": 56.0}]}
+{"terme": "rideau", "cibles": [{"nom": "rideau", "poids": 57.0}]}
+{"terme": "rides", "cibles": [{"nom": "rider", "poids": 105.0}, {"nom": "ride", "poids": 71.0}]}
+{"terme": "rigueur", "cibles": [{"nom": "rigueur", "poids": 54.0}]}
+{"terme": "rires", "cibles": [{"nom": "rire", "poids": 71.0}]}
+{"terme": "rival", "cibles": [{"nom": "rival", "poids": 55.0}]}
+{"terme": "rivière", "cibles": [{"nom": "rivière", "poids": 53.0}]}
+{"terme": "riz", "cibles": [{"nom": "riz", "poids": 55.0}]}
+{"terme": "rizières", "cibles": [{"nom": "rizière", "poids": 74.0}, {"nom": "rizier", "poids": 62.0}]}
+{"terme": "robe", "cibles": [{"nom": "rober", "poids": 186.0}, {"nom": "robe", "poids": 58.0}]}
+{"terme": "rock", "cibles": [{"nom": "rock", "poids": 59.0}, {"nom": "rock'n'roll", "poids": 58.0}]}
+{"terme": "roi", "cibles": [{"nom": "roi", "poids": 51.0}]}
+{"terme": "roman", "cibles": [{"nom": "roman", "poids": 58.0}]}
+{"terme": "rose", "cibles": [{"nom": "roser", "poids": 196.0}, {"nom": "rose", "poids": 58.0}]}
+{"terme": "rosier", "cibles": [{"nom": "rosier", "poids": 60.0}]}
+{"terme": "rosiers", "cibles": [{"nom": "rosier", "poids": 96.0}]}
+{"terme": "rossignol", "cibles": [{"nom": "rossignol", "poids": 52.0}]}
+{"terme": "rotin", "cibles": [{"nom": "rotin", "poids": 57.0}]}
+{"terme": "roue", "cibles": [{"nom": "rouer", "poids": 189.0}, {"nom": "roue", "poids": 60.0}]}
+{"terme": "rougeur", "cibles": [{"nom": "rougeur", "poids": 53.0}]}
+{"terme": "route", "cibles": [{"nom": "route", "poids": 222.0}, {"nom": "router", "poids": 194.0}]}
+{"terme": "ruban", "cibles": [{"nom": "ruban", "poids": 52.0}]}
+{"terme": "ruches", "cibles": [{"nom": "rucher", "poids": 114.0}, {"nom": "ruche", "poids": 72.0}]}
+{"terme": "ruelle", "cibles": [{"nom": "rueller", "poids": 216.0}, {"nom": "ruelle", "poids": 54.0}]}
+{"terme": "ruelles", "cibles": [{"nom": "rueller", "poids": 93.0}, {"nom": "ruelle", "poids": 72.0}]}
+{"terme": "rues", "cibles": [{"nom": "ruer", "poids": 108.0}, {"nom": "rue", "poids": 96.0}]}
+{"terme": "rugissement", "cibles": [{"nom": "rugissement", "poids": 58.0}]}
+{"terme": "rugosité", "cibles": [{"nom": "rugosité", "poids": 51.0}]}
+{"terme": "rupture", "cibles": [{"nom": "rupturer", "poids": 165.0}, {"nom": "rupture", "poids": 59.0}]}
+{"terme": "ruée", "cibles": [{"nom": "ruer", "poids": 98.0}, {"nom": "ruée", "poids": 57.0}]}
+{"terme": "règle", "cibles": [{"nom": "régler", "poids": 235.0}, {"nom": "règle", "poids": 55.0}]}
+{"terme": "réalisateur", "cibles": [{"nom": "réalisateur", "poids": 60.0}]}
+{"terme": "récifs", "cibles": [{"nom": "récif", "poids": 75.0}]}
+{"terme": "récit", "cibles": [{"nom": "récit", "poids": 57.0}]}
+{"terme": "récolte", "cibles": [{"nom": "récolter", "poids": 227.0}, {"nom": "récolte", "poids": 54.0}]}
+{"terme": "réforme", "cibles": [{"nom": "réformer", "poids": 227.0}, {"nom": "réforme", "poids": 54.0}]}
+{"terme": "régiment", "cibles": [{"nom": "régimer", "poids": 130.0}, {"nom": "régiment", "poids": 57.0}]}
+{"terme": "région", "cibles": [{"nom": "région", "poids": 54.0}]}
+{"terme": "rénovation", "cibles": [{"nom": "rénovation", "poids": 53.0}]}
+{"terme": "réparation", "cibles": [{"nom": "réparation", "poids": 54.0}]}
+{"terme": "résultats", "cibles": [{"nom": "résultat", "poids": 61.0}]}
+{"terme": "réunion", "cibles": [{"nom": "réunion", "poids": 59.0}]}
+{"terme": "sable", "cibles": [{"nom": "sabler", "poids": 194.0}, {"nom": "sable", "poids": 58.0}]}
+{"terme": "sabot", "cibles": [{"nom": "sabot", "poids": 51.0}]}
+{"terme": "sac", "cibles": [{"nom": "sac", "poids": 54.0}]}
+{"terme": "sacoche", "cibles": [{"nom": "sacoche", "poids": 52.0}]}
+{"terme": "safran", "cibles": [{"nom": "safran", "poids": 60.0}]}
+{"terme": "sage", "cibles": [{"nom": "sage", "poids": 51.0}]}
+{"terme": "saint", "cibles": [{"nom": "saint", "poids": 59.0}]}
+{"terme": "salade", "cibles": [{"nom": "salader", "poids": 189.0}, {"nom": "salade", "poids": 167.0}]}
+{"terme": "salage", "cibles": [{"nom": "salage", "poids": 51.0}]}
+{"terme": "salariés", "cibles": [{"nom": "salarier", "poids": 93.0}, {"nom": "salarié", "poids": 78.0}]}
+{"terme": "saleté", "cibles": [{"nom": "saleté", "poids": 57.0}]}
+{"terme": "salle", "cibles": [{"nom": "salle", "poids": 52.0}]}
+{"terme": "salon", "cibles": [{"nom": "salon", "poids": 54.0}]}
+{"terme": "salve", "cibles": [{"nom": "salve", "poids": 56.0}]}
+{"terme": "samedi", "cibles": [{"nom": "samedi", "poids": 54.0}]}
+{"terme": "sanctions", "cibles": [{"nom": "sanction", "poids": 74.0}]}
+{"terme": "sapin", "cibles": [{"nom": "sapin", "poids": 58.0}]}
+{"terme": "sarrasin", "cibles": [{"nom": "sarrasin", "poids": 58.0}]}
+{"terme": "satin", "cibles": [{"nom": "satin", "poids": 53.0}]}
+{"terme": "sauce", "cibles": [{"nom": "sauce", "poids": 396.0}, {"nom": "saucer", "poids": 192.0}]}
+{"terme": "saucisson", "cibles": [{"nom": "saucisson", "poids": 60.0}]}
+{"terme": "saumon", "cibles": [{"nom": "saumon", "poids": 59.0}]}
+{"terme": "saut", "cibles": [{"nom": "saut", "poids": 60.0}]}
+{"terme": "sauvegarde", "cibles": [{"nom": "sauvegarder", "poids": 234.0}, {"nom": "sauvegarde", "poids": 54.0}]}
+{"terme": "sauvetage", "cibles": [{"nom": "sauvetage", "poids": 58.0}]}
+{"terme": "savane", "cibles": [{"nom": "savane", "poids": 57.0}]}
+{"terme": "savon", "cibles": [{"nom": "savon", "poids": 58.0}]}
+{"terme": "scalpel", "cibles": [{"nom": "scalpel", "poids": 54.0}]}
+{"terme": "scandale", "cibles": [{"nom": "scandale", "poids": 52.0}]}
+{"terme": "scanner", "cibles": [{"nom": "scanner", "poids": 58.0}]}
+{"terme": "scaphandrier", "cibles": [{"nom": "scaphandrier", "poids": 55.0}]}
+{"terme": "schéma", "cibles": [{"nom": "schéma", "poids": 51.0}]}
+{"terme": "science-fiction", "cibles": [{"nom": "science-fiction", "poids": 53.0}]}
+{"terme": "scooter", "cibles": [{"nom": "scooter", "poids": 54.0}]}
+{"terme": "sculpteur", "cibles": [{"nom": "sculpteur", "poids": 54.0}]}
+{"terme": "sculpture", "cibles": [{"nom": "sculpture", "poids": 51.0}]}
+{"terme": "scène", "cibles": [{"nom": "scéner", "poids": 169.0}, {"nom": "scène", "poids": 57.0}]}
+{"terme": "secouristes", "cibles": [{"nom": "secouriste", "poids": 61.0}]}
+{"terme": "secours", "cibles": [{"nom": "secours", "poids": 266.0}, {"nom": "secourir", "poids": 157.0}]}
+{"terme": "secrétaire", "cibles": [{"nom": "secrétaire", "poids": 60.0}]}
+{"terme": "seiche", "cibles": [{"nom": "seiche", "poids": 59.0}]}
+{"terme": "sel", "cibles": [{"nom": "sel", "poids": 51.0}]}
+{"terme": "selle", "cibles": [{"nom": "seller", "poids": 215.0}, {"nom": "selle", "poids": 51.0}]}
+{"terme": "semaine", "cibles": [{"nom": "semaine", "poids": 53.0}]}
+{"terme": "semelle", "cibles": [{"nom": "semelle", "poids": 51.0}]}
+{"terme": "semis", "cibles": [{"nom": "semis", "poids": 57.0}, {"nom": "semi", "poids": 47.0}]}
+{"terme": "seringue", "cibles": [{"nom": "seringuer", "poids": 225.0}, {"nom": "seringue", "poids": 54.0}]}
+{"terme": "sermon", "cibles": [{"nom": "sermon", "poids": 58.0}]}
+{"terme": "serpent", "cibles": [{"nom": "serpent", "poids": 425.0}, {"nom": "serper", "poids": 116.0}]}
+{"terme": "serrage", "cibles": [{"nom": "serrage", "poids": 60.0}]}
+{"terme": "serrure", "cibles": [{"nom": "serrure", "poids": 53.0}]}
+{"terme": "serveur", "cibles": [{"nom": "serveur", "poids": 56.0}]}
+{"terme": "service", "cibles": [{"nom": "service", "poids": 59.0}]}
+{"terme": "signature", "cibles": [{"nom": "signature", "poids": 58.0}]}
+{"terme": "silence", "cibles": [{"nom": "silencer", "poids": 195.0}, {"nom": "silence", "poids": 56.0}]}
+{"terme": "silhouette", "cibles": [{"nom": "silhouetter", "poids": 186.0}, {"nom": "silhouette", "poids": 60.0}]}
+{"terme": "simplicité", "cibles": [{"nom": "simplicité", "poids": 54.0}]}
+{"terme": "singe", "cibles": [{"nom": "singer", "poids": 198.0}, {"nom": "singe", "poids": 62.0}]}
+{"terme": "sirop", "cibles": [{"nom": "sirop", "poids": 57.0}]}
+{"terme": "site", "cibles": [{"nom": "site", "poids": 56.0}]}
+{"terme": "situation", "cibles": [{"nom": "situation", "poids": 59.0}]}
+{"terme": "siècle", "cibles": [{"nom": "siècle", "poids": 60.0}]}
+{"terme": "sièges", "cibles": [{"nom": "siéger", "poids": 110.0}, {"nom": "siège", "poids": 74.0}]}
+{"terme": "skis", "cibles": [{"nom": "ski", "poids": 72.0}]}
+{"terme": "sociologie", "cibles": [{"nom": "sociologie", "poids": 60.0}]}
+{"terme": "société", "cibles": [{"nom": "société", "poids": 51.0}]}
+{"terme": "soie", "cibles": [{"nom": "soyer", "poids": 184.0}, {"nom": "soie", "poids": 58.0}]}
+{"terme": "soir", "cibles": [{"nom": "soir", "poids": 60.0}]}
+{"terme": "sol", "cibles": [{"nom": "sol", "poids": 54.0}]}
+{"terme": "soldat", "cibles": [{"nom": "soldat", "poids": 51.0}]}
+{"terme": "soldats", "cibles": [{"nom": "soldat", "poids": 62.0}]}
+{"terme": "soldes", "cibles": [{"nom": "solder", "poids": 109.0}, {"nom": "solde", "poids": 96.0}]}
+{"terme": "soleil", "cibles": [{"nom": "soleil", "poids": 60.0}]}
+{"terme": "solidité", "cibles": [{"nom": "solidité", "poids": 52.0}]}
+{"terme": "soliste", "cibles": [{"nom": "soliste", "poids": 59.0}]}
+{"terme": "sommeil", "cibles": [{"nom": "sommeil", "poids": 58.0}]}
+{"terme": "sommelier", "cibles": [{"nom": "sommelier", "poids": 53.0}]}
+{"terme": "somnolence", "cibles": [{"nom": "somnolence", "poids": 52.0}]}
+{"terme": "sonde", "cibles": [{"nom": "sonder", "poids": 202.0}, {"nom": "sonde", "poids": 120.0}]}
+{"terme": "soudure", "cibles": [{"nom": "soudure", "poids": 52.0}]}
+{"terme": "souffle", "cibles": [{"nom": "souffler", "poids": 227.0}, {"nom": "souffle", "poids": 54.0}]}
+{"terme": "souk", "cibles": [{"nom": "souk", "poids": 56.0}]}
+{"terme": "soupe", "cibles": [{"nom": "souper", "poids": 229.0}, {"nom": "soupe", "poids": 173.0}]}
+{"terme": "souplesse", "cibles": [{"nom": "souplesse", "poids": 54.0}]}
+{"terme": "souvenirs", "cibles": [{"nom": "souvenir", "poids": 76.0}]}
+{"terme": "souverain", "cibles": [{"nom": "souverain", "poids": 56.0}]}
+{"terme": "spectateurs", "cibles": [{"nom": "spectateur", "poids": 69.0}]}
+{"terme": "sport", "cibles": [{"nom": "sport", "poids": 55.0}]}
+{"terme": "sprinteur", "cibles": [{"nom": "sprinteur", "poids": 56.0}, {"nom": "sprinter", "poids": 55.0}]}
+{"terme": "stade", "cibles": [{"nom": "stade", "poids": 60.0}]}
+{"terme": "stage", "cibles": [{"nom": "stage", "poids": 60.0}]}
+{"terme": "stagiaire", "cibles": [{"nom": "stagiaire", "poids": 55.0}]}
+{"terme": "stagiaires", "cibles": [{"nom": "stagiaire", "poids": 71.0}]}
+{"terme": "statue", "cibles": [{"nom": "statuer", "poids": 182.0}, {"nom": "statue", "poids": 53.0}]}
+{"terme": "statuette", "cibles": [{"nom": "statuette", "poids": 52.0}]}
+{"terme": "steppes", "cibles": [{"nom": "stepper", "poids": 107.0}, {"nom": "steppe", "poids": 76.0}]}
+{"terme": "stock", "cibles": [{"nom": "stock", "poids": 54.0}]}
+{"terme": "stratégie", "cibles": [{"nom": "stratégie", "poids": 56.0}]}
+{"terme": "stress", "cibles": [{"nom": "stress", "poids": 58.0}]}
+{"terme": "strophe", "cibles": [{"nom": "strophe", "poids": 52.0}]}
+{"terme": "studio", "cibles": [{"nom": "studio", "poids": 54.0}]}
+{"terme": "stylo", "cibles": [{"nom": "stylo", "poids": 57.0}]}
+{"terme": "stérilisation", "cibles": [{"nom": "stérilisation", "poids": 57.0}]}
+{"terme": "stéthoscope", "cibles": [{"nom": "stéthoscoper", "poids": 194.0}, {"nom": "stéthoscope", "poids": 56.0}]}
+{"terme": "successeur", "cibles": [{"nom": "successeur", "poids": 51.0}]}
+{"terme": "succès", "cibles": [{"nom": "succès", "poids": 51.0}]}
+{"terme": "sucre", "cibles": [{"nom": "sucrer", "poids": 205.0}, {"nom": "sucre", "poids": 142.0}]}
+{"terme": "sueur", "cibles": [{"nom": "_COM", "poids": 1000000.0}, {"nom": "sueur", "poids": 60.0}]}
+{"terme": "suie", "cibles": [{"nom": "suie", "poids": 54.0}]}
+{"terme": "supporters", "cibles": [{"nom": "supporter", "poids": 74.0}]}
+{"terme": "suppression", "cibles": [{"nom": "suppression", "poids": 52.0}]}
+{"terme": "surfeur", "cibles": [{"nom": "surfeur", "poids": 59.0}]}
+{"terme": "surmenage", "cibles": [{"nom": "surmenage", "poids": 52.0}]}
+{"terme": "surveillance", "cibles": [{"nom": "surveillance", "poids": 53.0}]}
+{"terme": "survie", "cibles": [{"nom": "survie", "poids": 58.0}]}
+{"terme": "symphonie", "cibles": [{"nom": "symphonie", "poids": 52.0}]}
+{"terme": "symptômes", "cibles": [{"nom": "symptôme", "poids": 70.0}]}
+{"terme": "syndic", "cibles": [{"nom": "syndic", "poids": 58.0}]}
+{"terme": "syndicat", "cibles": [{"nom": "syndicat", "poids": 58.0}]}
+{"terme": "synonymes", "cibles": [{"nom": "synonyme", "poids": 90.0}]}
+{"terme": "séance", "cibles": [{"nom": "séance", "poids": 59.0}]}
+{"terme": "sécateur", "cibles": [{"nom": "sécateur", "poids": 55.0}]}
+{"terme": "séchage", "cibles": [{"nom": "séchage", "poids": 51.0}]}
+{"terme": "sécheresse", "cibles": [{"nom": "sécheresse", "poids": 54.0}]}
+{"terme": "séisme", "cibles": [{"nom": "séisme", "poids": 53.0}]}
+{"terme": "séquelles", "cibles": [{"nom": "séquelle", "poids": 62.0}]}
+{"terme": "série", "cibles": [{"nom": "sérier", "poids": 194.0}, {"nom": "série", "poids": 55.0}]}
+{"terme": "sérum", "cibles": [{"nom": "sérum", "poids": 57.0}]}
+{"terme": "sérénité", "cibles": [{"nom": "sérénité", "poids": 60.0}]}
+{"terme": "sévérité", "cibles": [{"nom": "sévérité", "poids": 62.0}]}
+{"terme": "sœur", "cibles": [{"nom": "sœur", "poids": 30.0}, {"nom": "soeur", "poids": 1.0}]}
+{"terme": "tabac", "cibles": [{"nom": "tabac", "poids": 54.0}]}
+{"terme": "table", "cibles": [{"nom": "table", "poids": 272.0}, {"nom": "tabler", "poids": 200.0}]}
+{"terme": "tableau", "cibles": [{"nom": "tableau", "poids": 55.0}]}
+{"terme": "tableaux", "cibles": [{"nom": "tableau", "poids": 69.0}]}
+{"terme": "tablier", "cibles": [{"nom": "tablier", "poids": 53.0}]}
+{"terme": "taches", "cibles": [{"nom": "tacher", "poids": 105.0}, {"nom": "tache", "poids": 78.0}]}
+{"terme": "taille", "cibles": [{"nom": "tailler", "poids": 223.0}, {"nom": "taille", "poids": 54.0}]}
+{"terme": "tailleur", "cibles": [{"nom": "tailleur", "poids": 52.0}]}
+{"terme": "tamis", "cibles": [{"nom": "tamis", "poids": 53.0}]}
+{"terme": "tamisage", "cibles": [{"nom": "tamisage", "poids": 60.0}]}
+{"terme": "tapis", "cibles": [{"nom": "tapir", "poids": 210.0}, {"nom": "tapis", "poids": 59.0}, {"nom": "tapi", "poids": 55.0}]}
+{"terme": "tapisserie", "cibles": [{"nom": "tapisserie", "poids": 57.0}]}
+{"terme": "tarte", "cibles": [{"nom": "tarter", "poids": 178.0}, {"nom": "tarte", "poids": 53.0}]}
+{"terme": "tas", "cibles": [{"nom": "tas", "poids": 56.0}]}
+{"terme": "tasse", "cibles": [{"nom": "tasser", "poids": 199.0}, {"nom": "tasse", "poids": 55.0}]}
+{"terme": "taupe", "cibles": [{"nom": "tauper", "poids": 156.0}, {"nom": "taupe", "poids": 53.0}]}
+{"terme": "taureau", "cibles": [{"nom": "taureau", "poids": 60.0}]}
+{"terme": "taxis", "cibles": [{"nom": "taxi", "poids": 80.0}, {"nom": "taxis", "poids": 52.0}]}
+{"terme": "temple", "cibles": [{"nom": "temple", "poids": 57.0}]}
+{"terme": "temps", "cibles": [{"nom": "temps", "poids": 56.0}]}
+{"terme": "température", "cibles": [{"nom": "température", "poids": 53.0}]}
+{"terme": "tempête", "cibles": [{"nom": "tempêter", "poids": 199.0}, {"nom": "tempête", "poids": 58.0}]}
+{"terme": "tente", "cibles": [{"nom": "tente", "poids": 205.0}, {"nom": "tenter", "poids": 199.0}]}
+{"terme": "tequila", "cibles": [{"nom": "tequila", "poids": 57.0}]}
+{"terme": "terrain", "cibles": [{"nom": "terrain", "poids": 57.0}]}
+{"terme": "terre cuite", "cibles": [{"nom": "terre cuite", "poids": 54.0}]}
+{"terme": "terres", "cibles": [{"nom": "terrer", "poids": 110.0}, {"nom": "terre", "poids": 78.0}]}
+{"terme": "thermes", "cibles": [{"nom": "thermes", "poids": 51.0}]}
+{"terme": "thèse", "cibles": [{"nom": "thèse", "poids": 54.0}]}
+{"terme": "thé", "cibles": [{"nom": "thé", "poids": 53.0}]}
+{"terme": "théorème", "cibles": [{"nom": "théorème", "poids": 56.0}]}
+{"terme": "tigres", "cibles": [{"nom": "tigrer", "poids": 106.0}, {"nom": "tigre", "poids": 75.0}]}
+{"terme": "timbre", "cibles": [{"nom": "timbrer", "poids": 192.0}, {"nom": "timbre", "poids": 51.0}]}
+{"terme": "timidité", "cibles": [{"nom": "timidité", "poids": 56.0}]}
+{"terme": "tire-bouchon", "cibles": [{"nom": "tire-bouchon", "poids": 51.0}]}
+{"terme": "tissage", "cibles": [{"nom": "tissage", "poids": 52.0}]}
+{"terme": "tisserand", "cibles": [{"nom": "tisserand", "poids": 56.0}]}
+{"terme": "tissu", "cibles": [{"nom": "tissu", "poids": 59.0}, {"nom": "tistre", "poids": 41.0}]}
+{"terme": "titane", "cibles": [{"nom": "titaner", "poids": 184.0}, {"nom": "titane", "poids": 60.0}]}
+{"terme": "titrage", "cibles": [{"nom": "titrage", "poids": 55.0}]}
+{"terme": "toile", "cibles": [{"nom": "toiler", "poids": 205.0}, {"nom": "toile", "poids": 60.0}]}
+{"terme": "toit", "cibles": [{"nom": "toit", "poids": 54.0}]}
+{"terme": "toits", "cibles": [{"nom": "toit", "poids": 76.0}]}
+{"terme": "tomates", "cibles": [{"nom": "tomate", "poids": 240.0}, {"nom": "tomater", "poids": 114.0}]}
+{"terme": "tonne", "cibles": [{"nom": "tonner", "poids": 204.0}, {"nom": "tonne", "poids": 54.0}]}
+{"terme": "tonte", "cibles": [{"nom": "tonte", "poids": 58.0}]}
+{"terme": "torchis", "cibles": [{"nom": "torchis", "poids": 54.0}]}
+{"terme": "torréfaction", "cibles": [{"nom": "torréfaction", "poids": 59.0}]}
+{"terme": "tortue", "cibles": [{"nom": "tortue", "poids": 401.0}, {"nom": "tortuer", "poids": 207.0}, {"nom": "tortu", "poids": 65.0}]}
+{"terme": "totem", "cibles": [{"nom": "totem", "poids": 56.0}]}
+{"terme": "touche", "cibles": [{"nom": "toucher", "poids": 198.0}, {"nom": "touche", "poids": 60.0}]}
+{"terme": "touffe", "cibles": [{"nom": "touffer", "poids": 226.0}, {"nom": "touffe", "poids": 60.0}]}
+{"terme": "tour", "cibles": [{"nom": "tour", "poids": 59.0}]}
+{"terme": "touriste", "cibles": [{"nom": "touriste", "poids": 52.0}]}
+{"terme": "tournevis", "cibles": [{"nom": "tournevis", "poids": 60.0}]}
+{"terme": "tournoi", "cibles": [{"nom": "tournoi", "poids": 56.0}]}
+{"terme": "tournée", "cibles": [{"nom": "tourner", "poids": 96.0}, {"nom": "tourné", "poids": 67.0}, {"nom": "tournée", "poids": 57.0}]}
+{"terme": "traces", "cibles": [{"nom": "tracer", "poids": 114.0}, {"nom": "trace", "poids": 72.0}]}
+{"terme": "tracteur", "cibles": [{"nom": "tracteur", "poids": 52.0}]}
+{"terme": "traduction", "cibles": [{"nom": "traduction", "poids": 54.0}]}
+{"terme": "trahison", "cibles": [{"nom": "trahison", "poids": 52.0}]}
+{"terme": "traite", "cibles": [{"nom": "traiter", "poids": 108.0}, {"nom": "traire", "poids": 78.0}, {"nom": "trait", "poids": 64.0}, {"nom": "traite", "poids": 54.0}]}
+{"terme": "traitement", "cibles": [{"nom": "traitement", "poids": 60.0}]}
+{"terme": "traiteur", "cibles": [{"nom": "traiteur", "poids": 51.0}]}
+{"terme": "traité", "cibles": [{"nom": "traiter", "poids": 103.0}, {"nom": "traité", "poids": 59.0}]}
+{"terme": "tramway", "cibles": [{"nom": "tramway", "poids": 56.0}]}
+{"terme": "tranche", "cibles": [{"nom": "trancher", "poids": 251.0}, {"nom": "tranche", "poids": 54.0}]}
+{"terme": "tranquillité", "cibles": [{"nom": "tranquillité", "poids": 55.0}]}
+{"terme": "transparence", "cibles": [{"nom": "transparence", "poids": 58.0}]}
+{"terme": "transport", "cibles": [{"nom": "transport", "poids": 51.0}]}
+{"terme": "transporteur", "cibles": [{"nom": "transporteur", "poids": 55.0}]}
+{"terme": "traumatisme", "cibles": [{"nom": "traumatisme", "poids": 52.0}]}
+{"terme": "travail", "cibles": [{"nom": "travail", "poids": 54.0}]}
+{"terme": "travaux", "cibles": [{"nom": "travail", "poids": 78.0}, {"nom": "travaux", "poids": 51.0}]}
+{"terme": "tremblements", "cibles": [{"nom": "tremblement", "poids": 72.0}]}
+{"terme": "tri", "cibles": [{"nom": "tri", "poids": 58.0}]}
+{"terme": "tronçonneuse", "cibles": [{"nom": "tronçonneuse", "poids": 55.0}]}
+{"terme": "trottoir", "cibles": [{"nom": "trottoir", "poids": 55.0}]}
+{"terme": "troupeau", "cibles": [{"nom": "troupeau", "poids": 53.0}]}
+{"terme": "troupeaux", "cibles": [{"nom": "troupeau", "poids": 75.0}]}
+{"terme": "troupes", "cibles": [{"nom": "troupe", "poids": 68.0}, {"nom": "troupes", "poids": 58.0}]}
+{"terme": "trousse", "cibles": [{"nom": "trousser", "poids": 182.0}, {"nom": "trousse", "poids": 54.0}]}
+{"terme": "trépan", "cibles": [{"nom": "trépan", "poids": 60.0}]}
+{"terme": "trésorier", "cibles": [{"nom": "trésorier", "poids": 57.0}]}
+{"terme": "tuile", "cibles": [{"nom": "tuiler", "poids": 227.0}, {"nom": "tuile", "poids": 56.0}]}
+{"terme": "tulipes", "cibles": [{"nom": "tuliper", "poids": 84.0}, {"nom": "tulipe", "poids": 78.0}]}
+{"terme": "tunnel", "cibles": [{"nom": "tunnel", "poids": 58.0}]}
+{"terme": "tuteur", "cibles": [{"nom": "tuteur", "poids": 55.0}]}
+{"terme": "tuyau", "cibles": [{"nom": "tuyau", "poids": 58.0}]}
+{"terme": "tuyaux", "cibles": [{"nom": "tuyau", "poids": 77.0}]}
+{"terme": "tweed", "cibles": [{"nom": "tweed", "poids": 57.0}]}
+{"terme": "tyran", "cibles": [{"nom": "tyran", "poids": 55.0}]}
+{"terme": "télécommande", "cibles": [{"nom": "télécommander", "poids": 197.0}, {"nom": "télécommande", "poids": 60.0}]}
+{"terme": "téléphone", "cibles": [{"nom": "téléphoner", "poids": 184.0}, {"nom": "téléphone", "poids": 54.0}]}
+{"terme": "témoin", "cibles": [{"nom": "témoin", "poids": 59.0}]}
+{"terme": "témérité", "cibles": [{"nom": "témérité", "poids": 54.0}]}
+{"terme": "ténacité", "cibles": [{"nom": "ténacité", "poids": 52.0}]}
+{"terme": "tête", "cibles": [{"nom": "tête", "poids": 59.0}, {"nom": "têter", "poids": 31.0}]}
+{"terme": "uniforme", "cibles": [{"nom": "uniformer", "poids": 164.0}, {"nom": "uniforme", "poids": 58.0}]}
+{"terme": "université", "cibles": [{"nom": "université", "poids": 60.0}]}
+{"terme": "usine", "cibles": [{"nom": "usiner", "poids": 235.0}, {"nom": "usine", "poids": 203.0}]}
+{"terme": "vacances", "cibles": [{"nom": "vacance", "poids": 68.0}, {"nom": "vacances", "poids": 54.0}]}
+{"terme": "vaccin", "cibles": [{"nom": "vaccin", "poids": 58.0}]}
+{"terme": "vaccination", "cibles": [{"nom": "vaccination", "poids": 57.0}]}
+{"terme": "vache", "cibles": [{"nom": "vache", "poids": 344.0}, {"nom": "vacher", "poids": 189.0}]}
+{"terme": "vaches", "cibles": [{"nom": "vache", "poids": 247.0}, {"nom": "vacher", "poids": 116.0}]}
+{"terme": "vague", "cibles": [{"nom": "vaguer", "poids": 232.0}, {"nom": "vague", "poids": 197.0}]}
+{"terme": "valise", "cibles": [{"nom": "valiser", "poids": 191.0}, {"nom": "valise", "poids": 59.0}]}
+{"terme": "vanille", "cibles": [{"nom": "vaniller", "poids": 159.0}, {"nom": "vanille", "poids": 54.0}]}
+{"terme": "varicelle", "cibles": [{"nom": "varicelle", "poids": 57.0}]}
+{"terme": "variétés", "cibles": [{"nom": "variété", "poids": 70.0}]}
+{"terme": "vase", "cibles": [{"nom": "vaser", "poids": 190.0}, {"nom": "vase", "poids": 58.0}]}
+{"terme": "velours", "cibles": [{"nom": "velours", "poids": 55.0}, {"nom": "velour", "poids": 32.0}]}
+{"terme": "vendangeurs", "cibles": [{"nom": "vendangeur", "poids": 69.0}]}
+{"terme": "vendeur", "cibles": [{"nom": "vendeur", "poids": 55.0}]}
+{"terme": "venin", "cibles": [{"nom": "venin", "poids": 58.0}]}
+{"terme": "vent", "cibles": [{"nom": "vent", "poids": 59.0}]}
+{"terme": "vente", "cibles": [{"nom": "vente", "poids": 215.0}, {"nom": "venter", "poids": 113.0}]}
+{"terme": "ventilation", "cibles": [{"nom": "ventilation", "poids": 54.0}]}
+{"terme": "ver", "cibles": [{"nom": "ver", "poids": 53.0}]}
+{"terme": "vernissage", "cibles": [{"nom": "vernissage", "poids": 60.0}]}
+{"terme": "verre", "cibles": [{"nom": "verre", "poids": 309.0}, {"nom": "verrer", "poids": 178.0}]}
+{"terme": "verrier", "cibles": [{"nom": "verrier", "poids": 54.0}]}
+{"terme": "veste", "cibles": [{"nom": "veste", "poids": 54.0}]}
+{"terme": "veuve", "cibles": [{"nom": "veuf", "poids": 60.0}, {"nom": "veuve", "poids": 54.0}]}
+{"terme": "viaduc", "cibles": [{"nom": "viaduc", "poids": 57.0}]}
+{"terme": "viande", "cibles": [{"nom": "viande", "poids": 300.0}, {"nom": "viander", "poids": 189.0}]}
+{"terme": "vibrations", "cibles": [{"nom": "vibration", "poids": 76.0}]}
+{"terme": "victime", "cibles": [{"nom": "victime", "poids": 263.0}, {"nom": "victimer", "poids": 233.0}]}
+{"terme": "victimes", "cibles": [{"nom": "victime", "poids": 220.0}, {"nom": "victimer", "poids": 106.0}]}
+{"terme": "victoire", "cibles": [{"nom": "victoire", "poids": 60.0}]}
+{"terme": "vidéaste", "cibles": [{"nom": "vidéaste", "poids": 60.0}]}
+{"terme": "vidéo", "cibles": [{"nom": "vidéo", "poids": 60.0}]}
+{"terme": "vieillard", "cibles": [{"nom": "vieillard", "poids": 59.0}]}
+{"terme": "vieille dame", "cibles": [{"nom": "vieille dame", "poids": 28.0}]}
+{"terme": "vierge", "cibles": [{"nom": "vierge", "poids": 58.0}]}
+{"terme": "vigne", "cibles": [{"nom": "vigne", "poids": 52.0}]}
+{"terme": "vigneron", "cibles": [{"nom": "vigneron", "poids": 58.0}]}
+{"terme": "vignette", "cibles": [{"nom": "vignetter", "poids": 111.0}, {"nom": "vigneter", "poids": 108.0}, {"nom": "vignette", "poids": 51.0}]}
+{"terme": "vignobles", "cibles": [{"nom": "vignoble", "poids": 96.0}]}
+{"terme": "village", "cibles": [{"nom": "village", "poids": 57.0}]}
+{"terme": "ville", "cibles": [{"nom": "ville", "poids": 53.0}]}
+{"terme": "vin", "cibles": [{"nom": "vin", "poids": 60.0}]}
+{"terme": "vinyle", "cibles": [{"nom": "vinyle", "poids": 55.0}]}
+{"terme": "violon", "cibles": [{"nom": "violon", "poids": 54.0}]}
+{"terme": "violoniste", "cibles": [{"nom": "violoniste", "poids": 59.0}]}
+{"terme": "vis", "cibles": [{"nom": "voir", "poids": 170.0}, {"nom": "vivre", "poids": 101.0}, {"nom": "vis", "poids": 86.0}]}
+{"terme": "visage", "cibles": [{"nom": "visage", "poids": 59.0}]}
+{"terme": "vissage", "cibles": [{"nom": "vissage", "poids": 54.0}]}
+{"terme": "vitrail", "cibles": [{"nom": "vitrail", "poids": 54.0}]}
+{"terme": "vitre", "cibles": [{"nom": "vitrer", "poids": 187.0}, {"nom": "vitre", "poids": 60.0}]}
+{"terme": "vitres", "cibles": [{"nom": "vitrer", "poids": 112.0}, {"nom": "vitre", "poids": 69.0}]}
+{"terme": "vivacité", "cibles": [{"nom": "vivacité", "poids": 60.0}]}
+{"terme": "vocabulaire", "cibles": [{"nom": "vocabulaire", "poids": 59.0}]}
+{"terme": "vodka", "cibles": [{"nom": "vodka", "poids": 60.0}]}
+{"terme": "voile", "cibles": [{"nom": "voiler", "poids": 194.0}, {"nom": "voile", "poids": 54.0}]}
+{"terme": "voilier", "cibles": [{"nom": "voilier", "poids": 59.0}]}
+{"terme": "voisin", "cibles": [{"nom": "voisin", "poids": 56.0}]}
+{"terme": "voisine", "cibles": [{"nom": "voisiner", "poids": 195.0}, {"nom": "voisin", "poids": 65.0}, {"nom": "voisine", "poids": 30.0}]}
+{"terme": "voiture", "cibles": [{"nom": "voiture", "poids": 326.0}, {"nom": "voiturer", "poids": 218.0}]}
+{"terme": "vol", "cibles": [{"nom": "vol", "poids": 52.0}]}
+{"terme": "volaille", "cibles": [{"nom": "volaille", "poids": 57.0}]}
+{"terme": "volant", "cibles": [{"nom": "voler", "poids": 69.0}, {"nom": "volant", "poids": 60.0}]}
+{"terme": "volcan", "cibles": [{"nom": "volcan", "poids": 60.0}]}
+{"terme": "volet", "cibles": [{"nom": "volet", "poids": 55.0}]}
+{"terme": "voleur", "cibles": [{"nom": "voleur", "poids": 57.0}]}
+{"terme": "volée", "cibles": [{"nom": "voler", "poids": 95.0}, {"nom": "volé", "poids": 67.0}, {"nom": "volée", "poids": 60.0}]}
+{"terme": "voracité", "cibles": [{"nom": "voracité", "poids": 60.0}]}
+{"terme": "vote", "cibles": [{"nom": "voter", "poids": 373.0}, {"nom": "vote", "poids": 53.0}]}
+{"terme": "voyage", "cibles": [{"nom": "voyager", "poids": 194.0}, {"nom": "voyage", "poids": 58.0}]}
+{"terme": "voyageur", "cibles": [{"nom": "voyageur", "poids": 60.0}]}
+{"terme": "vélo", "cibles": [{"nom": "vélo", "poids": 51.0}]}
+{"terme": "vétusté", "cibles": [{"nom": "vétusté", "poids": 58.0}]}
+{"terme": "vêtements", "cibles": [{"nom": "vêtement", "poids": 78.0}]}
+{"terme": "wagon", "cibles": [{"nom": "wagon", "poids": 59.0}]}
+{"terme": "webmaster", "cibles": [{"nom": "webmaster", "poids": 31.0}]}
+{"terme": "whisky", "cibles": [{"nom": "whisky", "poids": 59.0}]}
+{"terme": "yacht", "cibles": [{"nom": "yacht", "poids": 52.0}]}
+{"terme": "yaourt", "cibles": [{"nom": "yaourt", "poids": 66.0}, {"nom": "yogourt", "poids": 16.0}, {"nom": "yoghourt", "poids": 15.0}]}
+{"terme": "yoga", "cibles": [{"nom": "yoga", "poids": 53.0}]}
+{"terme": "zinc", "cibles": [{"nom": "zinc", "poids": 51.0}]}
+{"terme": "zoo", "cibles": [{"nom": "zoo", "poids": 56.0}]}
+{"terme": "Écosse", "cibles": [{"nom": "Écosse", "poids": 55.0}]}
+{"terme": "Éducation", "cibles": []}
+{"terme": "Égypte", "cibles": [{"nom": "Égypte", "poids": 53.0}]}
+{"terme": "Éthiopie", "cibles": [{"nom": "Éthiopie", "poids": 56.0}]}
+{"terme": "Étretat", "cibles": []}
+{"terme": "Évian", "cibles": [{"nom": "Évian", "poids": 60.0}]}
+{"terme": "âge", "cibles": [{"nom": "âge", "poids": 52.0}]}
+{"terme": "éblouissement", "cibles": [{"nom": "éblouissement", "poids": 52.0}]}
+{"terme": "ébéniste", "cibles": [{"nom": "ébéniste", "poids": 52.0}]}
+{"terme": "écaillage", "cibles": [{"nom": "écaillage", "poids": 56.0}]}
+{"terme": "échafaudage", "cibles": [{"nom": "échafaudage", "poids": 55.0}]}
+{"terme": "écharpe", "cibles": [{"nom": "écharper", "poids": 198.0}, {"nom": "écharpe", "poids": 56.0}]}
+{"terme": "échecs", "cibles": [{"nom": "échec", "poids": 78.0}, {"nom": "échecs", "poids": 51.0}]}
+{"terme": "échelle", "cibles": [{"nom": "écheler", "poids": 186.0}, {"nom": "échelle", "poids": 58.0}, {"nom": "écheller", "poids": 31.0}]}
+{"terme": "échographie", "cibles": [{"nom": "échographier", "poids": 186.0}, {"nom": "échographie", "poids": 51.0}]}
+{"terme": "échoppe", "cibles": [{"nom": "échopper", "poids": 186.0}, {"nom": "échoppe", "poids": 57.0}]}
+{"terme": "éclairage", "cibles": [{"nom": "éclairage", "poids": 52.0}]}
+{"terme": "éclipse", "cibles": [{"nom": "éclipser", "poids": 187.0}, {"nom": "éclipse", "poids": 51.0}]}
+{"terme": "école", "cibles": [{"nom": "écoler", "poids": 222.0}, {"nom": "école", "poids": 52.0}]}
+{"terme": "écolier", "cibles": [{"nom": "écolier", "poids": 56.0}]}
+{"terme": "écorce", "cibles": [{"nom": "écorcer", "poids": 193.0}, {"nom": "écorce", "poids": 60.0}]}
+{"terme": "écouteurs", "cibles": [{"nom": "écouteur", "poids": 75.0}]}
+{"terme": "écran", "cibles": [{"nom": "écran", "poids": 51.0}]}
+{"terme": "écriture", "cibles": [{"nom": "écriturer", "poids": 173.0}, {"nom": "écriture", "poids": 118.0}]}
+{"terme": "écrivain", "cibles": [{"nom": "écrivain", "poids": 60.0}]}
+{"terme": "écuyer", "cibles": [{"nom": "écuyer", "poids": 52.0}]}
+{"terme": "église", "cibles": [{"nom": "église", "poids": 55.0}]}
+{"terme": "égouttage", "cibles": [{"nom": "égouttage", "poids": 53.0}]}
+{"terme": "élagage", "cibles": [{"nom": "élagage", "poids": 58.0}]}
+{"terme": "éleveur", "cibles": [{"nom": "éleveur", "poids": 54.0}]}
+{"terme": "élève", "cibles": [{"nom": "élève", "poids": 236.0}, {"nom": "élever", "poids": 204.0}]}
+{"terme": "élèves", "cibles": [{"nom": "élever", "poids": 107.0}, {"nom": "élève", "poids": 77.0}]}
+{"terme": "élégance", "cibles": [{"nom": "élégance", "poids": 52.0}]}
+{"terme": "éléphant", "cibles": [{"nom": "éléphant", "poids": 51.0}]}
+{"terme": "émeraudes", "cibles": [{"nom": "émerauder", "poids": 98.0}, {"nom": "émeraude", "poids": 79.0}]}
+{"terme": "émeutes", "cibles": [{"nom": "émeute", "poids": 399.0}, {"nom": "émeuter", "poids": 81.0}]}
+{"terme": "émission", "cibles": [{"nom": "émission", "poids": 59.0}]}
+{"terme": "épaule", "cibles": [{"nom": "épaule", "poids": 222.0}, {"nom": "épauler", "poids": 185.0}]}
+{"terme": "épave", "cibles": [{"nom": "épave", "poids": 56.0}]}
+{"terme": "épi", "cibles": [{"nom": "épi", "poids": 57.0}]}
+{"terme": "épices", "cibles": [{"nom": "épicer", "poids": 113.0}, {"nom": "épice", "poids": 77.0}, {"nom": "épices", "poids": 53.0}]}
+{"terme": "épine", "cibles": [{"nom": "épiner", "poids": 201.0}, {"nom": "épine", "poids": 54.0}]}
+{"terme": "époux", "cibles": [{"nom": "époux", "poids": 56.0}]}
+{"terme": "éprouvette", "cibles": [{"nom": "éprouvette", "poids": 54.0}]}
+{"terme": "épuisement", "cibles": [{"nom": "épuisement", "poids": 55.0}]}
+{"terme": "équipage", "cibles": [{"nom": "équipage", "poids": 55.0}]}
+{"terme": "équipe", "cibles": [{"nom": "équiper", "poids": 195.0}, {"nom": "équipe", "poids": 60.0}]}
+{"terme": "éruption", "cibles": [{"nom": "éruption", "poids": 58.0}]}
+{"terme": "étain", "cibles": [{"nom": "étain", "poids": 51.0}]}
+{"terme": "étal", "cibles": [{"nom": "étal", "poids": 55.0}]}
+{"terme": "étendoir", "cibles": [{"nom": "étendoir", "poids": 57.0}]}
+{"terme": "éthique", "cibles": [{"nom": "éthique", "poids": 55.0}]}
+{"terme": "étiquetage", "cibles": [{"nom": "étiquetage", "poids": 60.0}]}
+{"terme": "étroitesse", "cibles": [{"nom": "étroitesse", "poids": 65.0}]}
+{"terme": "études", "cibles": [{"nom": "étude", "poids": 75.0}, {"nom": "études", "poids": 57.0}]}
+{"terme": "étudiant", "cibles": [{"nom": "étudier", "poids": 73.0}, {"nom": "étudiant", "poids": 58.0}]}
+{"terme": "étudiants", "cibles": [{"nom": "étudiant", "poids": 88.0}]}
+{"terme": "été", "cibles": [{"nom": "été", "poids": 105.0}, {"nom": "être", "poids": 105.0}]}
+{"terme": "évacuation", "cibles": [{"nom": "évacuation", "poids": 51.0}]}
+{"terme": "évasion", "cibles": [{"nom": "évasion", "poids": 55.0}]}
+{"terme": "évier", "cibles": [{"nom": "évier", "poids": 52.0}]}
+{"terme": "œuf", "cibles": [{"nom": "œuf", "poids": 25.0}]}
+{"terme": "œufs", "cibles": [{"nom": "œuf", "poids": 31.0}]}

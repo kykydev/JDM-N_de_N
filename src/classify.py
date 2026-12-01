@@ -20,6 +20,7 @@ Le code de la phase union · arbre · descente (références exhaustives, diagno
 branche, rapport) a été retiré ; il reste dans le commit 8bd078a.
 """
 
+import random
 import statistics
 import time
 from collections import defaultdict
@@ -229,6 +230,27 @@ def evaluer(predictions, types):
         "exactitude": corrects / len(predictions) if predictions else 0.0,
         "corrects": corrects, "total": len(predictions),
     }
+
+
+def ic_bootstrap(predictions, types, tirages, niveau, graine):
+    """Intervalle de confiance du F1 macro par bootstrap stratifié. Retourne (bas, haut).
+
+    Chaque tirage rééchantillonne, avec remise, autant d'exemples de chaque type
+    attendu qu'il y en a : le test reste équilibré, comme le jeu d'origine. Les bornes
+    sont les centiles (1 − niveau) / 2 et (1 + niveau) / 2 des F1 tirés."""
+    par_type = defaultdict(list)
+    for prediction in predictions:
+        par_type[prediction["attendu"]].append(prediction)
+    groupes = [par_type[t] for t in sorted(par_type)]
+    hasard = random.Random(graine)
+    f1s = []
+    for _ in range(tirages):
+        echantillon = [hasard.choice(groupe) for groupe in groupes for _ in groupe]
+        f1s.append(evaluer(echantillon, types)["f1"])
+    f1s.sort()
+    bas = f1s[int((1 - niveau) / 2 * (tirages - 1))]
+    haut = f1s[int((1 + niveau) / 2 * (tirages - 1))]
+    return bas, haut
 
 
 def matrice_confusion(predictions, types):

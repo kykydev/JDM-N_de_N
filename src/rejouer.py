@@ -6,24 +6,12 @@ invalide tout ce qui suit. Relancer les étapes une par une marche, mais dans le
 on évalue des signatures neuves avec un modèle périmé, sans que rien ne le signale. Ce
 script impose l'ordre.
 
-    signatures.py  ->  grasp.py  ->  grille.py  ->  variantes_signatures.py
-                   ->  ponderation_traits.py  ->  evaluation_finale.py
-                   ->  evaluation_signatures.py
-
-Les DEUX évaluations finales sont dans la chaîne, parce qu'il y a deux jeux de signatures
-à évaluer : `evaluation_finale.py` lit les signatures binaires de `data/signatures/`,
-`evaluation_signatures.py` reconstruit les signatures pondérées retenues. Toutes deux
-LISENT le test.
+    tests  ->  signatures.py  ->  grasp.py  ->  grille.py  ->  experiences.py
+           ->  evaluation_finale.py
 
 La collecte n'est PAS rejouée : elle stocke les traits bruts, sans coupure ni filtre, et
-ne dépend d'aucun des paramètres réglables. Aucun appel réseau, donc.
-
-DURÉE. Les trois premières étapes tiennent en moins d'une minute. Les deux études en
-validation croisée, en revanche, mettent en cache leurs mesures sous une clé qui contient
-les paramètres de représentation : changer H_TOP ou TRT_POLITIQUE invalide ce cache et les
-oblige à tout recalculer, soit une dizaine de minutes en séquentiel. C'est le prix de la
-cohérence, et c'est voulu : un rapport de validation croisée périmé est plus nuisible
-qu'une attente.
+ne dépend d'aucun des paramètres réglables. Aucun appel réseau, donc, et moins d'une
+minute en tout.
 
 AVERTISSEMENT DE MÉTHODE. La méthode retenue n'a aucun seuil, mais config.py garde des
 paramètres de représentation (H_TOP, TRT_POLITIQUE…). `evaluation_finale.py` LIT le
@@ -44,21 +32,18 @@ import time
 import config
 
 
-# Les étapes, dans l'ordre où elles doivent tourner. Le dernier champ dit si l'étape LIT
-# le test : `--sans-test` ne garde que celles qui ne le lisent pas, et il y en a deux qui
-# le lisent, une par jeu de signatures.
+# Les étapes, dans l'ordre où elles doivent tourner : (script, arguments sans test,
+# arguments avec test, rôle). Une étape dont les arguments sans test valent None est
+# sautée par --sans-test. Le script « -m unittest » lance les tests unitaires.
 ETAPES = [
-    ("signatures.py", "reconstruit les 1867 signatures binaires depuis la collecte", False),
-    ("grasp.py", "reconstruit les quinze arbres de la configuration par défaut", False),
-    ("grille.py", "compare toutes les configurations en validation croisée, sans test", False),
-    ("variantes_signatures.py",
-     "compare les variantes de signatures en validation croisée, sans test", False),
-    ("ponderation_traits.py",
-     "pondération trait par trait, dix graines, Wilcoxon, sans test", False),
-    ("evaluation_finale.py",
-     "réapprend sur les 750 exemples et LIT le test — signatures binaires", True),
-    ("evaluation_signatures.py",
-     "même chose avec les signatures pondérées retenues, LIT le test", True),
+    ("-m unittest", ["discover", "-s", "../tests"], ["discover", "-s", "../tests"],
+     "tests unitaires"),
+    ("signatures.py", [], [], "reconstruit les 1867 signatures depuis la collecte"),
+    ("grasp.py", [], [], "reconstruit les quinze arbres de la configuration par défaut"),
+    ("grille.py", [], [], "compare toutes les configurations en validation croisée, sans test"),
+    ("experiences.py", ["--sans-test"], [],
+     "expériences 1 à 3 en validation croisée ; avec le test, IC bootstrap"),
+    ("evaluation_finale.py", None, [], "réapprend sur les 750 exemples et LIT le test"),
 ]
 
 
@@ -69,26 +54,25 @@ def parametres_courants():
         ("TRT_POLITIQUE", config.TRT_POLITIQUE),
         ("TRT_CENTILE", config.TRT_CENTILE),
         ("SST_EXCLURE_MORPHO", config.SST_EXCLURE_MORPHO),
+        ("BLOCS_RETENUS", config.BLOCS_RETENUS),
+        ("LEMMATISATION", config.LEMMATISATION),
         ("REPRESENTATION", config.REPRESENTATION),
         ("STRUCTURE", config.STRUCTURE),
         ("CLASSIFICATION", config.CLASSIFICATION),
     ]
 
 
-def lancer(script):
+def lancer(script, arguments):
     """Exécute une étape et laisse sa sortie s'afficher. Retourne (succès, durée)."""
-    chemin = config.RACINE / "src" / script
+    cible = script.split() if script.startswith("-m ") else [str(config.RACINE / "src" / script)]
     depart = time.monotonic()
-    resultat = subprocess.run([sys.executable, "-X", "utf8", str(chemin)],
+    resultat = subprocess.run([sys.executable, "-X", "utf8", *cible, *arguments],
                               cwd=str(config.RACINE / "src"))
     return resultat.returncode == 0, time.monotonic() - depart
 
 
 def lire_score():
-    """Relit le F1 de test des signatures BINAIRES. Retourne un flottant ou None.
-
-    Celui des signatures pondérées retenues est dans FICHIER_PREDICTIONS_SIGNATURES ; le
-    bilan n'en suit qu'un, pour rester lisible."""
+    """Relit le F1 de test de la descente. Retourne un flottant ou None."""
     chemin_test = config.FICHIER_PREDICTIONS_FINALES
     if not chemin_test.exists():
         return None
@@ -115,8 +99,8 @@ def afficher_bilan(avant, apres, durees):
     print("=" * 66)
     total = sum(durees.values())
     for script, duree in durees.items():
-        print(f"    {script:<18s} {duree:5.1f} s")
-    print(f"    {'total':<18s} {total:5.1f} s")
+        print(f"    {script:<22s} {duree:5.1f} s")
+    print(f"    {'total':<22s} {total:5.1f} s")
     print()
     if apres is not None:
         if avant is None or abs(avant - apres) < 1e-9:
@@ -143,12 +127,14 @@ def main():
     afficher_parametres()
     avant = lire_score()
 
-    etapes = [e for e in ETAPES if not e[2]] if options.sans_test else ETAPES
+    etapes = [(script, sans if options.sans_test else avec, role)
+              for script, sans, avec, role in ETAPES
+              if not (options.sans_test and sans is None)]
     durees = {}
-    for numero, (script, role, _lit_le_test) in enumerate(etapes, 1):
-        print(f"\n[{numero}/{len(etapes)}] {script} — {role}")
+    for numero, (script, arguments, role) in enumerate(etapes, 1):
+        print(f"\n[{numero}/{len(etapes)}] {script} {' '.join(arguments)} — {role}")
         print("-" * 66)
-        succes, duree = lancer(script)
+        succes, duree = lancer(script, arguments)
         durees[script] = duree
         if not succes:
             print(f"\n{script} a échoué. Chaîne interrompue : les sorties suivantes "
@@ -157,8 +143,7 @@ def main():
 
     afficher_bilan(avant, lire_score(), durees)
     if options.sans_test:
-        sautees = ", ".join(script for script, _, lit in ETAPES if lit)
-        print(f"    Non lancées : {sautees}. Le F1 affiché est l'ancien.")
+        print("    evaluation_finale.py n'a pas été lancé : le F1 affiché est l'ancien.")
     return 0
 
 

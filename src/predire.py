@@ -7,8 +7,9 @@ signatures et les arbres de variantes_signatures.py, la descente de classify.py.
 
 Configuration : somme · arbre · descente (config.py), avec les signatures retenues en
 validation croisée, config.SIGNATURES_RETENUES : 20 hyperonymes, poids issus de la
-collecte, terme lui-même absent. Ce sont exactement celles de l'évaluation finale
-(reports/rapport_final_signatures.md). Signatures et arbres sont reconstruits en
+collecte, terme lui-même absent, restreintes aux blocs de config.BLOCS_RETENUS
+(H+TRT+SST+DEF : le déterminant et la définitude de B s'ajoutent à sa signature). Ce sont
+exactement celles de la configuration finale de experiences.py. Signatures et arbres sont reconstruits en
 mémoire à chaque lancement, en une ou deux secondes, depuis la collecte et les 750
 exemples d'entraînement : rien n'est stocké, donc rien ne peut être périmé.
 
@@ -32,6 +33,7 @@ import json
 import sys
 import textwrap
 
+import blocs as bl
 import classify
 import config
 import corpus_check
@@ -340,9 +342,9 @@ def afficher_prediction(resultat, options):
           f"{resultat['provenance_a']})")
     print(f"B = {resultat['B']}   ({len(resultat['sB'])} symboles, "
           f"{resultat['provenance_b']})")
-    print(f"    déterminant : {resultat['det']}+{resultat['definitude']} "
-          "— relevé mais NON utilisé : les arbres sont construits sans le trait "
-          "de définitude (voir l'Expérience 2)")
+    usage = ("utilisé, bloc DEF du côté B" if bl.avec_def(config.BLOCS_RETENUS)
+             else "relevé mais NON utilisé : DEF n'est pas dans config.BLOCS_RETENUS")
+    print(f"    déterminant : {resultat['det']}+{resultat['definitude']} — {usage}")
     if resultat["message"]:
         print(f"    {resultat['message']}")
     print()
@@ -405,8 +407,11 @@ def traiter(syntagme, contexte, interactif):
         print(f"  {message}")
         return None
 
-    signature_a, provenance_a = signature_du_terme(candidat["A"], contexte)
-    signature_b, provenance_b = signature_du_terme(candidat["B"], contexte)
+    terme_a, provenance_a = signature_du_terme(candidat["A"], contexte)
+    terme_b, provenance_b = signature_du_terme(candidat["B"], contexte)
+    signature_a, signature_b = bl.cotes_de_signatures(
+        terme_a, terme_b, candidat["det"], candidat["definitude"], config.BLOCS_RETENUS,
+        "somme")
     classement, gagnante = classer(signature_a, signature_b, contexte["noeuds"],
                                    contexte["racines"])
     arret = classement[0]["noeud"]
@@ -520,7 +525,7 @@ def preparer_contexte(options):
         "ids_relations": None, "id_vers_relation": None, "noms_types_noeuds": None,
     }
     print(f"{config.REPRESENTATION} · {config.STRUCTURE} · {config.CLASSIFICATION}, "
-          f"signatures : {vs.libelle(cle)}. {len(racines)} arbres, {len(noeuds)} nœuds, "
+          f"signatures : {vs.libelle(cle)}, blocs {config.BLOCS_RETENUS}. {len(racines)} arbres, {len(noeuds)} nœuds, "
           f"{len(signatures)} signatures connues, {len(cache)} en cache."
           + (" Mode hors ligne." if options.sans_api else ""))
     return contexte

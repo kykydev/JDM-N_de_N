@@ -36,6 +36,7 @@ import statistics
 import time
 from collections import Counter
 
+import blocs as bl
 import classify
 import config
 import grasp
@@ -325,10 +326,14 @@ def signature_d_un_terme(terme, enregistrement, cle):
 
 
 def arbres_retenus(signatures):
-    """Apprend les quinze arbres sur les 750 exemples d'entraînement avec ces signatures.
+    """Apprend les quinze arbres sur les 750 exemples d'entraînement avec ces signatures,
+    restreintes aux blocs de config.BLOCS_RETENUS (DEF ajouté côté B s'il en fait partie).
     Retourne (nœuds, racines)."""
-    noeuds, racines, _ = grasp.construire_foret(
-        feuilles_ponderees(DONNEES["lignes_train"], signatures), "somme")
+    depart = {relation: [dict(zip(("sL", "sR"), bl.cotes(ligne, signatures,
+                                                         config.BLOCS_RETENUS, "somme")),
+                              syntagme=ligne["syntagme"]) for ligne in lignes]
+              for relation, lignes in sorted(DONNEES["lignes_train"].items())}
+    noeuds, racines, _ = grasp.construire_foret(depart, "somme")
     return noeuds, racines
 
 
