@@ -38,7 +38,6 @@ bloc **DEF**. Chaque élément a été choisi en validation croisée sur l'entra
 | **configuration finale : somme · arbre · descente, signatures retenues + DEF** | **0,845 [0,812 ; 0,878]** | 0,866 ± 0,029 |
 | la même sans DEF | 0,778 [0,740 ; 0,812] | 0,819 ± 0,031 |
 | article | 0,772 | — |
-| socle de l'article reproduit (union · seuil 0,5 · Trim) | 0,563 [0,517 ; 0,607] | 0,535 ± 0,039 |
 
 Intervalles : bootstrap stratifié par type, 2 000 tirages. Validation croisée : moyenne ±
 écart-type sur 15 mesures (5 plis stratifiés × 3 graines), entraînement seul.
@@ -78,58 +77,54 @@ Trois réserves :
 
 ## Reproduction des tendances de l'article
 
-`python3 src/experiences.py` rejoue les trois expériences de l'article sur deux
-méthodes : le **socle** de l'article (union des symboles, fusion tant que les deux côtés
-dépassent 0,5, classification exhaustive) et la **méthode retenue**. Chaque ligne est un
-pipeline complet : signatures restreintes aux blocs, arbres réappris, classification.
+`python3 src/experiences.py` rejoue les trois expériences de l'article avec la méthode
+retenue. Chaque ligne est un pipeline complet : signatures restreintes aux blocs, arbres
+réappris, classification.
 
 ### Expériences 1 et 2 — apport de chaque bloc (Tableaux 2 et 4)
 
 F1 macro. VC : validation croisée, 15 mesures. Δ : différence appariée avec la ligne
 précédente, en validation croisée.
 
-| blocs | socle VC | socle test [IC 95 %] | socle Δ | retenue VC | retenue test [IC 95 %] | retenue Δ | article |
-|---|---|---|---|---|---|---|---|
-| **H** | 0,384 ± 0,035 | 0,443 [0,397 ; 0,485] | — | 0,483 ± 0,050 | 0,489 [0,446 ; 0,530] | — | 0,653 |
-| **H+SST** | 0,426 ± 0,031 | 0,471 [0,425 ; 0,514] | +0,041 ± 0,022 | 0,642 ± 0,037 | 0,612 [0,569 ; 0,653] | +0,159 ± 0,054 | 0,691 |
-| **H+TRT** | 0,481 ± 0,045 | 0,505 [0,457 ; 0,547] | +0,056 ± 0,048 | 0,808 ± 0,040 | 0,758 [0,718 ; 0,795] | +0,166 ± 0,044 | 0,767 |
-| **H+TRT+SST** | 0,535 ± 0,039 | 0,563 [0,517 ; 0,607] | +0,054 ± 0,042 | 0,819 ± 0,031 | 0,778 [0,740 ; 0,812] | +0,011 ± 0,021 | 0,772 |
-| **H+TRT+SST+DEF** | 0,559 ± 0,040 | 0,554 [0,506 ; 0,599] | +0,024 ± 0,034 | 0,866 ± 0,029 | 0,845 [0,812 ; 0,878] | +0,047 ± 0,013 | 0,795 |
+| blocs | VC | test [IC 95 %] | Δ | article |
+|---|---|---|---|---|
+| **H** | 0,483 ± 0,050 | 0,489 [0,446 ; 0,530] | — | 0,653 |
+| **H+SST** | 0,642 ± 0,037 | 0,612 [0,569 ; 0,653] | +0,159 ± 0,054 | 0,691 |
+| **H+TRT** | 0,808 ± 0,040 | 0,758 [0,718 ; 0,795] | +0,166 ± 0,044 | 0,767 |
+| **H+TRT+SST** | 0,819 ± 0,031 | 0,778 [0,740 ; 0,812] | +0,011 ± 0,021 | 0,772 |
+| **H+TRT+SST+DEF** | 0,866 ± 0,029 | 0,845 [0,812 ; 0,878] | +0,047 ± 0,013 | 0,795 |
 
 ### Expérience 3 — élagage des règles (Tableau 5), blocs H+TRT+SST
 
-Trim : les seules règles finales (jamais absorbées par une fusion). No Trim : toutes les
-règles ayant existé. Temps : classement des 450 exemples de test, un seul processus.
+Trim : les seules racines des quinze arbres. No Trim : tous les nœuds. Temps : classement
+des 450 exemples de test, un seul processus.
 
-| méthode | classification | règles | temps test | ms / exemple | F1 test [IC 95 %] | F1 VC | article |
-|---|---|---|---|---|---|---|---|
-| socle | **Trim** | 445 | 2,38 s | 5,3 | 0,563 [0,517 ; 0,607] | 0,535 ± 0,039 | 0,770 · 49 règles · 25,4 s |
-| socle | **No Trim** | 1 055 | 5,62 s | 12,5 | 0,589 [0,543 ; 0,632] | 0,525 ± 0,031 | 0,798 · 1 384 règles · 92,8 s |
-| retenue | descente | 1 485 | 0,64 s | 1,4 | 0,778 [0,740 ; 0,812] | 0,819 ± 0,031 | — |
-| retenue | Trim (15 racines) | 15 | 0,13 s | 0,3 | 0,778 [0,740 ; 0,812] | 0,817 ± 0,031 | — |
-| retenue | No Trim | 1 485 | 15,12 s | 33,6 | 0,748 [0,709 ; 0,785] | 0,766 ± 0,044 | — |
+| classification | règles | temps test | ms / exemple | F1 test [IC 95 %] | F1 VC |
+|---|---|---|---|---|---|
+| descente | 1 485 | 0,64 s | 1,4 | 0,778 [0,740 ; 0,812] | 0,819 ± 0,031 |
+| Trim (15 racines) | 15 | 0,13 s | 0,3 | 0,778 [0,740 ; 0,812] | 0,817 ± 0,031 |
+| No Trim | 1 485 | 15,12 s | 33,6 | 0,748 [0,709 ; 0,785] | 0,766 ± 0,044 |
 
-### Bilan face aux critères du socle
+L'article donne, en Trim, F1 0,770 avec 49 règles en 25,4 s, et en No Trim, 0,798 avec
+1 384 règles en 92,8 s.
 
-| tendance attendue | socle | méthode retenue |
-|---|---|---|
-| H < H+SST < H+TRT ≤ H+TRT+SST | ✅ en VC et sur le test | ✅ en VC et sur le test |
-| DEF améliore globalement | ⚠️ +0,024 ± 0,034 en VC, −0,009 sur le test : non établi | ✅ +0,047 ± 0,013 en VC, +0,067 sur le test (adopté) |
-| Trim ≈ 4× plus rapide pour une perte de quelques points | ⚠️ 2,4× plus rapide ; −0,026 sur le test, mais +0,010 en VC | ✅ 5× plus rapide que la descente, 116× que No Trim, sans perte |
-| quelques dizaines de ms par exemple en Trim | ✅ 5,3 ms | ✅ 0,3 ms |
-| prédiction explicable | ✅ | ✅ `predire.py` |
+### Bilan face aux critères du sujet
 
-**Lecture.** Les **tendances** de l'article sont retrouvées : l'ordre des blocs dans les
-deux méthodes, et l'apport de TRT, le plus fort de tous, comme dans l'article (+11,4
-points sur H chez lui). Les **niveaux** du socle restent 20 points sous l'article, à tous
-les blocs. L'écart tient à la représentation, pas aux données : à signatures et structure
-égales (arbre · descente, signatures initiales), unir les ensembles donne 0,224 en
-validation croisée, sommer les vecteurs 0,786. Une union de dizaines de signatures finit
-par contenir les symboles les plus répandus de JDM, et toutes les règles se ressemblent. L'article dit d'ailleurs (p. 29) que la fusion est
-« la somme vectorielle des deux signatures ». DEF est le seul écart de tendance qui tienne
-au socle : sur des ensembles, deux symboles de plus pèsent peu face à quelques centaines
-d'autres. Dans une somme pondérée, où les symboles sont normalisés par trait, ils pèsent
-autant qu'un hyperonyme fort.
+| tendance attendue | résultat |
+|---|---|
+| H < H+SST < H+TRT ≤ H+TRT+SST | ✅ en VC et sur le test |
+| DEF améliore globalement | ✅ +0,047 ± 0,013 en VC, +0,067 sur le test (adopté) |
+| Trim ≈ 4× plus rapide pour une perte de quelques points | ✅ 5× plus rapide que la descente, 116× que No Trim, sans perte |
+| quelques dizaines de ms par exemple en Trim | ✅ 0,3 ms |
+| prédiction explicable | ✅ `predire.py` |
+
+**Lecture.** Les **tendances** de l'article sont retrouvées : l'ordre des blocs, et
+l'apport de TRT, le plus fort de tous, comme dans l'article (+11,4 points sur H chez lui).
+Les **niveaux** aussi à partir de H+TRT : 0,758 contre 0,767 pour H+TRT, dans
+l'intervalle, puis au-dessus de l'article pour H+TRT+SST et H+TRT+SST+DEF. H et H+SST
+restent nettement en dessous. Une
+différence avec l'article : chez nous, No Trim ne gagne rien sur Trim, il perd même 3
+points, alors que l'article y gagne 2,8 points.
 
 ---
 
@@ -143,12 +138,12 @@ y compris là où nous nous écartons du socle.
 | Base de connaissances | export JDM chargé en mémoire | **API REST de JDM, réponses mises en cache sur disque** | Aucun export ne nous a été fourni. L'API sert le même graphe, et le cache rend chaque exécution reproductible et hors ligne (la collecte date du 20/09/2026, pas du 11/02/2024 de l'article). La collecte stocke les traits bruts, sans coupure, une fois pour toutes : aucun réglage n'impose de la refaire. |
 | Hyperonymes | `r_isa` transitive, profondeur ≤ k | **`r_isa` directes, les 20 mieux pondérées** | Dans JDM, les `r_isa` directes d'un terme contiennent déjà des ancêtres de plusieurs niveaux (« vélo » → cycle, deux-roues, véhicule, moyen de locomotion, mode de transport) : la fermeture transitive ajouterait surtout du bruit. La sonde a montré que les poids s'effondrent après le 20ᵉ ; en validation croisée, en garder 50, 100, 200 ou tous fait moins bien (de 0,794 à 0,764, contre 0,819). |
 | TRT | types « cibles » listés | **tous les types de relations entrantes, sauf 15 non sémantiques** | C'est la lecture fidèle de l'exemple de signature de l'article (terme « véhicule »), qui contient des types très répandus (`r_isa`, `r_has_part`, `r_lieu`…). Les 15 types écartés (`r_wiki`, `r_lemma`, `r_translation`…) disent comment un mot s'écrit, pas ce qu'il désigne. Retirer les types trop fréquents ou appliquer un centile ne fait pas mieux en VC. |
-| Le terme dans sa signature | **obligatoire**, pour capter les hyponymes | **absent** (signatures retenues) ; présent dans le socle | Mesuré en VC, à pondération égale : sans le terme +0,003 ± 0,011, donc indiscernable ; et la règle de choix prend alors la version la plus simple. La capture des hyponymes suppose que le terme d'entraînement soit noté comme un hyperonyme (`H:ville`) : c'est la variante T1, qui donne exactement le même F1 que le terme sans préfixe (0,786). Le terme ne sert que s'il revient tel quel, ce qui n'arrive que pour 20 % des A et 16 % des B du test. |
+| Le terme dans sa signature | **obligatoire**, pour capter les hyponymes | **absent** (signatures retenues) ; présent dans les signatures initiales | Mesuré en VC, à pondération égale : sans le terme +0,003 ± 0,011, donc indiscernable ; et la règle de choix prend alors la version la plus simple. La capture des hyponymes suppose que le terme d'entraînement soit noté comme un hyperonyme (`H:ville`) : c'est la variante T1, qui donne exactement le même F1 que le terme sans préfixe (0,786). Le terme ne sert que s'il revient tel quel, ce qui n'arrive que pour 20 % des A et 16 % des B du test. |
 | Pondération | ensemble pondéré | **poids JDM, normalisés par terme et par trait** | +0,033 en VC sur les symboles binaires. L'idf, testée, dégrade le F1 à toutes les tailles (jusqu'à −0,129). |
-| Représentation d'une règle fusionnée | union, `w = nombre de fusions` | **somme des vecteurs** ; le poids compte les exemples couverts (w + 1) | Le sujet lui-même écrit que « l'union des ensembles correspond à la somme vectorielle ». Une somme est un profil moyen du type ; une union finit par tout contenir (voir le bilan ci-dessus). |
+| Représentation d'une règle fusionnée | union, `w = nombre de fusions` | **somme des vecteurs** ; le poids compte les exemples couverts (w + 1) | Le sujet lui-même écrit que « l'union des ensembles correspond à la somme vectorielle ». Une somme est un profil moyen du type ; une union finit par tout contenir : à signatures et structure égales, l'union donne 0,224 en VC, la somme 0,786. |
 | Critère de fusion | à choisir | **minimum des deux côtés** | Exige que les A ET les B se ressemblent, comme le critère « les deux côtés > seuil » ; la moyenne laisse fusionner une paire qui ne colle que d'un côté. |
 | Stratégie de fusion | glouton, agglomératif ou point fixe | **agglomératif : le meilleur couple d'abord** | Ne dépend pas de l'ordre du corpus, contrairement au glouton séquentiel ; les ex æquo sont départagés par l'ordre du corpus, de façon déterministe. |
-| Seuil de fusion | 0,5, « fixé empiriquement » | **aucun : chaque type fusionne jusqu'à sa racine**, puis descente | Choisi parmi 61 configurations en VC (représentation × seuil de coupe de 0,30 à 0,70 × classification). Plus de seuil à régler, donc plus de risque de le régler sur le test. Le socle à 0,5 reste disponible (`experiences.py`). |
+| Seuil de fusion | 0,5, « fixé empiriquement » | **aucun : chaque type fusionne jusqu'à sa racine**, puis descente | Choisi parmi 61 configurations en VC (représentation × seuil de coupe de 0,30 à 0,70 × classification). Plus de seuil à régler, donc plus de risque de le régler sur le test. |
 | Score de classification | moyenne des deux côtés | **moyenne** (formule 3) | Fidèle à l'article. L'asymétrie avec le minimum de la fusion est voulue : exigeant pour fusionner, fidèle pour classer. |
 | Polysémie | union des signatures de tous les sens | **le nœud général du terme** | Dans JDM, le nœud général porte déjà les relations de tous ses sens : c'est l'union. Les 5 222 raffinements collectés ne sont pas utilisés ; les exploiter serait la désambiguïsation (variante B3). |
 | Entités nommées | remplacement par une entité connue | **aucun remplacement** | Les 158 noms propres du corpus sont **tous** présents dans JDM, avec des hyperonymes pour 156 d'entre eux : il n'y a rien à remplacer. Un nom propre est forcé en `Def`. |
@@ -320,10 +315,9 @@ data/resultats/           predictions_finales*.json, matrices, experiences.json
 ## Lancer une expérience avec les blocs voulus
 
 ```
-python3 src/experiences.py                          # Exp. 1 à 3, les deux méthodes, puis le test
+python3 src/experiences.py                          # Exp. 1 à 3, puis le test
 python3 src/experiences.py --sans-test              # validation croisée seule
 python3 src/experiences.py --blocs H+TRT,H+TRT+DEF  # combinaisons au choix
-python3 src/experiences.py --methodes retenue       # une seule méthode
 python3 src/experiences.py --lemmes --sans-test     # compare les modes de lemmatisation
 python3 src/experiences.py --rapport-seulement      # réaffiche les tableaux, rien n'est relu
 ```

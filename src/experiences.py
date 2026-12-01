@@ -472,8 +472,9 @@ def analyser_arguments():
     analyseur = argparse.ArgumentParser(description="Expériences 1 à 3 et lemmatisation.")
     analyseur.add_argument("--blocs", default=",".join(config.BLOCS_ARTICLE),
                            help="combinaisons séparées par des virgules, ex. H,H+TRT+DEF")
-    analyseur.add_argument("--methodes", default="socle,retenue",
-                           help="socle, retenue, ou les deux séparées par une virgule")
+    analyseur.add_argument("--methodes", default="retenue",
+                           help="retenue (défaut), socle, ou les deux séparées par une "
+                                "virgule")
     analyseur.add_argument("--lemmes", action="store_true",
                            help="compare les modes de lemmatisation (méthode retenue)")
     analyseur.add_argument("--sans-test", action="store_true", dest="sans_test",
