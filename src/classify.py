@@ -15,7 +15,7 @@ s'arrêter. Une feuille est un arrêt naturel. L'arbre dont la réponse a le mei
 donne la prédiction.
 
 Ce module n'a pas de point d'entrée : il est importé par grille.py,
-variantes_signatures.py, evaluation_finale.py, evaluation_signatures.py et predire.py.
+variantes_signatures.py, experiences.py et predire.py.
 Le code de la phase union · arbre · descente (références exhaustives, diagnostics de
 branche, rapport) a été retiré ; il reste dans le commit 8bd078a.
 """
@@ -38,29 +38,6 @@ ARTICLE_PAR_TYPE = {
     "r_processus_patient": (74, 76, 0.75), "r_product_of": (76, 73, 0.74),
     "r_has_causatif": (76, 63, 0.69), "r_own-1": (65, 63, 0.64),
     "r_has_property-1": (71, 50, 0.59),
-}
-ARTICLE_F1 = 0.772
-
-# F1 de la méthode à seuil précédente (fusion « les deux » à 0,50, classification
-# exhaustive), relevés sur le même test avant son remplacement.
-ANCIEN_F1 = 0.597
-ANCIEN_PAR_TYPE = {
-    "r_depict": 0.66, "r_has_causatif": 0.53, "r_has_property-1": 0.76,
-    "r_holo": 0.35, "r_lieu": 0.67, "r_lieu>origine": 0.72, "r_objet>matiere": 0.68,
-    "r_own-1": 0.54, "r_processus>instr-1": 0.61, "r_processus_agent": 0.50,
-    "r_processus_patient": 0.69, "r_product_of": 0.48, "r_quantificateur": 0.57,
-    "r_social_tie": 0.79, "r_topic": 0.41,
-}
-
-# F1 par type du plus proche voisin sur les feuilles (F1 macro 0,585), mesuré sur le même
-# test lors de l'évaluation de la version en union, puis figé ici : le fichier de
-# prédictions d'où il vient n'est plus conservé.
-VOISIN_PAR_TYPE = {
-    "r_depict": 0.7778, "r_has_causatif": 0.5965, "r_has_property-1": 0.6970,
-    "r_holo": 0.4528, "r_lieu": 0.7812, "r_lieu>origine": 0.6923,
-    "r_objet>matiere": 0.5660, "r_own-1": 0.4516, "r_processus>instr-1": 0.6250,
-    "r_processus_agent": 0.4746, "r_processus_patient": 0.5397, "r_product_of": 0.5000,
-    "r_quantificateur": 0.4667, "r_social_tie": 0.7500, "r_topic": 0.4000,
 }
 
 

@@ -438,11 +438,16 @@ def tableau_confusion(resultats):
                     else (str(matrice[attendu][p]) if matrice[attendu][p] else "·")
                     for p in types]
         corps.append([f"{i + 1}. `{attendu}`"] + cellules
-                     + [fr(evaluation["par_type"][attendu]["f1"], 2)])
-    entete = ["attendu \\ prédit"] + [str(i + 1) for i in range(len(types))] + ["F1"]
+                     + [fr(evaluation["par_type"][attendu]["f1"], 2),
+                        fr(classify.ARTICLE_PAR_TYPE[attendu][2], 2)])
+    entete = (["attendu \\ prédit"] + [str(i + 1) for i in range(len(types))]
+              + ["F1", "F1 article"])
+    au_dessus = sum(1 for t in types
+                    if evaluation["par_type"][t]["f1"] > classify.ARTICLE_PAR_TYPE[t][2])
     return (tableau(entete, corps)
             + ["", f"{evaluation['corrects']} justes sur {evaluation['total']}, F1 macro "
-                   f"{fr(evaluation['f1'])}."])
+                   f"{fr(evaluation['f1'])}. {au_dessus} types sur {len(types)} dépassent "
+                   "le F1 de l'article (Tableau 3)."])
 
 
 def afficher(resultats, liste_blocs, methodes, avec_lemmes):

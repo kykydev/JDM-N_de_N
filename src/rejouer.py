@@ -7,15 +7,14 @@ on évalue des signatures neuves avec un modèle périmé, sans que rien ne le s
 script impose l'ordre.
 
     tests  ->  signatures.py  ->  grasp.py  ->  grille.py  ->  experiences.py
-           ->  evaluation_finale.py
 
 La collecte n'est PAS rejouée : elle stocke les traits bruts, sans coupure ni filtre, et
 ne dépend d'aucun des paramètres réglables. Aucun appel réseau, donc, et moins d'une
 minute en tout.
 
 AVERTISSEMENT DE MÉTHODE. La méthode retenue n'a aucun seuil, mais config.py garde des
-paramètres de représentation (H_TOP, TRT_POLITIQUE…). `evaluation_finale.py` LIT le
-test : changer l'un de ces paramètres, puis le garder au vu du F1 de test, revient à
+paramètres de représentation (H_TOP, TRT_POLITIQUE…). `experiences.py`, sans
+--sans-test, LIT le test : changer l'un de ces paramètres, puis le garder au vu du F1 de test, revient à
 régler le modèle sur le test, et le chiffre cesse d'estimer la généralisation. Le score
 qui a le droit de guider un choix est celui de la validation croisée (`grille.py`, qui
 ne lit que l'entraînement).
@@ -34,7 +33,8 @@ import config
 
 # Les étapes, dans l'ordre où elles doivent tourner : (script, arguments sans test,
 # arguments avec test, rôle). Une étape dont les arguments sans test valent None est
-# sautée par --sans-test. Le script « -m unittest » lance les tests unitaires.
+# sautée par --sans-test ; experiences.py tourne dans les deux cas, sans lire le test avec
+# --sans-test. Le script « -m unittest » lance les tests unitaires.
 ETAPES = [
     ("-m unittest", ["discover", "-s", "../tests"], ["discover", "-s", "../tests"],
      "tests unitaires"),
@@ -43,7 +43,6 @@ ETAPES = [
     ("grille.py", [], [], "compare toutes les configurations en validation croisée, sans test"),
     ("experiences.py", ["--sans-test"], [],
      "expériences 1 à 3 en validation croisée ; avec le test, IC bootstrap"),
-    ("evaluation_finale.py", None, [], "réapprend sur les 750 exemples et LIT le test"),
 ]
 
 
@@ -72,12 +71,14 @@ def lancer(script, arguments):
 
 
 def lire_score():
-    """Relit le F1 de test de la descente. Retourne un flottant ou None."""
-    chemin_test = config.FICHIER_PREDICTIONS_FINALES
-    if not chemin_test.exists():
+    """Relit dans experiences.json le F1 de test de la configuration finale
+    (BLOCS_RETENUS, LEMMATISATION, descente). Retourne un flottant ou None."""
+    if not config.FICHIER_EXPERIENCES.exists():
         return None
-    charge = json.loads(chemin_test.read_text(encoding="utf-8"))
-    return charge["macro_stricte"]["f1"]
+    charge = json.loads(config.FICHIER_EXPERIENCES.read_text(encoding="utf-8"))
+    cle = f"retenue|{config.LEMMATISATION}|{config.BLOCS_RETENUS}"
+    mesure = charge.get("test", {}).get(cle, {}).get("descente")
+    return mesure["f1"] if mesure else None
 
 
 def fr(valeur, decimales=3):
@@ -121,7 +122,7 @@ def main():
     analyseur = argparse.ArgumentParser(
         description="Rejoue la chaîne complète après un changement de config.py.")
     analyseur.add_argument("--sans-test", action="store_true", dest="sans_test",
-                           help="s'arrête avant evaluation_finale.py, sans lire le test")
+                           help="ne lit pas le test : experiences.py en validation croisée seule")
     options = analyseur.parse_args()
 
     afficher_parametres()
@@ -143,7 +144,7 @@ def main():
 
     afficher_bilan(avant, lire_score(), durees)
     if options.sans_test:
-        print("    evaluation_finale.py n'a pas été lancé : le F1 affiché est l'ancien.")
+        print("    Test non lu : le F1 affiché est l'ancien.")
     return 0
 
 

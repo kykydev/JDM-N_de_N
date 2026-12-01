@@ -191,12 +191,6 @@ FICHIER_RAPPORT_ARBRES = DOSSIER_RAPPORTS / f"rapport_arbres_{REPRESENTATION}.md
 
 DOSSIER_RESULTATS = DOSSIER_DONNEES / "resultats"
 
-# Évaluation finale de la configuration retenue (src/evaluation_finale.py). Fichiers à
-# part, pour la version en union (dont les résultats sont dans le commit 8bd078a).
-FICHIER_PREDICTIONS_FINALES = DOSSIER_RESULTATS / "predictions_finales.json"
-FICHIER_MATRICE_FINALE = DOSSIER_RESULTATS / "matrice_confusion_finale.csv"
-FICHIER_RAPPORT_FINAL = DOSSIER_RAPPORTS / "rapport_final.md"
-
 # ---------------------------------------------------------------------------
 # Grille d'options en validation croisée (src/grille.py)
 # ---------------------------------------------------------------------------
@@ -274,38 +268,14 @@ FICHIER_MESURES_VARIANTES = DOSSIER_SIGNATURES_VARIANTES / "mesures_cv.json"
 FICHIER_RAPPORT_VARIANTES = DOSSIER_RAPPORTS / "rapport_signatures_variantes.md"
 
 # ---------------------------------------------------------------------------
-# Test complémentaire de la pondération par trait (src/ponderation_traits.py)
+# Signatures retenues par la validation croisée (src/variantes_signatures.py)
 # ---------------------------------------------------------------------------
 #
-# Éclairage sur le §3.1 du rapport des variantes, PAS une règle de choix : la
-# configuration retenue reste SIGNATURES_RETENUES, décidée à l'étape 1 avant toute
-# lecture du test. Dix graines au lieu de trois, et un test apparié sur la moyenne par
-# graine : les 5 plis d'une graine rebattent les mêmes 750 exemples, donc les traiter
-# comme 15 mesures indépendantes surestime la précision. Une graine = un découpage
-# complet, et les moyennes par graine sont échangeables sous l'hypothèse nulle.
-
-GRAINES_PONDERATION = tuple(range(42, 52))
-
-# Les cinq configurations comparées, à H_TOP et terme T2 : la référence binaire, les
-# trois pondérations partielles, puis les trois traits ensemble.
-PONDERATIONS_COMPAREES = ("binaire", "jdm_H", "jdm_TRT", "jdm_SST", "jdm")
-
-FICHIER_MESURES_PONDERATION = DOSSIER_SIGNATURES_VARIANTES / "mesures_ponderation.json"
-FICHIER_RAPPORT_PONDERATION = DOSSIER_RAPPORTS / "rapport_ponderation.md"
-
-# ---------------------------------------------------------------------------
-# Signatures retenues par la validation croisée (src/evaluation_signatures.py)
-# ---------------------------------------------------------------------------
-#
-# Choisies dans reports/rapport_signatures_variantes.md. `predire.py` et
-# `evaluation_signatures.py` les construisent en mémoire ; data/signatures/ garde les
-# signatures initiales (REFERENCE_VARIANTES), que lit encore `evaluation_finale.py`.
+# Choisies par variantes_signatures.py, en validation croisée. `predire.py` et
+# `experiences.py` les construisent en mémoire ; data/signatures/ garde les signatures
+# initiales (REFERENCE_VARIANTES), que lisent encore grasp.py et grille.py.
 SIGNATURES_RETENUES = {"h": 20, "pond": "jdm", "terme": "T2", "trt": "tous",
                        "sst": "toutes", "df_min": 1}
-
-FICHIER_PREDICTIONS_SIGNATURES = DOSSIER_RESULTATS / "predictions_finales_jdm.json"
-FICHIER_MATRICE_SIGNATURES = DOSSIER_RESULTATS / "matrice_confusion_finale_jdm.csv"
-FICHIER_RAPPORT_SIGNATURES = DOSSIER_RAPPORTS / "rapport_final_signatures.md"
 
 # ---------------------------------------------------------------------------
 # Blocs de la signature (src/experiences.py)
@@ -326,7 +296,6 @@ BLOCS_ARTICLE = ("H", "H+SST", "H+TRT", "H+TRT+SST", "H+TRT+SST+DEF")
 BLOCS_RETENUS = "H+TRT+SST+DEF"
 
 # Blocs de l'Expérience 3 (élagage), ceux du Tableau 5 de l'article, sans DEF.
-# evaluation_signatures.py compare lui aussi ses deux jeux de signatures sans DEF.
 BLOCS_ELAGAGE = "H+TRT+SST"
 
 # Valeurs publiées (F1 macro, en fraction), Tableaux 2, 4 et 5.

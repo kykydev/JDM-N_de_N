@@ -55,7 +55,7 @@ critère. Le test confirme : +0,067, avec 39 exemples corrigés contre 8 cassés
 signes, p < 0,0001). Ce F1 de test avait été calculé une fois, avec les autres lignes de
 l'Expérience 2, avant l'adoption ; il n'a servi à rien décider.
 
-Trois réserves :
+Deux réserves :
 
 - **Le gain de DEF tient en grande partie à la régularité du corpus.** Chaque type y a
   presque toujours la même construction : `r_holo`, `r_own-1` et `r_product_of` sont
@@ -69,9 +69,6 @@ Trois réserves :
 - **Le gain vient de la représentation, pas de l'arbre.** Sans DEF, comparer l'exemple aux
   seules quinze racines (Trim) donne le même F1 que la descente, en validation croisée
   (0,817 contre 0,819) comme sur le test (0,778 tous deux).
-- **Le gain des signatures retenues sur les signatures initiales n'est pas établi** :
-  +0,025 sur le test, mais sur les 68 exemples dont la justesse change (39 corrigés, 29
-  cassés), un test des signes donne p = 0,27.
 
 ---
 
@@ -250,7 +247,8 @@ lignes. Aussi dans `data/resultats/matrice_confusion_configuration_finale.csv` ;
   donne « portrait de sa mère » comme ambigu. Une évaluation multi-étiquette les
   compterait en partie justes.
 - **Base contre algorithme** (catégorisation faite sur les signatures initiales, 110
-  erreurs). Aucune erreur ne vient d'un terme absent de JDM : tous les termes y sont.
+  erreurs, par `evaluation_finale.py`, retiré depuis ; il reste dans l'historique git).
+  Aucune erreur ne vient d'un terme absent de JDM : tous les termes y sont.
   4 % viennent d'une dispersion morphologique (forme au pluriel pauvre), ce que vise la
   lemmatisation ; 75 % touchent un terme qui appartient à plusieurs classes du corpus, ce
   qui relève de l'algorithme et de l'annotation plus que de la base ; 21 % un terme
@@ -283,9 +281,8 @@ data/modeles/             arbres_somme.json (régénérable par grasp.py, non ve
    │  grille.py           compare les configurations en validation croisée, sans test
    │  variantes_signatures.py  compare les signatures en validation croisée, sans test
    │  experiences.py      expériences 1 à 3 et lemmatisation, blocs au choix
-   │  evaluation_finale.py / evaluation_signatures.py  évaluations finales sur le test
    ▼
-data/resultats/           predictions_finales*.json, matrices, experiences.json
+data/resultats/           experiences.json, matrice de confusion de la configuration finale
    │  predire.py          un syntagme quelconque -> sa relation, expliquée
    ▼
                           l'outil de démonstration
@@ -307,8 +304,6 @@ data/resultats/           predictions_finales*.json, matrices, experiences.json
 | `grille.py` | grille de configurations en validation croisée, ne lit pas le test |
 | `variantes_signatures.py` | variantes de construction des signatures en validation croisée, ne lit pas le test |
 | `experiences.py` | expériences 1 à 3 de l'article et lemmatisation, blocs au choix, VC puis test avec IC |
-| `evaluation_finale.py` | évaluation des signatures initiales, lit le test |
-| `evaluation_signatures.py` | compare signatures retenues et initiales sur le test, sans DEF |
 | `predire.py` | prédiction expliquée d'un syntagme quelconque, configuration finale |
 | `rejouer.py` | relance tests et chaîne dans l'ordre après un changement de `config.py` |
 
@@ -369,7 +364,7 @@ Les réglages sont dans `config.py`. Après un changement (`H_TOP`, `TRT_POLITIQ
 
 ```
 python3 src/rejouer.py --sans-test   # tests, signatures, arbres, validation croisée
-python3 src/rejouer.py               # ajoute les évaluations qui lisent le test
+python3 src/rejouer.py               # experiences.py lit aussi le test, avec IC
 ```
 
 La collecte n'est jamais rejouée : elle stocke les traits bruts, sans coupure, et aucun
